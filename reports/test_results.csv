@@ -1,0 +1,12 @@
+test_case,result,detail
+TC1 No duplicate employee_id in clean data,PASS,0 duplicates
+TC2 No missing required fields,PASS,"missing per field: {'employee_id': 0, 'department': 0, 'hire_date': 0, 'current_salary_inr': 0}"
+TC3 Salaries in valid range (0 < salary <= Rs 1.5 crore),PASS,"min=365,000 max=13,260,000"
+TC4 No future hire dates,PASS,latest hire=2025-12-25
+TC5 Exit date never before hire date,PASS,checked all exited employees
+TC6 Salary ties exist for RANK vs DENSE_RANK test,PASS,169 tied salary rows within departments
+TC7 Every fact row matches a department dimension row,PASS,"1143 fact rows, 9 departments"
+TC8 Every fact row matches a date dimension row,PASS,2554 dates in dim_date
+TC9 Raw = clean + quarantined + duplicates removed,PASS,raw=1215 clean=1143 quarantined=57 duplicates=15
+TC10 Department average salary: Python matches manual group sum/count,PASS,max difference < 1 paisa
+TC11 Python salary total equals SQL salary total,PASS,"SQL total=2,217,972,222 rows=1143"

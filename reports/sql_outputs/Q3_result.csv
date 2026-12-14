@@ -1,0 +1,46 @@
+department,employee_id,job_level,current_salary_inr,salary_rank
+Customer Support,EMP1164,Manager,4555000,1
+Customer Support,EMP0506,Manager,4480000,2
+Customer Support,EMP0095,Manager,3245000,3
+Customer Support,EMP0661,Lead,3020000,4
+Customer Support,EMP0252,Lead,2710000,5
+Data & Analytics,EMP0767,Director,13260000,1
+Data & Analytics,EMP0923,Director,13250000,2
+Data & Analytics,EMP0271,Manager,8175000,3
+Data & Analytics,EMP0076,Manager,7485000,4
+Data & Analytics,EMP0793,Manager,7385000,5
+Engineering,EMP0480,Director,12795000,1
+Engineering,EMP0371,Director,10350000,2
+Engineering,EMP0737,Director,9845000,3
+Engineering,EMP0074,Director,9680000,4
+Engineering,EMP0231,Director,9435000,5
+Finance,EMP0430,Director,10150000,1
+Finance,EMP0155,Manager,6360000,2
+Finance,EMP0903,Director,6055000,3
+Finance,EMP0210,Manager,5320000,4
+Finance,EMP1088,Manager,5305000,5
+Human Resources,EMP0714,Director,8855000,1
+Human Resources,EMP0084,Manager,4560000,2
+Human Resources,EMP1027,Manager,4300000,3
+Human Resources,EMP0219,Lead,3495000,4
+Human Resources,EMP0710,Manager,3235000,5
+Marketing,EMP0908,Director,5900000,1
+Marketing,EMP0188,Manager,5405000,2
+Marketing,EMP1155,Manager,3850000,3
+Marketing,EMP0619,Manager,3835000,4
+Marketing,EMP0966,Lead,3585000,5
+Operations,EMP1153,Manager,5365000,1
+Operations,EMP1032,Manager,4700000,2
+Operations,EMP0278,Manager,4310000,3
+Operations,EMP1001,Manager,4110000,4
+Operations,EMP0359,Lead,3805000,5
+Product,EMP0997,Director,10220000,1
+Product,EMP0138,Director,7560000,2
+Product,EMP0396,Manager,7095000,3
+Product,EMP1165,Manager,6435000,4
+Product,EMP1083,Manager,6195000,5
+Sales,EMP0785,Director,6925000,1
+Sales,EMP0516,Director,6605000,2
+Sales,EMP0018,Manager,5855000,3
+Sales,EMP1033,Manager,5435000,4
+Sales,EMP0774,Manager,5300000,5

@@ -1,0 +1,64 @@
+hire_year,department,hires,avg_starting_salary_inr
+2019,Engineering,30,1891167.0
+2019,Data & Analytics,12,1297083.0
+2019,Finance,10,1879000.0
+2019,Sales,9,1430000.0
+2019,Product,8,1116875.0
+2019,Marketing,7,545714.0
+2019,Operations,5,907000.0
+2019,Human Resources,4,1281250.0
+2019,Customer Support,4,865000.0
+2020,Engineering,23,1737609.0
+2020,Sales,17,1323235.0
+2020,Product,9,1600000.0
+2020,Data & Analytics,9,1920000.0
+2020,Customer Support,9,746111.0
+2020,Human Resources,8,881250.0
+2020,Operations,7,1009286.0
+2020,Marketing,7,1304286.0
+2020,Finance,4,1216250.0
+2021,Engineering,43,2045698.0
+2021,Sales,29,1084655.0
+2021,Data & Analytics,22,1919091.0
+2021,Product,20,2142750.0
+2021,Operations,20,946000.0
+2021,Customer Support,20,934250.0
+2021,Finance,18,1491111.0
+2021,Marketing,16,735625.0
+2021,Human Resources,13,1376154.0
+2022,Engineering,65,1849231.0
+2022,Sales,37,1912432.0
+2022,Data & Analytics,35,1951571.0
+2022,Operations,24,1149583.0
+2022,Finance,21,1666905.0
+2022,Marketing,19,1154474.0
+2022,Human Resources,15,1666000.0
+2022,Product,14,2006429.0
+2022,Customer Support,13,1066154.0
+2023,Engineering,41,1696707.0
+2023,Sales,23,1501522.0
+2023,Customer Support,21,824048.0
+2023,Product,15,1111000.0
+2023,Operations,14,1338214.0
+2023,Data & Analytics,13,2100000.0
+2023,Marketing,11,1425000.0
+2023,Finance,10,1723500.0
+2023,Human Resources,4,1401250.0
+2024,Engineering,49,1785510.0
+2024,Sales,25,1368600.0
+2024,Data & Analytics,24,2550417.0
+2024,Marketing,21,1461190.0
+2024,Operations,19,1699737.0
+2024,Product,17,2148529.0
+2024,Finance,16,1767813.0
+2024,Customer Support,9,672778.0
+2024,Human Resources,8,1206250.0
+2025,Engineering,51,2075196.0
+2025,Sales,24,1233750.0
+2025,Data & Analytics,19,2318421.0
+2025,Finance,18,1708611.0
+2025,Product,15,2522333.0
+2025,Operations,15,1463333.0
+2025,Marketing,15,1561667.0
+2025,Human Resources,10,1460000.0
+2025,Customer Support,10,954500.0

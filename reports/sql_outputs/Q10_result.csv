@@ -1,0 +1,10 @@
+department,employees,total_payroll_inr,payroll_share_pct,headcount_share_pct
+Engineering,302,691175000,31.2,26.4
+Data & Analytics,134,332876111,15.0,11.7
+Sales,164,287266111,13.0,14.3
+Product,98,221570000,10.0,8.6
+Finance,97,196265000,8.8,8.5
+Operations,104,156100000,7.0,9.1
+Marketing,96,136770000,6.2,8.4
+Human Resources,62,102725000,4.6,5.4
+Customer Support,86,93225000,4.2,7.5

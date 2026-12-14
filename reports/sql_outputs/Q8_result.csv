@@ -1,0 +1,19 @@
+department,gender,employees,avg_salary_inr
+Customer Support,Female,47,1102128.0
+Customer Support,Male,39,1062179.0
+Data & Analytics,Female,50,1914000.0
+Data & Analytics,Male,84,2823525.0
+Engineering,Female,93,2443548.0
+Engineering,Male,209,2219737.0
+Finance,Female,46,1601522.0
+Finance,Male,51,2403824.0
+Human Resources,Female,43,1664884.0
+Human Resources,Male,19,1638684.0
+Marketing,Female,43,1305581.0
+Marketing,Male,53,1521321.0
+Operations,Female,38,1543158.0
+Operations,Male,66,1476667.0
+Product,Female,41,1977195.0
+Product,Male,57,2465000.0
+Sales,Female,62,1923710.0
+Sales,Male,102,1647021.0

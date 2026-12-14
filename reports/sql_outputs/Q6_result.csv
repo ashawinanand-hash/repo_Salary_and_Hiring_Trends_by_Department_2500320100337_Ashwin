@@ -1,0 +1,40 @@
+department,salary_band,employees
+Customer Support,<5 LPA,22
+Customer Support,5-10 LPA,33
+Customer Support,10-15 LPA,12
+Customer Support,15-25 LPA,11
+Customer Support,25+ LPA,8
+Data & Analytics,5-10 LPA,31
+Data & Analytics,10-15 LPA,29
+Data & Analytics,15-25 LPA,31
+Data & Analytics,25+ LPA,43
+Engineering,5-10 LPA,87
+Engineering,10-15 LPA,62
+Engineering,15-25 LPA,58
+Engineering,25+ LPA,95
+Finance,5-10 LPA,31
+Finance,10-15 LPA,24
+Finance,15-25 LPA,16
+Finance,25+ LPA,26
+Human Resources,<5 LPA,3
+Human Resources,5-10 LPA,16
+Human Resources,10-15 LPA,16
+Human Resources,15-25 LPA,15
+Human Resources,25+ LPA,12
+Marketing,<5 LPA,6
+Marketing,5-10 LPA,38
+Marketing,10-15 LPA,23
+Marketing,15-25 LPA,16
+Marketing,25+ LPA,13
+Operations,5-10 LPA,41
+Operations,10-15 LPA,29
+Operations,15-25 LPA,19
+Operations,25+ LPA,15
+Product,5-10 LPA,24
+Product,10-15 LPA,17
+Product,15-25 LPA,20
+Product,25+ LPA,37
+Sales,5-10 LPA,52
+Sales,10-15 LPA,46
+Sales,15-25 LPA,36
+Sales,25+ LPA,30

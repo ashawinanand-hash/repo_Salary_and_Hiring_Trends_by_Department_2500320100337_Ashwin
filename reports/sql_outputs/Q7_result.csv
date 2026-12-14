@@ -1,0 +1,53 @@
+department,job_level,employees,avg_salary_inr
+Customer Support,Entry,35,484571.0
+Customer Support,Associate,24,852917.0
+Customer Support,Senior,17,1534706.0
+Customer Support,Lead,7,2489286.0
+Customer Support,Manager,3,4093333.0
+Data & Analytics,Entry,39,876311.0
+Data & Analytics,Associate,41,1527073.0
+Data & Analytics,Senior,28,2795179.0
+Data & Analytics,Lead,13,4637692.0
+Data & Analytics,Manager,11,6456818.0
+Data & Analytics,Director,2,13255000.0
+Engineering,Entry,97,862577.0
+Engineering,Associate,84,1483155.0
+Engineering,Senior,65,2651769.0
+Engineering,Lead,30,4011333.0
+Engineering,Manager,17,6199118.0
+Engineering,Director,9,9425556.0
+Finance,Entry,28,703750.0
+Finance,Associate,28,1181250.0
+Finance,Senior,19,2272368.0
+Finance,Lead,12,3760000.0
+Finance,Manager,8,4873125.0
+Finance,Director,2,8102500.0
+Human Resources,Entry,13,587308.0
+Human Resources,Associate,19,1008947.0
+Human Resources,Senior,16,1737188.0
+Human Resources,Lead,10,2717500.0
+Human Resources,Manager,3,4031667.0
+Human Resources,Director,1,8855000.0
+Marketing,Entry,32,614063.0
+Marketing,Associate,33,1075455.0
+Marketing,Senior,19,1962632.0
+Marketing,Lead,8,3168750.0
+Marketing,Manager,3,4363333.0
+Marketing,Director,1,5900000.0
+Operations,Entry,22,638409.0
+Operations,Associate,47,1065638.0
+Operations,Senior,22,2053409.0
+Operations,Lead,8,3093125.0
+Operations,Manager,5,4410000.0
+Product,Entry,30,943667.0
+Product,Associate,29,1629655.0
+Product,Senior,27,2868519.0
+Product,Lead,6,4258333.0
+Product,Manager,4,6305000.0
+Product,Director,2,8890000.0
+Sales,Entry,48,716169.0
+Sales,Associate,54,1226111.0
+Sales,Senior,37,2177297.0
+Sales,Lead,11,3432273.0
+Sales,Manager,12,4569583.0
+Sales,Director,2,6765000.0

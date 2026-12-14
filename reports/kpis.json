@@ -1,0 +1,112 @@
+{
+  "data_note": "Synthetic dataset (seed 42), cut-off 2025-12-31. See docs/04_Dataset_Research.md.",
+  "total_employees_clean": 1143,
+  "active_employees": 903,
+  "exited_employees": 240,
+  "attrition_rate_pct": 21.0,
+  "departments": 9,
+  "avg_current_salary_inr": 1940483,
+  "median_current_salary_inr": 1350000,
+  "total_annual_payroll_inr": 2217972222,
+  "highest_avg_salary_department": "Data & Analytics",
+  "highest_avg_salary_inr": 2484150,
+  "lowest_avg_salary_department": "Customer Support",
+  "lowest_avg_salary_inr": 1084012,
+  "largest_department": "Engineering",
+  "largest_department_headcount": 302,
+  "peak_hiring_year": 2022,
+  "peak_hiring_year_hires": 243,
+  "peak_hiring_month": "2022-03",
+  "peak_hiring_month_hires": 27,
+  "avg_starting_salary_2019_inr": 1458820,
+  "avg_starting_salary_2025_inr": 1794379,
+  "female_share_pct": 40.5,
+  "avg_salary_female_inr": 1803726,
+  "avg_salary_male_inr": 2033599,
+  "department_summary": {
+    "Data & Analytics": {
+      "employees": 134,
+      "avg_salary_inr": 2484150,
+      "median_salary_inr": 1625000,
+      "payroll_share_pct": 15.0
+    },
+    "Engineering": {
+      "employees": 302,
+      "avg_salary_inr": 2288659,
+      "median_salary_inr": 1530000,
+      "payroll_share_pct": 31.2
+    },
+    "Product": {
+      "employees": 98,
+      "avg_salary_inr": 2260918,
+      "median_salary_inr": 1745000,
+      "payroll_share_pct": 10.0
+    },
+    "Finance": {
+      "employees": 97,
+      "avg_salary_inr": 2023351,
+      "median_salary_inr": 1250000,
+      "payroll_share_pct": 8.8
+    },
+    "Sales": {
+      "employees": 164,
+      "avg_salary_inr": 1751623,
+      "median_salary_inr": 1282500,
+      "payroll_share_pct": 13.0
+    },
+    "Human Resources": {
+      "employees": 62,
+      "avg_salary_inr": 1656855,
+      "median_salary_inr": 1145000,
+      "payroll_share_pct": 4.6
+    },
+    "Operations": {
+      "employees": 104,
+      "avg_salary_inr": 1500962,
+      "median_salary_inr": 1152500,
+      "payroll_share_pct": 7.0
+    },
+    "Marketing": {
+      "employees": 96,
+      "avg_salary_inr": 1424688,
+      "median_salary_inr": 1070000,
+      "payroll_share_pct": 6.2
+    },
+    "Customer Support": {
+      "employees": 86,
+      "avg_salary_inr": 1084012,
+      "median_salary_inr": 800000,
+      "payroll_share_pct": 4.2
+    }
+  },
+  "hiring_by_year": {
+    "2019": {
+      "hires": 89,
+      "avg_starting_salary_inr": 1458820
+    },
+    "2020": {
+      "hires": 93,
+      "avg_starting_salary_inr": 1386720
+    },
+    "2021": {
+      "hires": 201,
+      "avg_starting_salary_inr": 1485572
+    },
+    "2022": {
+      "hires": 243,
+      "avg_starting_salary_inr": 1690267
+    },
+    "2023": {
+      "hires": 152,
+      "avg_starting_salary_inr": 1464605
+    },
+    "2024": {
+      "hires": 188,
+      "avg_starting_salary_inr": 1736223
+    },
+    "2025": {
+      "hires": 177,
+      "avg_starting_salary_inr": 1794379
+    }
+  }
+}

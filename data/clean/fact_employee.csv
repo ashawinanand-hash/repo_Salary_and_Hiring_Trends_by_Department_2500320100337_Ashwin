@@ -1,0 +1,1144 @@
+employee_id,department_id,hire_date_key,gender,education,job_role,job_level,location,employment_type,hire_date,years_experience_at_hire,starting_salary_inr,current_salary_inr,bonus_inr,total_compensation_inr,performance_rating,employment_status,exit_date,tenure_years,salary_band
+EMP0001,4,20240115,Female,B.Sc,Financial Analyst,Associate,Mumbai,Contract,2024-01-15,3,1245000,1420000,113600,1533600,4,Active,,1.96,10-15 LPA
+EMP0002,8,20191011,Male,M.Sc,Associate Product Manager,Entry,Hyderabad,Full-time,2019-10-11,0,620000,945000,47250,992250,3,Active,,6.22,5-10 LPA
+EMP0003,3,20241212,Female,B.Tech,DevOps Engineer,Entry,Pune,Full-time,2024-12-12,0,670000,720000,57600,777600,3,Active,,1.05,5-10 LPA
+EMP0004,7,20241014,Female,B.Tech,Process Analyst,Senior,Bengaluru,Full-time,2024-10-14,6,1940000,2105000,210500,2315500,4,Active,,1.21,15-25 LPA
+EMP0005,5,20230207,Female,MBA,Talent Acquisition Specialist,Senior,Bengaluru,Full-time,2023-02-07,3,1415000,1720000,137600,1857600,3,Active,,2.9,15-25 LPA
+EMP0006,3,20221018,Female,M.Tech,Backend Developer,Associate,Noida,Full-time,2022-10-18,1,985000,1225000,122500,1347500,4,Active,,3.2,10-15 LPA
+EMP0009,7,20210716,Male,B.Sc,Operations Executive,Associate,Noida,Full-time,2021-07-16,1,625000,845000,67600,912600,2,Active,,4.46,5-10 LPA
+EMP0011,9,20220610,Female,B.Tech,Business Development Manager,Senior,Noida,Full-time,2022-06-10,4,1435000,1825000,91250,1916250,1,Active,,3.56,15-25 LPA
+EMP0012,7,20230219,Male,B.Tech,Process Analyst,Lead,Noida,Full-time,2023-02-19,8,2440000,2960000,0,2960000,3,Active,,2.86,25+ LPA
+EMP0014,7,20250614,Female,B.Tech,Operations Manager,Senior,Remote,Full-time,2025-06-14,4,1760000,1825000,273750,2098750,3,Active,,0.55,15-25 LPA
+EMP0015,3,20210721,Male,MCA,QA Engineer,Lead,Noida,Full-time,2021-07-21,8,3735000,5045000,0,5045000,1,Active,,4.45,25+ LPA
+EMP0018,9,20220924,Male,B.Tech,Account Manager,Manager,Mumbai,Full-time,2022-09-24,8,4695000,5855000,585500,6440500,4,Active,,3.27,25+ LPA
+EMP0019,8,20231015,Male,MBA,Associate Product Manager,Associate,Bengaluru,Full-time,2023-10-15,1,1895000,2200000,0,2200000,4,Active,,2.21,15-25 LPA
+EMP0020,3,20201117,Female,B.Tech,Software Engineer,Lead,Bengaluru,Full-time,2020-11-17,6,2930000,3470000,0,3470000,4,Exited,2023-05-22,2.51,25+ LPA
+EMP0021,6,20221123,Female,BBA,Marketing Executive,Associate,Bengaluru,Full-time,2022-11-23,3,1020000,1230000,0,1230000,3,Exited,2025-09-08,2.79,10-15 LPA
+EMP0022,9,20191120,Male,MBA,Account Manager,Entry,Mumbai,Full-time,2019-11-20,0,575000,870000,87000,957000,2,Active,,6.11,5-10 LPA
+EMP0023,9,20220522,Male,B.Sc,Account Manager,Associate,Mumbai,Full-time,2022-05-22,3,1090000,1285000,64250,1349250,3,Exited,2024-10-24,2.43,10-15 LPA
+EMP0024,2,20251107,Male,M.Tech,Data Scientist,Senior,Bengaluru,Full-time,2025-11-07,6,3385000,3420000,273600,3693600,4,Active,,0.15,25+ LPA
+EMP0025,2,20241026,Female,MCA,BI Developer,Senior,Noida,Full-time,2024-10-26,3,2760000,2925000,438750,3363750,4,Exited,2025-09-03,0.85,25+ LPA
+EMP0026,9,20250321,Female,BBA,Sales Executive,Senior,Mumbai,Full-time,2025-03-21,5,2010000,2120000,169600,2289600,4,Active,,0.78,15-25 LPA
+EMP0027,4,20250217,Male,MBA,Accounts Executive,Associate,Hyderabad,Full-time,2025-02-17,3,1485000,1575000,78750,1653750,5,Active,,0.87,15-25 LPA
+EMP0028,4,20210227,Female,M.Tech,Accounts Executive,Entry,Bengaluru,Contract,2021-02-27,0,665000,925000,92500,1017500,3,Active,,4.84,5-10 LPA
+EMP0030,2,20211121,Male,B.Tech,Analytics Manager,Associate,Bengaluru,Full-time,2021-11-21,3,1040000,1375000,206250,1581250,4,Active,,4.11,10-15 LPA
+EMP0031,6,20190324,Male,M.Tech,Digital Marketing Specialist,Entry,Remote,Full-time,2019-03-24,0,430000,470000,0,470000,4,Exited,2020-06-22,1.25,<5 LPA
+EMP0032,4,20191002,Male,B.Tech,Finance Manager,Entry,Mumbai,Full-time,2019-10-02,1,555000,845000,0,845000,3,Active,,6.25,5-10 LPA
+EMP0033,5,20200902,Male,BBA,Talent Acquisition Specialist,Senior,Mumbai,Full-time,2020-09-02,3,1315000,1885000,0,1885000,5,Active,,5.33,15-25 LPA
+EMP0034,5,20211202,Female,B.Tech,Talent Acquisition Specialist,Entry,Noida,Contract,2021-12-02,1,460000,605000,30250,635250,3,Active,,4.08,5-10 LPA
+EMP0035,6,20200620,Female,B.Tech,Marketing Executive,Senior,Remote,Full-time,2020-06-20,4,1810000,2605000,208400,2813400,4,Exited,2025-11-08,5.39,25+ LPA
+EMP0036,8,20230426,Female,BBA,Associate Product Manager,Associate,Noida,Full-time,2023-04-26,1,1230000,1475000,118000,1593000,4,Active,,2.68,10-15 LPA
+EMP0037,2,20220816,Male,MCA,Data Scientist,Senior,Hyderabad,Full-time,2022-08-16,5,2365000,2970000,237600,3207600,4,Active,,3.38,25+ LPA
+EMP0038,2,20200125,Female,B.Tech,Data Scientist,Lead,Hyderabad,Full-time,2020-01-25,9,3400000,4305000,0,4305000,4,Exited,2023-07-24,3.49,25+ LPA
+EMP0039,7,20230215,Male,B.Tech,Operations Manager,Associate,Noida,Full-time,2023-02-15,2,805000,980000,49000,1029000,4,Active,,2.87,5-10 LPA
+EMP0040,3,20200220,Male,MCA,QA Engineer,Entry,Hyderabad,Full-time,2020-02-20,0,785000,1165000,0,1165000,3,Active,,5.86,10-15 LPA
+EMP0041,3,20220209,Female,B.Com,Backend Developer,Senior,Bengaluru,Full-time,2022-02-09,3,2090000,2490000,199200,2689200,2,Exited,2024-09-07,2.58,15-25 LPA
+EMP0042,3,20230823,Male,B.Tech,QA Engineer,Lead,Hyderabad,Full-time,2023-08-23,9,3750000,4400000,440000,4840000,4,Active,,2.36,25+ LPA
+EMP0043,9,20250424,Female,M.Sc,Account Manager,Lead,Hyderabad,Full-time,2025-04-24,8,2970000,3110000,0,3110000,3,Active,,0.69,25+ LPA
+EMP0044,3,20220404,Male,BBA,DevOps Engineer,Entry,Remote,Full-time,2022-04-04,1,655000,845000,42250,887250,4,Active,,3.74,5-10 LPA
+EMP0045,7,20241028,Male,M.Tech,Operations Executive,Senior,Remote,Contract,2024-10-28,3,2100000,2275000,341250,2616250,3,Active,,1.17,15-25 LPA
+EMP0046,5,20200115,Female,MCA,HR Executive,Senior,Bengaluru,Full-time,2020-01-15,6,1335000,2000000,0,2000000,3,Active,,5.96,15-25 LPA
+EMP0047,4,20190512,Male,MBA,Accounts Executive,Manager,Mumbai,Full-time,2019-05-12,12,3280000,5140000,411200,5551200,4,Active,,6.64,25+ LPA
+EMP0048,3,20250127,Male,M.Tech,Frontend Developer,Entry,Hyderabad,Full-time,2025-01-27,1,760000,800000,80000,880000,3,Exited,2025-11-07,0.78,5-10 LPA
+EMP0049,7,20220316,Male,MBA,Process Analyst,Entry,Hyderabad,Intern,2022-03-16,1,435000,520000,26000,546000,3,Exited,2024-11-13,2.66,5-10 LPA
+EMP0050,3,20240702,Female,B.Sc,Software Engineer,Associate,Remote,Full-time,2024-07-02,2,1180000,1305000,0,1305000,3,Active,,1.5,10-15 LPA
+EMP0051,6,20250902,Female,B.Tech,Content Strategist,Associate,Bengaluru,Contract,2025-09-02,2,1070000,1095000,87600,1182600,4,Active,,0.33,10-15 LPA
+EMP0052,9,20210405,Male,MBA,Account Manager,Senior,Bengaluru,Full-time,2021-04-05,3,2355000,3245000,486750,3731750,4,Active,,4.74,25+ LPA
+EMP0053,4,20210713,Male,B.Sc,Accounts Executive,Lead,Mumbai,Full-time,2021-07-13,7,2660000,3600000,540000,4140000,2,Active,,4.47,25+ LPA
+EMP0054,3,20220623,Female,M.Tech,Backend Developer,Entry,Noida,Full-time,2022-06-23,0,640000,750000,37500,787500,3,Exited,2024-10-31,2.36,5-10 LPA
+EMP0055,8,20250104,Male,Unknown,Associate Product Manager,Entry,Noida,Full-time,2025-01-04,1,720000,770000,38500,808500,3,Active,,0.99,5-10 LPA
+EMP0056,8,20221124,Female,B.Tech,Product Analyst,Senior,Bengaluru,Full-time,2022-11-24,4,2095000,2585000,258500,2843500,1,Active,,3.1,25+ LPA
+EMP0057,3,20230303,Female,MBA,Frontend Developer,Entry,Noida,Full-time,2023-03-03,1,615000,745000,74500,819500,4,Active,,2.83,5-10 LPA
+EMP0058,3,20231218,Male,BBA,Backend Developer,Lead,Bengaluru,Full-time,2023-12-18,6,3185000,3655000,182750,3837750,3,Active,,2.04,25+ LPA
+EMP0059,3,20190219,Male,M.Sc,Software Engineer,Entry,Bengaluru,Full-time,2019-02-19,1,800000,1275000,0,1275000,4,Active,,6.86,10-15 LPA
+EMP0060,3,20190117,Male,M.Sc,Frontend Developer,Associate,Remote,Full-time,2019-01-17,2,1085000,1730000,86500,1816500,2,Exited,2025-12-12,6.9,15-25 LPA
+EMP0061,9,20240116,Female,BBA,Account Manager,Entry,Pune,Full-time,2024-01-16,0,695000,795000,39750,834750,4,Active,,1.96,5-10 LPA
+EMP0062,5,20250526,Female,B.Sc,HR Business Partner,Associate,Pune,Full-time,2025-05-26,2,905000,940000,47000,987000,4,Active,,0.6,5-10 LPA
+EMP0063,3,20211003,Male,M.Sc,QA Engineer,Manager,Noida,Full-time,2021-10-03,12,3810000,5075000,406000,5481000,4,Active,,4.24,25+ LPA
+EMP0064,5,20201120,Male,B.Tech,HR Executive,Senior,Hyderabad,Contract,2020-11-20,6,1210000,1240000,62000,1302000,4,Exited,2021-03-25,0.34,10-15 LPA
+EMP0065,7,20230711,Male,B.Tech,Process Analyst,Associate,Bengaluru,Full-time,2023-07-11,2,1095000,1295000,0,1295000,2,Active,,2.48,10-15 LPA
+EMP0066,6,20210111,Female,B.Tech,Content Strategist,Associate,Remote,Full-time,2021-01-11,2,820000,1060000,53000,1113000,2,Exited,2024-11-06,3.82,10-15 LPA
+EMP0067,9,20220215,Male,M.Sc,Sales Executive,Manager,Pune,Intern,2022-02-15,9,3565000,4635000,695250,5330250,5,Active,,3.87,25+ LPA
+EMP0068,3,20230123,Female,B.Tech,Frontend Developer,Entry,Bengaluru,Full-time,2023-01-23,1,695000,850000,68000,918000,4,Active,,2.94,5-10 LPA
+EMP0069,2,20240905,Male,B.Tech,Data Analyst,Associate,Bengaluru,Full-time,2024-09-05,1,1310000,1430000,143000,1573000,3,Active,,1.32,10-15 LPA
+EMP0070,8,20241017,Female,B.Tech,Product Analyst,Associate,Bengaluru,Contract,2024-10-17,3,1350000,1465000,146500,1611500,4,Active,,1.2,10-15 LPA
+EMP0071,9,20230505,Male,MCA,Sales Executive,Associate,Hyderabad,Full-time,2023-05-05,2,1015000,1215000,97200,1312200,3,Active,,2.66,10-15 LPA
+EMP0072,3,20250426,Male,B.Tech,QA Engineer,Entry,Noida,Full-time,2025-04-26,1,935000,980000,0,980000,3,Active,,0.68,5-10 LPA
+EMP0073,3,20190428,Male,B.Tech,DevOps Engineer,Manager,Bengaluru,Contract,2019-04-28,8,5675000,8915000,445750,9360750,4,Active,,6.68,25+ LPA
+EMP0074,3,20190623,Male,MCA,DevOps Engineer,Director,Bengaluru,Full-time,2019-06-23,12,6225000,9680000,484000,10164000,4,Active,,6.52,25+ LPA
+EMP0075,9,20220209,Male,M.Sc,Business Development Manager,Associate,Remote,Intern,2022-02-09,1,930000,1120000,89600,1209600,4,Exited,2024-11-06,2.74,10-15 LPA
+EMP0076,2,20240521,Male,B.Sc,BI Developer,Manager,Bengaluru,Full-time,2024-05-21,12,6710000,7485000,374250,7859250,3,Active,,1.61,25+ LPA
+EMP0077,8,20230821,Female,MBA,Product Manager,Entry,Noida,Full-time,2023-08-21,1,810000,950000,76000,1026000,2,Active,,2.36,5-10 LPA
+EMP0078,3,20241125,Male,BBA,Backend Developer,Entry,Bengaluru,Full-time,2024-11-25,1,900000,970000,77600,1047600,3,Active,,1.1,5-10 LPA
+EMP0079,1,20190520,Male,MBA,Support Associate,Associate,Pune,Full-time,2019-05-20,3,650000,1015000,81200,1096200,4,Active,,6.62,10-15 LPA
+EMP0080,2,20251010,Male,B.Com,Analytics Manager,Entry,Remote,Full-time,2025-10-10,1,680000,690000,34500,724500,4,Active,,0.22,5-10 LPA
+EMP0081,2,20220319,Female,MBA,Data Analyst,Entry,Hyderabad,Full-time,2022-03-19,1,860000,960000,0,960000,4,Exited,2023-10-21,1.59,5-10 LPA
+EMP0082,3,20210201,Male,B.Tech,QA Engineer,Associate,Remote,Full-time,2021-02-01,2,1575000,2195000,109750,2304750,5,Active,,4.91,15-25 LPA
+EMP0083,6,20210504,Male,MCA,Content Strategist,Entry,Mumbai,Intern,2021-05-04,1,545000,745000,59600,804600,2,Active,,4.66,5-10 LPA
+EMP0084,5,20220506,Male,MBA,HR Business Partner,Manager,Bengaluru,Full-time,2022-05-06,8,3560000,4560000,228000,4788000,4,Active,,3.66,25+ LPA
+EMP0085,4,20201123,Female,B.Tech,Accounts Executive,Associate,Remote,Full-time,2020-11-23,3,820000,1160000,0,1160000,4,Active,,5.1,10-15 LPA
+EMP0086,3,20200202,Male,B.Tech,Frontend Developer,Senior,Mumbai,Full-time,2020-02-02,6,1895000,2825000,141250,2966250,4,Active,,5.91,25+ LPA
+EMP0087,9,20220312,Female,B.Tech,Sales Executive,Senior,Bengaluru,Full-time,2022-03-12,5,1850000,1985000,99250,2084250,5,Exited,2023-03-31,1.05,15-25 LPA
+EMP0088,3,20221105,Female,M.Tech,QA Engineer,Senior,Bengaluru,Full-time,2022-11-05,6,1670000,2055000,164400,2219400,3,Exited,2025-12-04,3.08,15-25 LPA
+EMP0089,7,20190709,Male,MBA,Process Analyst,Senior,Noida,Full-time,2019-07-09,4,1245000,1930000,96500,2026500,3,Active,,6.48,15-25 LPA
+EMP0090,9,20240111,Male,B.Tech,Business Development Manager,Associate,Hyderabad,Full-time,2024-01-11,1,865000,990000,49500,1039500,5,Active,,1.97,5-10 LPA
+EMP0091,3,20210825,Male,B.Tech,Software Engineer,Entry,Hyderabad,Full-time,2021-08-25,0,565000,610000,30500,640500,3,Exited,2022-11-02,1.19,5-10 LPA
+EMP0092,3,20230304,Female,B.Tech,Frontend Developer,Associate,Bengaluru,Full-time,2023-03-04,3,1225000,1455000,145500,1600500,4,Exited,2025-09-19,2.55,10-15 LPA
+EMP0093,4,20190518,Male,B.Tech,Accounts Executive,Associate,Remote,Contract,2019-05-18,1,725000,1135000,90800,1225800,3,Active,,6.62,10-15 LPA
+EMP0094,1,20230219,Male,B.Sc,Support Lead,Associate,Bengaluru,Full-time,2023-02-19,1,795000,930000,46500,976500,4,Exited,2025-06-26,2.35,5-10 LPA
+EMP0095,1,20210628,Male,B.Tech,Support Lead,Manager,Bengaluru,Full-time,2021-06-28,10,2390000,3245000,0,3245000,2,Active,,4.51,25+ LPA
+EMP0096,5,20230910,Female,M.Tech,HR Executive,Associate,Noida,Full-time,2023-09-10,2,730000,855000,128250,983250,3,Active,,2.31,5-10 LPA
+EMP0097,1,20190826,Male,B.Com,Support Associate,Associate,Noida,Full-time,2019-08-26,2,530000,815000,81500,896500,3,Active,,6.35,5-10 LPA
+EMP0098,7,20210214,Male,MCA,Operations Manager,Associate,Hyderabad,Full-time,2021-02-14,2,610000,850000,42500,892500,4,Active,,4.88,5-10 LPA
+EMP0099,7,20240607,Male,B.Sc,Operations Executive,Associate,Noida,Full-time,2024-06-07,2,650000,725000,72500,797500,4,Active,,1.57,5-10 LPA
+EMP0100,2,20190612,Male,B.Sc,Analytics Manager,Associate,Mumbai,Full-time,2019-06-12,2,1340000,1665000,83250,1748250,3,Exited,2022-08-28,3.21,15-25 LPA
+EMP0101,3,20220118,Male,B.Tech,QA Engineer,Entry,Noida,Full-time,2022-01-18,1,700000,915000,91500,1006500,4,Active,,3.95,5-10 LPA
+EMP0102,8,20231214,Female,M.Sc,Associate Product Manager,Associate,Noida,Contract,2023-12-14,3,1390000,1595000,159500,1754500,2,Active,,2.05,15-25 LPA
+EMP0103,3,20231102,Female,MCA,Frontend Developer,Lead,Noida,Full-time,2023-11-02,9,3350000,3880000,194000,4074000,3,Active,,2.16,25+ LPA
+EMP0104,1,20241004,Female,MBA,Support Associate,Entry,Mumbai,Full-time,2024-10-04,1,500000,545000,54500,599500,5,Active,,1.24,5-10 LPA
+EMP0105,5,20220416,Male,B.Sc,HR Executive,Associate,Bengaluru,Full-time,2022-04-16,1,1000000,1120000,0,1120000,2,Exited,2023-12-10,1.65,10-15 LPA
+EMP0106,3,20221127,Female,B.Tech,Software Engineer,Manager,Noida,Full-time,2022-11-27,12,5585000,6855000,685500,7540500,3,Exited,2025-12-06,3.03,25+ LPA
+EMP0107,6,20231006,Female,B.Sc,Content Strategist,Entry,Mumbai,Full-time,2023-10-06,1,735000,850000,85000,935000,3,Exited,2025-11-24,2.14,5-10 LPA
+EMP0108,3,20240527,Male,B.Tech,Backend Developer,Associate,Pune,Full-time,2024-05-27,3,1450000,1615000,129200,1744200,3,Active,,1.6,15-25 LPA
+EMP0109,9,20220626,Female,BBA,Account Manager,Associate,Remote,Intern,2022-06-26,2,945000,1200000,60000,1260000,5,Active,,3.52,10-15 LPA
+EMP0110,8,20230902,Male,B.Sc,Associate Product Manager,Entry,Mumbai,Full-time,2023-09-02,1,845000,990000,79200,1069200,5,Active,,2.33,5-10 LPA
+EMP0111,2,20220914,Female,B.Tech,Data Scientist,Associate,Mumbai,Full-time,2022-09-14,2,1090000,1360000,136000,1496000,3,Active,,3.3,10-15 LPA
+EMP0112,3,20210418,Male,B.Tech,Frontend Developer,Manager,Noida,Full-time,2021-04-18,9,4335000,5960000,298000,6258000,2,Active,,4.7,25+ LPA
+EMP0113,3,20230805,Male,MBA,Backend Developer,Associate,Noida,Full-time,2023-08-05,1,1015000,1195000,59750,1254750,3,Active,,2.41,10-15 LPA
+EMP0114,3,20210913,Male,B.Tech,QA Engineer,Associate,Bengaluru,Full-time,2021-09-13,1,1195000,1330000,133000,1463000,5,Exited,2023-04-10,1.57,10-15 LPA
+EMP0115,9,20250711,Male,B.Tech,Business Development Manager,Senior,Mumbai,Full-time,2025-07-11,4,2110000,2180000,109000,2289000,3,Active,,0.47,15-25 LPA
+EMP0116,8,20240220,Male,M.Sc,Product Analyst,Associate,Hyderabad,Full-time,2024-02-20,1,1575000,1785000,89250,1874250,3,Active,,1.86,15-25 LPA
+EMP0117,9,20230425,Male,B.Sc,Sales Executive,Manager,Bengaluru,Full-time,2023-04-25,9,3355000,3525000,176250,3701250,3,Exited,2024-01-16,0.73,25+ LPA
+EMP0118,4,20200824,Male,B.Tech,Accounts Executive,Entry,Remote,Full-time,2020-08-24,1,435000,585000,29250,614250,4,Exited,2025-01-22,4.41,5-10 LPA
+EMP0119,4,20210113,Female,B.Com,Finance Manager,Associate,Mumbai,Full-time,2021-01-13,2,750000,915000,45750,960750,4,Exited,2024-01-03,2.97,5-10 LPA
+EMP0120,2,20220623,Male,B.Sc,Analytics Manager,Entry,Noida,Full-time,2022-06-23,1,685000,870000,130500,1000500,3,Active,,3.52,5-10 LPA
+EMP0121,5,20220305,Male,M.Sc,Talent Acquisition Specialist,Senior,Noida,Full-time,2022-03-05,3,1665000,2155000,107750,2262750,3,Active,,3.82,15-25 LPA
+EMP0122,3,20211023,Male,MBA,Software Engineer,Manager,Bengaluru,Contract,2021-10-23,11,4365000,4955000,495500,5450500,4,Exited,2023-09-05,1.87,25+ LPA
+EMP0123,3,20210706,Male,M.Tech,DevOps Engineer,Entry,Mumbai,Full-time,2021-07-06,1,715000,970000,97000,1067000,3,Active,,4.49,5-10 LPA
+EMP0124,5,20210228,Female,B.Sc,HR Business Partner,Lead,Pune,Contract,2021-02-28,6,2070000,2870000,143500,3013500,4,Active,,4.84,25+ LPA
+EMP0125,6,20241223,Female,BBA,Digital Marketing Specialist,Associate,Noida,Full-time,2024-12-23,1,965000,1035000,155250,1190250,2,Active,,1.02,10-15 LPA
+EMP0126,8,20240518,Male,B.Tech,Product Analyst,Lead,Bengaluru,Full-time,2024-05-18,9,4435000,4950000,495000,5445000,1,Active,,1.62,25+ LPA
+EMP0127,3,20220117,Male,Unknown,QA Engineer,Senior,Hyderabad,Full-time,2022-01-17,4,2005000,2230000,111500,2341500,4,Exited,2023-08-20,1.59,15-25 LPA
+EMP0128,5,20230902,Male,M.Tech,HR Executive,Lead,Noida,Full-time,2023-09-02,9,1850000,1955000,156400,2111400,3,Exited,2024-06-27,0.82,15-25 LPA
+EMP0129,8,20251018,Male,M.Sc,Associate Product Manager,Senior,Noida,Contract,2025-10-18,3,2805000,2845000,142250,2987250,2,Active,,0.2,25+ LPA
+EMP0130,3,20191203,Male,MBA,Software Engineer,Entry,Noida,Full-time,2019-12-03,0,570000,860000,68800,928800,3,Active,,6.08,5-10 LPA
+EMP0131,5,20220218,Female,MBA,HR Business Partner,Associate,Bengaluru,Full-time,2022-02-18,2,870000,1075000,107500,1182500,2,Exited,2025-04-11,3.14,10-15 LPA
+EMP0132,4,20241110,Male,BBA,Accounts Executive,Associate,Noida,Full-time,2024-11-10,1,970000,1050000,84000,1134000,2,Active,,1.14,10-15 LPA
+EMP0133,6,20190602,Male,B.Tech,Content Strategist,Senior,Pune,Full-time,2019-06-02,4,1145000,1345000,107600,1452600,4,Exited,2021-10-23,2.39,10-15 LPA
+EMP0134,8,20250627,Female,B.Com,Product Manager,Associate,Hyderabad,Contract,2025-06-27,2,1305000,1350000,108000,1458000,3,Active,,0.51,10-15 LPA
+EMP0136,3,20230509,Male,MBA,Frontend Developer,Senior,Bengaluru,Intern,2023-05-09,6,1895000,2265000,113250,2378250,3,Active,,2.65,15-25 LPA
+EMP0137,3,20251224,Male,B.Tech,Frontend Developer,Entry,Hyderabad,Full-time,2025-12-24,0,785000,785000,78500,863500,3,Active,,0.02,5-10 LPA
+EMP0138,8,20251027,Male,B.Com,Associate Product Manager,Director,Remote,Full-time,2025-10-27,13,7470000,7560000,604800,8164800,3,Active,,0.18,25+ LPA
+EMP0139,2,20250618,Female,B.Tech,Data Analyst,Entry,Noida,Full-time,2025-06-18,0,810000,840000,67200,907200,3,Active,,0.54,5-10 LPA
+EMP0140,3,20191003,Male,B.Tech,Frontend Developer,Entry,Hyderabad,Full-time,2019-10-03,0,485000,740000,0,740000,3,Active,,6.25,5-10 LPA
+EMP0141,7,20210823,Male,B.Tech,Operations Manager,Associate,Noida,Full-time,2021-08-23,1,650000,875000,43750,918750,3,Active,,4.36,5-10 LPA
+EMP0142,3,20190516,Male,M.Tech,Software Engineer,Associate,Pune,Full-time,2019-05-16,2,855000,1340000,107200,1447200,3,Active,,6.63,10-15 LPA
+EMP0143,3,20220203,Male,B.Tech,Backend Developer,Entry,Bengaluru,Contract,2022-02-03,0,670000,835000,0,835000,4,Exited,2025-05-14,3.27,5-10 LPA
+EMP0144,1,20230126,Female,BBA,Support Lead,Lead,Remote,Full-time,2023-01-26,6,2135000,2605000,208400,2813400,2,Active,,2.93,25+ LPA
+EMP0145,5,20220426,Female,B.Tech,HR Business Partner,Lead,Bengaluru,Contract,2022-04-26,9,2135000,2740000,219200,2959200,3,Active,,3.68,25+ LPA
+EMP0146,7,20210713,Male,B.Tech,Operations Manager,Associate,Mumbai,Full-time,2021-07-13,2,885000,1195000,95600,1290600,3,Active,,4.47,10-15 LPA
+EMP0147,3,20210401,Male,MCA,Backend Developer,Associate,Pune,Full-time,2021-04-01,3,1165000,1605000,160500,1765500,3,Active,,4.75,15-25 LPA
+EMP0148,3,20190419,Male,B.Tech,Software Engineer,Entry,Pune,Full-time,2019-04-19,0,540000,850000,68000,918000,3,Active,,6.7,5-10 LPA
+EMP0149,6,20210610,Male,BBA,Marketing Executive,Entry,Noida,Full-time,2021-06-10,0,440000,600000,30000,630000,3,Active,,4.56,5-10 LPA
+EMP0150,3,20190701,Male,MCA,DevOps Engineer,Senior,Remote,Intern,2019-07-01,3,1785000,2770000,0,2770000,3,Active,,6.5,25+ LPA
+EMP0151,9,20250103,Male,MCA,Sales Executive,Entry,Bengaluru,Full-time,2025-01-03,0,805000,860000,0,860000,5,Active,,0.99,5-10 LPA
+EMP0152,3,20221114,Male,MBA,Frontend Developer,Associate,Noida,Full-time,2022-11-14,3,1045000,1290000,64500,1354500,4,Active,,3.13,10-15 LPA
+EMP0153,2,20210406,Female,M.Tech,BI Developer,Associate,Remote,Full-time,2021-04-06,1,1100000,1390000,69500,1459500,3,Exited,2024-09-25,3.47,10-15 LPA
+EMP0154,5,20250708,Female,B.Com,Talent Acquisition Specialist,Associate,Bengaluru,Full-time,2025-07-08,1,1000000,1035000,82800,1117800,2,Active,,0.48,10-15 LPA
+EMP0155,4,20240904,Male,B.Com,Finance Manager,Manager,Hyderabad,Full-time,2024-09-04,11,5815000,6360000,508800,6868800,1,Active,,1.32,25+ LPA
+EMP0156,1,20200310,Female,B.Tech,Customer Success Executive,Entry,Noida,Full-time,2020-03-10,0,335000,480000,0,480000,1,Exited,2025-07-06,5.32,<5 LPA
+EMP0157,3,20250623,Male,MBA,Frontend Developer,Senior,Remote,Full-time,2025-06-23,5,2210000,2290000,0,2290000,4,Active,,0.52,15-25 LPA
+EMP0158,2,20250926,Male,MBA,Data Analyst,Manager,Noida,Full-time,2025-09-26,8,4890000,4980000,498000,5478000,2,Active,,0.26,25+ LPA
+EMP0159,3,20220328,Female,M.Sc,QA Engineer,Associate,Noida,Full-time,2022-03-28,2,1105000,1425000,114000,1539000,3,Active,,3.76,10-15 LPA
+EMP0160,3,20220712,Male,MBA,Frontend Developer,Associate,Noida,Contract,2022-07-12,2,1330000,1680000,168000,1848000,2,Active,,3.47,15-25 LPA
+EMP0161,9,20230305,Male,B.Tech,Account Manager,Entry,Mumbai,Full-time,2023-03-05,1,930000,1125000,0,1125000,3,Active,,2.83,10-15 LPA
+EMP0162,3,20251117,Male,B.Sc,Software Engineer,Senior,Noida,Full-time,2025-11-17,4,2535000,2555000,0,2555000,5,Active,,0.12,25+ LPA
+EMP0163,8,20250126,Female,B.Sc,Product Manager,Lead,Hyderabad,Full-time,2025-01-26,6,3275000,3485000,174250,3659250,5,Active,,0.93,25+ LPA
+EMP0164,3,20190813,Male,MBA,Frontend Developer,Senior,Noida,Full-time,2019-08-13,3,1780000,2090000,104500,2194500,3,Exited,2021-12-29,2.38,15-25 LPA
+EMP0165,9,20220325,Male,B.Sc,Account Manager,Entry,Noida,Full-time,2022-03-25,1,415000,535000,42800,577800,4,Active,,3.77,5-10 LPA
+EMP0166,2,20221126,Male,MCA,Analytics Manager,Associate,Remote,Full-time,2022-11-26,3,1295000,1595000,127600,1722600,2,Active,,3.1,15-25 LPA
+EMP0167,4,20250813,Male,B.Tech,Financial Analyst,Associate,Pune,Full-time,2025-08-13,3,1190000,1220000,61000,1281000,4,Active,,0.38,10-15 LPA
+EMP0168,6,20220809,Male,B.Tech,Marketing Executive,Associate,Noida,Contract,2022-08-09,1,735000,925000,74000,999000,4,Active,,3.39,5-10 LPA
+EMP0169,2,20240109,Male,B.Com,Data Analyst,Entry,Noida,Full-time,2024-01-09,1,920000,1050000,52500,1102500,3,Active,,1.98,10-15 LPA
+EMP0171,3,20200305,Male,B.Com,QA Engineer,Entry,Bengaluru,Full-time,2020-03-05,0,545000,805000,80500,885500,2,Exited,2025-11-30,5.74,5-10 LPA
+EMP0172,8,20220717,Male,B.Tech,Product Analyst,Senior,Mumbai,Full-time,2022-07-17,5,2705000,2805000,280500,3085500,4,Exited,2023-01-31,0.54,25+ LPA
+EMP0173,3,20250321,Male,B.Com,Frontend Developer,Entry,Noida,Intern,2025-03-21,0,815000,860000,0,860000,4,Active,,0.78,5-10 LPA
+EMP0174,3,20230822,Male,B.Com,Frontend Developer,Associate,Remote,Full-time,2023-08-22,1,1230000,1445000,72250,1517250,3,Active,,2.36,10-15 LPA
+EMP0175,3,20200810,Female,B.Tech,Backend Developer,Lead,Hyderabad,Intern,2020-08-10,9,2500000,3415000,0,3415000,3,Exited,2025-03-22,4.61,25+ LPA
+EMP0176,3,20220122,Female,B.Tech,Frontend Developer,Associate,Pune,Full-time,2022-01-22,1,1000000,1305000,104400,1409400,4,Active,,3.94,10-15 LPA
+EMP0177,4,20210721,Male,MCA,Financial Analyst,Lead,Mumbai,Full-time,2021-07-21,7,3360000,4540000,363200,4903200,2,Active,,4.45,25+ LPA
+EMP0178,3,20250212,Male,M.Tech,Software Engineer,Associate,Noida,Full-time,2025-02-12,1,1300000,1340000,107200,1447200,4,Exited,2025-07-21,0.44,10-15 LPA
+EMP0179,7,20210802,Male,MBA,Operations Manager,Senior,Hyderabad,Intern,2021-08-02,3,1155000,1555000,0,1555000,3,Active,,4.41,15-25 LPA
+EMP0180,9,20190524,Male,M.Tech,Sales Executive,Associate,Hyderabad,Full-time,2019-05-24,2,890000,1390000,111200,1501200,4,Active,,6.61,10-15 LPA
+EMP0181,3,20250823,Male,MBA,Software Engineer,Entry,Hyderabad,Full-time,2025-08-23,0,1015000,1040000,0,1040000,3,Active,,0.36,10-15 LPA
+EMP0182,8,20220510,Male,B.Com,Associate Product Manager,Lead,Pune,Full-time,2022-05-10,6,3490000,3700000,0,3700000,3,Exited,2023-03-20,0.86,25+ LPA
+EMP0183,4,20240226,Female,MCA,Finance Manager,Associate,Pune,Full-time,2024-02-26,2,950000,1075000,86000,1161000,3,Active,,1.85,10-15 LPA
+EMP0184,4,20241225,Male,MCA,Accounts Executive,Associate,Noida,Full-time,2024-12-25,2,995000,1055000,52750,1107750,3,Exited,2025-11-17,0.9,10-15 LPA
+EMP0185,3,20240215,Female,BBA,Backend Developer,Entry,Bengaluru,Full-time,2024-02-15,0,735000,835000,66800,901800,5,Active,,1.88,5-10 LPA
+EMP0186,3,20240816,Female,MCA,QA Engineer,Lead,Remote,Full-time,2024-08-16,8,3635000,3990000,199500,4189500,1,Active,,1.37,25+ LPA
+EMP0187,9,20220317,Female,B.Tech,Account Manager,Associate,Bengaluru,Full-time,2022-03-17,1,990000,1280000,102400,1382400,3,Active,,3.79,10-15 LPA
+EMP0188,6,20240107,Male,MBA,Content Strategist,Manager,Bengaluru,Full-time,2024-01-07,9,4825000,5405000,432400,5837400,3,Exited,2025-09-09,1.67,25+ LPA
+EMP0189,3,20250119,Male,BBA,Backend Developer,Entry,Pune,Full-time,2025-01-19,1,810000,865000,0,865000,5,Active,,0.95,5-10 LPA
+EMP0190,3,20210120,Male,B.Sc,QA Engineer,Lead,Noida,Full-time,2021-01-20,8,3570000,4195000,335600,4530600,2,Exited,2023-06-08,2.38,25+ LPA
+EMP0191,2,20221222,Male,MBA,Analytics Manager,Lead,Noida,Full-time,2022-12-22,8,3560000,4370000,0,4370000,4,Active,,3.03,25+ LPA
+EMP0192,3,20251015,Male,B.Tech,Backend Developer,Senior,Bengaluru,Full-time,2025-10-15,4,2810000,2850000,285000,3135000,4,Active,,0.21,25+ LPA
+EMP0193,1,20230525,Female,B.Tech,Customer Success Executive,Entry,Remote,Full-time,2023-05-25,1,305000,365000,36500,401500,4,Active,,2.6,<5 LPA
+EMP0194,9,20211011,Male,M.Sc,Sales Executive,Associate,Bengaluru,Full-time,2021-10-11,1,1075000,1430000,114400,1544400,4,Active,,4.22,10-15 LPA
+EMP0195,6,20221009,Female,BBA,Digital Marketing Specialist,Lead,Remote,Full-time,2022-10-09,7,2110000,2625000,131250,2756250,4,Active,,3.23,25+ LPA
+EMP0196,2,20221011,Male,BBA,BI Developer,Associate,Bengaluru,Full-time,2022-10-11,3,1500000,1865000,93250,1958250,3,Active,,3.22,15-25 LPA
+EMP0197,9,20240413,Male,B.Tech,Business Development Manager,Associate,Mumbai,Full-time,2024-04-13,2,1415000,1590000,79500,1669500,4,Active,,1.72,15-25 LPA
+EMP0198,3,20221107,Male,M.Tech,Backend Developer,Associate,Remote,Full-time,2022-11-07,3,1355000,1660000,83000,1743000,4,Exited,2025-11-02,2.99,15-25 LPA
+EMP0199,5,20210216,Female,M.Sc,HR Executive,Associate,Remote,Full-time,2021-02-16,2,1010000,1135000,90800,1225800,5,Exited,2022-10-27,1.69,10-15 LPA
+EMP0200,3,20240419,Male,B.Tech,Software Engineer,Associate,Hyderabad,Full-time,2024-04-19,2,1275000,1430000,0,1430000,3,Active,,1.7,10-15 LPA
+EMP0201,9,20220212,Female,MBA,Account Manager,Associate,Bengaluru,Full-time,2022-02-12,1,1230000,1600000,160000,1760000,3,Active,,3.88,15-25 LPA
+EMP0202,4,20220127,Female,M.Sc,Financial Analyst,Entry,Noida,Full-time,2022-01-27,0,425000,555000,44400,599400,4,Active,,3.93,5-10 LPA
+EMP0203,9,20200423,Male,MBA,Sales Executive,Senior,Remote,Intern,2020-04-23,3,1680000,2470000,0,2470000,4,Active,,5.69,15-25 LPA
+EMP0204,7,20220816,Female,BBA,Operations Executive,Entry,Pune,Full-time,2022-08-16,1,505000,570000,28500,598500,4,Exited,2024-05-26,1.78,5-10 LPA
+EMP0205,6,20221020,Male,BBA,Content Strategist,Associate,Remote,Full-time,2022-10-20,1,710000,880000,70400,950400,4,Active,,3.2,5-10 LPA
+EMP0206,1,20230218,Female,B.Tech,Support Associate,Associate,Noida,Full-time,2023-02-18,1,765000,930000,93000,1023000,4,Active,,2.87,5-10 LPA
+EMP0207,3,20210708,Male,B.Tech,QA Engineer,Entry,Hyderabad,Intern,2021-07-08,0,720000,975000,78000,1053000,3,Active,,4.48,5-10 LPA
+EMP0208,3,20210627,Male,M.Tech,Frontend Developer,Senior,Pune,Full-time,2021-06-27,5,2325000,3155000,157750,3312750,2,Active,,4.51,25+ LPA
+EMP0209,4,20210311,Female,B.Sc,Finance Manager,Associate,Bengaluru,Full-time,2021-03-11,2,1165000,1220000,122000,1342000,3,Exited,2021-11-09,0.67,10-15 LPA
+EMP0210,4,20220901,Female,B.Tech,Financial Analyst,Manager,Pune,Full-time,2022-09-01,10,4245000,5320000,266000,5586000,3,Active,,3.33,25+ LPA
+EMP0211,1,20220112,Female,B.Sc,Support Associate,Entry,Hyderabad,Full-time,2022-01-12,0,360000,390000,0,390000,2,Exited,2023-04-08,1.23,<5 LPA
+EMP0212,9,20210115,Female,MCA,Account Manager,Associate,Hyderabad,Full-time,2021-01-15,2,790000,1085000,162750,1247750,2,Exited,2025-09-20,4.68,10-15 LPA
+EMP0213,1,20220518,Female,M.Tech,Support Lead,Entry,Hyderabad,Contract,2022-05-18,0,400000,510000,0,510000,5,Active,,3.62,5-10 LPA
+EMP0214,9,20230804,Male,B.Tech,Sales Executive,Senior,Noida,Intern,2023-08-04,4,1700000,2000000,0,2000000,2,Active,,2.41,15-25 LPA
+EMP0216,2,20191224,Male,B.Tech,Data Scientist,Entry,Bengaluru,Full-time,2019-12-24,0,595000,785000,117750,902750,4,Exited,2024-01-31,4.1,5-10 LPA
+EMP0217,3,20250606,Male,MBA,Backend Developer,Senior,Noida,Contract,2025-06-06,4,2565000,2635000,0,2635000,4,Exited,2025-11-01,0.41,25+ LPA
+EMP0218,3,20210728,Female,MCA,QA Engineer,Associate,Bengaluru,Full-time,2021-07-28,1,1085000,1465000,117200,1582200,4,Active,,4.43,10-15 LPA
+EMP0219,5,20210115,Female,B.Com,HR Business Partner,Lead,Hyderabad,Full-time,2021-01-15,8,2830000,3495000,349500,3844500,4,Exited,2024-03-03,3.13,25+ LPA
+EMP0220,2,20220805,Male,BBA,Data Scientist,Associate,Hyderabad,Full-time,2022-08-05,1,1385000,1480000,0,1480000,4,Exited,2023-07-26,0.97,10-15 LPA
+EMP0221,9,20240407,Female,M.Tech,Business Development Manager,Entry,Noida,Contract,2024-04-07,0,605000,680000,0,680000,3,Active,,1.73,5-10 LPA
+EMP0222,3,20220705,Male,BBA,DevOps Engineer,Associate,Pune,Full-time,2022-07-05,1,1165000,1475000,0,1475000,3,Active,,3.49,10-15 LPA
+EMP0224,8,20211114,Male,B.Com,Associate Product Manager,Senior,Remote,Full-time,2021-11-14,3,1975000,2610000,130500,2740500,3,Active,,4.13,25+ LPA
+EMP0225,9,20250518,Male,B.Sc,Account Manager,Associate,Bengaluru,Full-time,2025-05-18,1,1040000,1085000,162750,1247750,4,Active,,0.62,10-15 LPA
+EMP0226,5,20220703,Female,M.Tech,HR Executive,Lead,Remote,Full-time,2022-07-03,8,2075000,2630000,131500,2761500,3,Active,,3.5,25+ LPA
+EMP0227,8,20251122,Female,B.Tech,Product Manager,Associate,Remote,Full-time,2025-11-22,1,1175000,1185000,59250,1244250,2,Active,,0.11,10-15 LPA
+EMP0228,1,20240802,Female,MCA,Support Associate,Entry,Remote,Full-time,2024-08-02,1,345000,380000,30400,410400,4,Active,,1.41,<5 LPA
+EMP0229,8,20240309,Female,B.Sc,Product Analyst,Senior,Noida,Full-time,2024-03-09,6,2750000,3110000,155500,3265500,3,Active,,1.81,25+ LPA
+EMP0230,3,20221116,Male,MBA,Frontend Developer,Senior,Remote,Full-time,2022-11-16,3,1895000,2340000,117000,2457000,3,Active,,3.12,15-25 LPA
+EMP0231,3,20240802,Female,B.Tech,DevOps Engineer,Director,Noida,Full-time,2024-08-02,12,8575000,9435000,471750,9906750,2,Active,,1.41,25+ LPA
+EMP0232,3,20191114,Female,M.Tech,Software Engineer,Associate,Noida,Full-time,2019-11-14,1,815000,1235000,0,1235000,3,Active,,6.13,10-15 LPA
+EMP0233,3,20240917,Male,B.Sc,DevOps Engineer,Senior,Remote,Full-time,2024-09-17,5,1985000,2165000,324750,2489750,3,Exited,2025-12-24,1.27,15-25 LPA
+EMP0234,9,20200901,Female,B.Tech,Sales Executive,Entry,Noida,Full-time,2020-09-01,0,495000,680000,54400,734400,3,Exited,2025-04-24,4.64,5-10 LPA
+EMP0235,9,20250916,Male,B.Sc,Business Development Manager,Entry,Noida,Full-time,2025-09-16,0,560000,570000,0,570000,2,Active,,0.29,5-10 LPA
+EMP0236,3,20240719,Male,B.Tech,Backend Developer,Associate,Pune,Full-time,2024-07-19,1,1950000,2120000,212000,2332000,4,Exited,2025-10-16,1.24,15-25 LPA
+EMP0237,3,20210810,Female,B.Tech,Frontend Developer,Senior,Pune,Full-time,2021-08-10,4,1785000,1890000,283500,2173500,3,Exited,2022-06-21,0.86,15-25 LPA
+EMP0238,2,20231123,Female,MBA,BI Developer,Associate,Remote,Full-time,2023-11-23,1,1020000,1175000,176250,1351250,3,Active,,2.11,10-15 LPA
+EMP0239,3,20240125,Female,M.Tech,Backend Developer,Associate,Noida,Full-time,2024-01-25,3,1405000,1485000,74250,1559250,3,Exited,2024-11-20,0.82,10-15 LPA
+EMP0240,3,20201203,Male,MBA,Frontend Developer,Senior,Remote,Full-time,2020-12-03,4,1765000,2490000,199200,2689200,3,Active,,5.08,15-25 LPA
+EMP0241,3,20210105,Male,B.Tech,Software Engineer,Senior,Noida,Full-time,2021-01-05,3,1930000,2705000,216400,2921400,3,Active,,4.99,25+ LPA
+EMP0242,9,20240613,Female,B.Tech,Account Manager,Associate,Remote,Intern,2024-06-13,3,1055000,1170000,0,1170000,2,Active,,1.55,10-15 LPA
+EMP0243,3,20191123,Female,B.Tech,Software Engineer,Entry,Hyderabad,Full-time,2019-11-23,1,650000,980000,0,980000,3,Active,,6.11,5-10 LPA
+EMP0244,3,20240721,Male,B.Tech,QA Engineer,Associate,Pune,Contract,2024-07-21,1,1310000,1445000,72250,1517250,1,Active,,1.45,10-15 LPA
+EMP0245,3,20221123,Male,B.Tech,Software Engineer,Associate,Bengaluru,Full-time,2022-11-23,1,1295000,1600000,128000,1728000,4,Active,,3.1,15-25 LPA
+EMP0246,9,20190203,Female,BBA,Sales Executive,Senior,Bengaluru,Full-time,2019-02-03,6,1830000,2920000,0,2920000,4,Active,,6.91,25+ LPA
+EMP0247,2,20230420,Female,B.Sc,Data Analyst,Associate,Hyderabad,Full-time,2023-04-20,1,1120000,1345000,134500,1479500,2,Active,,2.7,10-15 LPA
+EMP0248,9,20250625,Male,B.Com,Business Development Manager,Associate,Noida,Full-time,2025-06-25,1,1210000,1255000,100400,1355400,3,Active,,0.52,10-15 LPA
+EMP0249,1,20200807,Male,B.Tech,Support Lead,Associate,Bengaluru,Full-time,2020-08-07,3,630000,910000,0,910000,2,Active,,5.4,5-10 LPA
+EMP0250,7,20251004,Female,M.Tech,Process Analyst,Associate,Remote,Full-time,2025-10-04,2,950000,965000,77200,1042200,2,Active,,0.24,5-10 LPA
+EMP0251,2,20240102,Male,B.Sc,Data Scientist,Entry,Hyderabad,Full-time,2024-01-02,1,915000,1045000,0,1045000,4,Active,,2.0,10-15 LPA
+EMP0252,1,20231205,Female,B.Tech,Support Associate,Lead,Hyderabad,Full-time,2023-12-05,7,2355000,2710000,216800,2926800,3,Active,,2.07,25+ LPA
+EMP0253,3,20250401,Male,M.Tech,QA Engineer,Entry,Bengaluru,Full-time,2025-04-01,1,885000,930000,0,930000,5,Active,,0.75,5-10 LPA
+EMP0254,4,20191016,Female,MBA,Accounts Executive,Manager,Remote,Full-time,2019-10-16,9,2875000,3515000,175750,3690750,3,Exited,2022-10-08,2.98,25+ LPA
+EMP0255,1,20230523,Male,MCA,Customer Success Executive,Associate,Bengaluru,Full-time,2023-05-23,2,715000,855000,42750,897750,4,Active,,2.61,5-10 LPA
+EMP0256,7,20240809,Male,B.Tech,Operations Manager,Associate,Pune,Full-time,2024-08-09,3,1020000,1120000,0,1120000,4,Active,,1.39,10-15 LPA
+EMP0257,5,20250524,Male,BBA,Talent Acquisition Specialist,Senior,Bengaluru,Full-time,2025-05-24,6,1880000,1960000,196000,2156000,4,Active,,0.61,15-25 LPA
+EMP0258,3,20251213,Female,B.Com,QA Engineer,Manager,Pune,Full-time,2025-12-13,12,5755000,5775000,577500,6352500,2,Active,,0.05,25+ LPA
+EMP0259,2,20200222,Female,B.Com,Data Analyst,Associate,Bengaluru,Full-time,2020-02-22,2,1350000,1885000,188500,2073500,3,Exited,2025-02-04,4.95,15-25 LPA
+EMP0260,9,20250705,Male,B.Com,Business Development Manager,Entry,Bengaluru,Intern,2025-07-05,1,570000,590000,0,590000,4,Active,,0.49,5-10 LPA
+EMP0261,7,20220402,Male,B.Com,Process Analyst,Associate,Bengaluru,Full-time,2022-04-02,3,770000,990000,99000,1089000,3,Active,,3.75,5-10 LPA
+EMP0262,1,20221020,Female,B.Sc,Support Associate,Senior,Mumbai,Full-time,2022-10-20,3,1285000,1395000,139500,1534500,3,Exited,2024-01-04,1.21,10-15 LPA
+EMP0263,5,20240510,Female,B.Com,HR Business Partner,Entry,Pune,Full-time,2024-05-10,1,570000,635000,31750,666750,4,Active,,1.64,5-10 LPA
+EMP0264,2,20191216,Male,B.Tech,Data Scientist,Senior,Noida,Full-time,2019-12-16,6,1860000,2800000,140000,2940000,5,Active,,6.04,25+ LPA
+EMP0265,3,20210304,Male,BBA,DevOps Engineer,Entry,Bengaluru,Full-time,2021-03-04,0,570000,790000,39500,829500,2,Active,,4.83,5-10 LPA
+EMP0266,2,20210605,Male,M.Tech,Analytics Manager,Manager,Hyderabad,Full-time,2021-06-05,12,5020000,6840000,0,6840000,5,Active,,4.57,25+ LPA
+EMP0268,4,20211022,Female,B.Tech,Finance Manager,Associate,Bengaluru,Full-time,2021-10-22,1,830000,1100000,55000,1155000,4,Active,,4.19,10-15 LPA
+EMP0269,3,20250803,Female,B.Sc,Backend Developer,Entry,Remote,Full-time,2025-08-03,0,830000,855000,42750,897750,4,Active,,0.41,5-10 LPA
+EMP0270,2,20250426,Female,B.Sc,BI Developer,Associate,Mumbai,Full-time,2025-04-26,2,1665000,1705000,85250,1790250,2,Exited,2025-08-31,0.35,15-25 LPA
+EMP0271,2,20220107,Male,B.Sc,Data Scientist,Manager,Hyderabad,Full-time,2022-01-07,11,6245000,8175000,0,8175000,3,Active,,3.98,25+ LPA
+EMP0272,7,20240109,Male,M.Tech,Operations Executive,Entry,Hyderabad,Full-time,2024-01-09,0,535000,610000,61000,671000,5,Active,,1.98,5-10 LPA
+EMP0273,4,20241023,Male,MBA,Accounts Executive,Lead,Mumbai,Full-time,2024-10-23,9,3145000,3410000,341000,3751000,5,Active,,1.19,25+ LPA
+EMP0274,3,20251113,Male,B.Tech,Frontend Developer,Senior,Pune,Full-time,2025-11-13,4,3010000,3035000,303500,3338500,3,Active,,0.13,25+ LPA
+EMP0275,3,20220104,Male,B.Tech,QA Engineer,Entry,Mumbai,Full-time,2022-01-04,1,755000,990000,49500,1039500,4,Active,,3.99,5-10 LPA
+EMP0276,8,20211103,Female,B.Tech,Product Analyst,Associate,Bengaluru,Full-time,2021-11-03,1,965000,1280000,128000,1408000,3,Active,,4.16,10-15 LPA
+EMP0277,2,20251212,Male,M.Tech,BI Developer,Senior,Hyderabad,Full-time,2025-12-12,5,2270000,2280000,342000,2622000,2,Active,,0.05,15-25 LPA
+EMP0278,7,20221103,Male,B.Tech,Operations Manager,Manager,Bengaluru,Full-time,2022-11-03,8,3480000,4310000,0,4310000,2,Active,,3.16,25+ LPA
+EMP0279,9,20240501,Female,B.Tech,Sales Executive,Senior,Pune,Full-time,2024-05-01,4,1895000,2120000,169600,2289600,4,Active,,1.67,15-25 LPA
+EMP0280,1,20200701,Female,B.Tech,Support Associate,Senior,Hyderabad,Full-time,2020-07-01,3,1165000,1690000,169000,1859000,4,Active,,5.5,15-25 LPA
+EMP0281,6,20240709,Male,B.Com,Content Strategist,Associate,Noida,Full-time,2024-07-09,1,760000,840000,42000,882000,3,Active,,1.48,5-10 LPA
+EMP0282,8,20240318,Male,MCA,Product Manager,Senior,Noida,Full-time,2024-03-18,4,2400000,2710000,216800,2926800,4,Active,,1.79,25+ LPA
+EMP0283,3,20210524,Male,M.Tech,QA Engineer,Entry,Bengaluru,Full-time,2021-05-24,0,810000,925000,46250,971250,1,Exited,2023-05-05,1.95,5-10 LPA
+EMP0284,6,20210701,Female,B.Tech,Marketing Executive,Associate,Remote,Full-time,2021-07-01,1,610000,825000,123750,948750,3,Active,,4.5,5-10 LPA
+EMP0285,3,20220904,Male,Unknown,QA Engineer,Manager,Noida,Intern,2022-09-04,10,5065000,6340000,634000,6974000,5,Active,,3.32,25+ LPA
+EMP0286,3,20220724,Male,B.Tech,Frontend Developer,Entry,Pune,Full-time,2022-07-24,1,475000,600000,60000,660000,4,Active,,3.44,5-10 LPA
+EMP0287,9,20241106,Male,M.Sc,Account Manager,Associate,Pune,Full-time,2024-11-06,2,1295000,1400000,70000,1470000,3,Active,,1.15,10-15 LPA
+EMP0288,9,20220325,Female,BBA,Sales Executive,Associate,Pune,Full-time,2022-03-25,3,1285000,1660000,0,1660000,3,Active,,3.77,15-25 LPA
+EMP0289,9,20190616,Male,B.Tech,Sales Executive,Associate,Hyderabad,Full-time,2019-06-16,1,580000,905000,45250,950250,3,Active,,6.54,5-10 LPA
+EMP0290,9,20210125,Male,MCA,Business Development Manager,Entry,Remote,Full-time,2021-01-25,1,475000,665000,53200,718200,5,Active,,4.93,5-10 LPA
+EMP0291,1,20210221,Female,B.Com,Support Lead,Entry,Bengaluru,Full-time,2021-02-21,0,360000,500000,25000,525000,2,Active,,4.86,<5 LPA
+EMP0292,1,20210118,Male,B.Tech,Customer Success Executive,Entry,Hyderabad,Full-time,2021-01-18,0,330000,420000,33600,453600,3,Exited,2024-07-19,3.5,<5 LPA
+EMP0293,2,20221214,Female,B.Tech,Data Analyst,Entry,Bengaluru,Full-time,2022-12-14,1,705000,865000,0,865000,3,Active,,3.05,5-10 LPA
+EMP0294,2,20221007,Male,B.Tech,Data Scientist,Entry,Pune,Full-time,2022-10-07,0,655000,700000,35000,735000,3,Exited,2023-10-17,1.03,5-10 LPA
+EMP0295,1,20230305,Female,B.Tech,Customer Success Executive,Entry,Hyderabad,Full-time,2023-03-05,1,465000,565000,56500,621500,4,Active,,2.83,5-10 LPA
+EMP0296,1,20221111,Male,B.Tech,Support Associate,Senior,Pune,Full-time,2022-11-11,5,1475000,1825000,182500,2007500,3,Active,,3.14,15-25 LPA
+EMP0297,7,20201111,Female,B.Sc,Operations Executive,Associate,Pune,Contract,2020-11-11,3,765000,915000,73200,988200,3,Exited,2023-07-01,2.63,5-10 LPA
+EMP0298,8,20211221,Male,B.Tech,Associate Product Manager,Lead,Mumbai,Full-time,2021-12-21,6,3200000,4200000,0,4200000,4,Active,,4.03,25+ LPA
+EMP0299,2,20210512,Male,M.Tech,Data Analyst,Senior,Remote,Full-time,2021-05-12,5,2250000,2365000,0,2365000,3,Exited,2022-02-08,0.74,15-25 LPA
+EMP0300,2,20210725,Female,B.Tech,Data Scientist,Entry,Pune,Full-time,2021-07-25,1,650000,875000,87500,962500,3,Active,,4.44,5-10 LPA
+EMP0301,3,20230803,Male,B.Tech,QA Engineer,Associate,Hyderabad,Contract,2023-08-03,2,1215000,1430000,0,1430000,4,Active,,2.41,10-15 LPA
+EMP0302,5,20211025,Female,BBA,Talent Acquisition Specialist,Lead,Hyderabad,Full-time,2021-10-25,9,2230000,2960000,236800,3196800,5,Active,,4.18,25+ LPA
+EMP0303,4,20250225,Male,M.Tech,Financial Analyst,Lead,Bengaluru,Full-time,2025-02-25,6,3685000,3900000,195000,4095000,3,Active,,0.85,25+ LPA
+EMP0304,9,20250905,Female,B.Sc,Account Manager,Entry,Hyderabad,Full-time,2025-09-05,1,650000,665000,0,665000,4,Active,,0.32,5-10 LPA
+EMP0305,8,20230514,Male,B.Tech,Product Manager,Associate,Bengaluru,Full-time,2023-05-14,2,1560000,1715000,137200,1852200,3,Exited,2024-10-13,1.42,15-25 LPA
+EMP0306,7,20210113,Male,M.Tech,Process Analyst,Associate,Hyderabad,Intern,2021-01-13,3,820000,1145000,57250,1202250,4,Active,,4.96,10-15 LPA
+EMP0307,9,20231106,Male,M.Sc,Business Development Manager,Senior,Remote,Full-time,2023-11-06,5,1730000,2000000,0,2000000,2,Active,,2.15,15-25 LPA
+EMP0308,9,20231023,Male,B.Tech,Business Development Manager,Entry,Pune,Full-time,2023-10-23,1,560000,595000,59500,654500,2,Exited,2024-08-27,0.85,5-10 LPA
+EMP0309,9,20210103,Female,B.Sc,Account Manager,Senior,Pune,Full-time,2021-01-03,5,1755000,2460000,196800,2656800,3,Active,,4.99,15-25 LPA
+EMP0311,1,20240117,Male,M.Tech,Support Associate,Entry,Pune,Full-time,2024-01-17,1,420000,480000,48000,528000,3,Active,,1.95,<5 LPA
+EMP0312,9,20250128,Female,B.Tech,Account Manager,Senior,Bengaluru,Full-time,2025-01-28,3,2205000,2345000,0,2345000,1,Active,,0.92,15-25 LPA
+EMP0313,8,20251115,Male,B.Sc,Product Analyst,Manager,Bengaluru,Full-time,2025-11-15,10,5450000,5495000,549500,6044500,4,Active,,0.13,25+ LPA
+EMP0314,1,20250325,Female,M.Tech,Support Lead,Associate,Mumbai,Full-time,2025-03-25,1,865000,910000,72800,982800,2,Active,,0.77,5-10 LPA
+EMP0315,7,20211201,Female,BBA,Process Analyst,Entry,Remote,Full-time,2021-12-01,1,505000,600000,30000,630000,3,Exited,2024-07-05,2.59,5-10 LPA
+EMP0316,9,20241223,Male,B.Sc,Account Manager,Senior,Bengaluru,Contract,2024-12-23,4,1945000,2085000,166800,2251800,3,Active,,1.02,15-25 LPA
+EMP0317,4,20190713,Female,MBA,Finance Manager,Entry,Mumbai,Full-time,2019-07-13,1,575000,890000,0,890000,3,Active,,6.47,5-10 LPA
+EMP0318,9,20251116,Male,MBA,Sales Executive,Entry,Pune,Full-time,2025-11-16,1,710000,715000,0,715000,1,Active,,0.12,5-10 LPA
+EMP0319,9,20200703,Male,M.Sc,Business Development Manager,Senior,Noida,Full-time,2020-07-03,3,1255000,1820000,91000,1911000,2,Active,,5.49,15-25 LPA
+EMP0320,6,20241215,Female,B.Com,Marketing Executive,Entry,Remote,Full-time,2024-12-15,1,440000,470000,70500,540500,4,Active,,1.04,<5 LPA
+EMP0321,3,20200502,Female,BBA,Backend Developer,Associate,Hyderabad,Full-time,2020-05-02,1,1245000,1825000,91250,1916250,5,Active,,5.66,15-25 LPA
+EMP0322,3,20210605,Female,M.Tech,QA Engineer,Associate,Bengaluru,Full-time,2021-06-05,1,1310000,1785000,89250,1874250,4,Active,,4.57,15-25 LPA
+EMP0323,9,20220213,Male,MBA,Account Manager,Senior,Bengaluru,Full-time,2022-02-13,6,2005000,2605000,130250,2735250,4,Active,,3.88,25+ LPA
+EMP0324,7,20200501,Female,MBA,Operations Manager,Associate,Mumbai,Full-time,2020-05-01,2,595000,620000,0,620000,3,Exited,2020-12-08,0.61,5-10 LPA
+EMP0325,2,20210715,Female,B.Tech,Analytics Manager,Entry,Hyderabad,Contract,2021-07-15,0,555000,630000,63000,693000,3,Exited,2023-06-06,1.89,5-10 LPA
+EMP0326,9,20210409,Male,M.Sc,Sales Executive,Associate,Mumbai,Full-time,2021-04-09,2,995000,1370000,68500,1438500,3,Active,,4.73,10-15 LPA
+EMP0327,9,20251217,Female,B.Tech,Business Development Manager,Associate,Noida,Full-time,2025-12-17,2,1155000,1160000,116000,1276000,3,Active,,0.04,10-15 LPA
+EMP0328,8,20210217,Female,M.Sc,Product Analyst,Associate,Remote,Full-time,2021-02-17,2,1055000,1465000,117200,1582200,2,Active,,4.87,10-15 LPA
+EMP0329,9,20211012,Male,B.Tech,Account Manager,Senior,Hyderabad,Full-time,2021-10-12,6,1375000,1830000,183000,2013000,2,Active,,4.22,15-25 LPA
+EMP0330,2,20251225,Male,B.Com,Data Analyst,Associate,Hyderabad,Full-time,2025-12-25,3,1535000,1535000,153500,1688500,1,Active,,0.02,15-25 LPA
+EMP0331,8,20200523,Female,BBA,Product Manager,Senior,Bengaluru,Full-time,2020-05-23,4,2730000,3990000,0,3990000,2,Active,,5.61,25+ LPA
+EMP0332,2,20240315,Male,M.Tech,Data Analyst,Associate,Bengaluru,Full-time,2024-03-15,3,1550000,1750000,140000,1890000,4,Active,,1.8,15-25 LPA
+EMP0334,1,20211206,Female,M.Tech,Support Associate,Associate,Bengaluru,Full-time,2021-12-06,1,570000,750000,37500,787500,4,Active,,4.07,5-10 LPA
+EMP0335,4,20241201,Female,Unknown,Accounts Executive,Senior,Noida,Full-time,2024-12-01,6,1925000,2070000,0,2070000,3,Active,,1.08,15-25 LPA
+EMP0336,9,20200413,Female,B.Com,Account Manager,Associate,Mumbai,Full-time,2020-04-13,3,980000,1445000,144500,1589500,4,Active,,5.72,10-15 LPA
+EMP0337,1,20221103,Male,M.Tech,Customer Success Executive,Senior,Pune,Full-time,2022-11-03,3,1165000,1445000,72250,1517250,5,Active,,3.16,10-15 LPA
+EMP0338,8,20220810,Male,B.Tech,Product Manager,Entry,Bengaluru,Full-time,2022-08-10,1,590000,740000,0,740000,5,Active,,3.39,5-10 LPA
+EMP0339,7,20220425,Male,B.Com,Operations Executive,Associate,Pune,Full-time,2022-04-25,2,820000,1050000,0,1050000,4,Active,,3.69,10-15 LPA
+EMP0340,7,20250414,Male,B.Tech,Process Analyst,Entry,Hyderabad,Full-time,2025-04-14,0,575000,605000,0,605000,3,Active,,0.71,5-10 LPA
+EMP0341,6,20210108,Male,M.Sc,Marketing Executive,Entry,Bengaluru,Full-time,2021-01-08,0,460000,545000,27250,572250,4,Exited,2023-07-20,2.53,5-10 LPA
+EMP0342,4,20221007,Female,M.Tech,Finance Manager,Entry,Noida,Contract,2022-10-07,0,495000,615000,30750,645750,2,Active,,3.23,5-10 LPA
+EMP0343,9,20221120,Female,B.Tech,Sales Executive,Associate,Mumbai,Full-time,2022-11-20,1,1100000,1360000,0,1360000,2,Active,,3.11,10-15 LPA
+EMP0344,3,20190919,Male,M.Tech,DevOps Engineer,Lead,Remote,Full-time,2019-09-19,7,2770000,4235000,211750,4446750,4,Active,,6.28,25+ LPA
+EMP0345,7,20220607,Male,B.Sc,Operations Manager,Associate,Pune,Full-time,2022-06-07,2,900000,1145000,57250,1202250,2,Active,,3.57,10-15 LPA
+EMP0346,8,20240311,Female,B.Sc,Associate Product Manager,Entry,Bengaluru,Full-time,2024-03-11,0,830000,940000,75200,1015200,2,Active,,1.81,5-10 LPA
+EMP0347,8,20230122,Male,B.Sc,Product Analyst,Associate,Bengaluru,Contract,2023-01-22,2,1350000,1645000,82250,1727250,3,Active,,2.94,15-25 LPA
+EMP0348,7,20190209,Male,B.Tech,Process Analyst,Senior,Pune,Full-time,2019-02-09,4,1450000,1970000,98500,2068500,4,Exited,2023-08-15,4.51,15-25 LPA
+EMP0349,7,20220403,Male,MCA,Process Analyst,Entry,Noida,Full-time,2022-04-03,0,410000,530000,79500,609500,3,Active,,3.75,5-10 LPA
+EMP0350,9,20220316,Male,B.Sc,Business Development Manager,Manager,Hyderabad,Full-time,2022-03-16,11,3425000,3980000,199000,4179000,1,Exited,2024-06-06,2.23,25+ LPA
+EMP0351,3,20210816,Male,MCA,QA Engineer,Associate,Noida,Full-time,2021-08-16,1,1515000,2035000,162800,2197800,2,Active,,4.38,15-25 LPA
+EMP0352,6,20211225,Female,MBA,Content Strategist,Associate,Noida,Full-time,2021-12-25,2,920000,1020000,51000,1071000,2,Exited,2023-06-22,1.49,10-15 LPA
+EMP0353,8,20220722,Male,B.Com,Associate Product Manager,Senior,Pune,Contract,2022-07-22,4,2365000,2985000,149250,3134250,1,Active,,3.44,25+ LPA
+EMP0354,3,20230913,Male,B.Sc,QA Engineer,Associate,Hyderabad,Full-time,2023-09-13,1,1375000,1605000,160500,1765500,5,Active,,2.3,15-25 LPA
+EMP0355,9,20240406,Female,B.Tech,Sales Executive,Entry,Pune,Full-time,2024-04-06,1,635000,700000,35000,735000,3,Exited,2025-10-02,1.49,5-10 LPA
+EMP0356,2,20230225,Male,B.Tech,Analytics Manager,Associate,Noida,Full-time,2023-02-25,3,1750000,2120000,318000,2438000,3,Active,,2.85,15-25 LPA
+EMP0357,6,20221108,Female,B.Tech,Content Strategist,Entry,Bengaluru,Full-time,2022-11-08,0,570000,705000,56400,761400,3,Active,,3.15,5-10 LPA
+EMP0358,3,20220707,Male,B.Tech,Backend Developer,Senior,Hyderabad,Full-time,2022-07-07,6,2080000,2635000,210800,2845800,3,Active,,3.49,25+ LPA
+EMP0359,7,20240518,Male,B.Tech,Operations Manager,Lead,Noida,Full-time,2024-05-18,9,3410000,3805000,190250,3995250,3,Active,,1.62,25+ LPA
+EMP0360,7,20210220,Male,B.Tech,Operations Manager,Senior,Hyderabad,Full-time,2021-02-20,6,1230000,1710000,85500,1795500,2,Active,,4.86,15-25 LPA
+EMP0361,8,20211011,Male,B.Sc,Associate Product Manager,Associate,Remote,Full-time,2021-10-11,3,1245000,1655000,165500,1820500,3,Active,,4.22,15-25 LPA
+EMP0362,2,20240405,Female,BBA,Analytics Manager,Entry,Hyderabad,Full-time,2024-04-05,1,825000,930000,46500,976500,4,Active,,1.74,5-10 LPA
+EMP0363,6,20190718,Male,MBA,Digital Marketing Specialist,Entry,Mumbai,Full-time,2019-07-18,1,450000,695000,34750,729750,4,Active,,6.46,5-10 LPA
+EMP0364,3,20211019,Female,B.Tech,Backend Developer,Director,Bengaluru,Full-time,2021-10-19,15,6555000,8710000,435500,9145500,3,Active,,4.2,25+ LPA
+EMP0365,3,20190817,Male,B.Sc,QA Engineer,Associate,Bengaluru,Full-time,2019-08-17,2,1025000,1390000,69500,1459500,4,Exited,2024-02-09,4.48,10-15 LPA
+EMP0366,7,20210207,Female,M.Sc,Operations Executive,Lead,Bengaluru,Full-time,2021-02-07,7,2115000,2945000,294500,3239500,4,Active,,4.9,25+ LPA
+EMP0367,2,20200603,Male,MBA,BI Developer,Associate,Bengaluru,Full-time,2020-06-03,3,1290000,1495000,74750,1569750,4,Exited,2022-08-08,2.18,10-15 LPA
+EMP0368,6,20210705,Female,B.Com,Digital Marketing Specialist,Senior,Bengaluru,Full-time,2021-07-05,3,1375000,1490000,74500,1564500,5,Exited,2022-09-08,1.18,10-15 LPA
+EMP0369,7,20230714,Female,B.Tech,Process Analyst,Lead,Hyderabad,Full-time,2023-07-14,9,2930000,3460000,0,3460000,3,Active,,2.47,25+ LPA
+EMP0370,9,20211127,Female,B.Tech,Sales Executive,Entry,Remote,Intern,2021-11-27,1,575000,615000,30750,645750,4,Exited,2022-11-22,0.99,5-10 LPA
+EMP0371,3,20220722,Male,B.Com,QA Engineer,Director,Bengaluru,Full-time,2022-07-22,12,8200000,10350000,0,10350000,2,Active,,3.44,25+ LPA
+EMP0372,2,20220817,Female,B.Sc,Data Scientist,Entry,Remote,Full-time,2022-08-17,0,705000,885000,70800,955800,5,Active,,3.37,5-10 LPA
+EMP0373,3,20220924,Female,MCA,Software Engineer,Associate,Noida,Full-time,2022-09-24,1,1025000,1280000,64000,1344000,5,Active,,3.27,10-15 LPA
+EMP0374,2,20220412,Male,MBA,Analytics Manager,Associate,Pune,Full-time,2022-04-12,1,1120000,1440000,115200,1555200,3,Active,,3.72,10-15 LPA
+EMP0375,3,20220224,Female,BBA,DevOps Engineer,Senior,Mumbai,Contract,2022-02-24,4,2400000,3115000,0,3115000,5,Active,,3.85,25+ LPA
+EMP0377,1,20210611,Female,MBA,Support Associate,Entry,Noida,Full-time,2021-06-11,1,360000,395000,31600,426600,3,Exited,2022-10-05,1.32,<5 LPA
+EMP0378,1,20250617,Female,B.Com,Customer Success Executive,Associate,Mumbai,Full-time,2025-06-17,3,840000,870000,0,870000,3,Active,,0.54,5-10 LPA
+EMP0379,9,20251107,Male,B.Sc,Sales Executive,Associate,Bengaluru,Full-time,2025-11-07,2,1055000,1065000,0,1065000,3,Active,,0.15,10-15 LPA
+EMP0380,5,20190225,Female,M.Tech,Talent Acquisition Specialist,Senior,Mumbai,Full-time,2019-02-25,3,1185000,1220000,0,1220000,4,Exited,2019-08-04,0.44,10-15 LPA
+EMP0381,3,20231109,Female,M.Tech,Software Engineer,Lead,Noida,Contract,2023-11-09,8,3865000,4470000,223500,4693500,3,Active,,2.14,25+ LPA
+EMP0382,4,20210225,Female,MCA,Accounts Executive,Associate,Bengaluru,Full-time,2021-02-25,1,900000,1060000,53000,1113000,3,Exited,2023-07-21,2.4,10-15 LPA
+EMP0383,1,20220503,Female,BBA,Support Lead,Lead,Bengaluru,Full-time,2022-05-03,8,1925000,1985000,158800,2143800,3,Exited,2022-10-16,0.45,15-25 LPA
+EMP0384,3,20211003,Male,BBA,QA Engineer,Entry,Noida,Full-time,2021-10-03,0,680000,905000,0,905000,3,Active,,4.24,5-10 LPA
+EMP0385,9,20210328,Female,B.Tech,Business Development Manager,Entry,Bengaluru,Full-time,2021-03-28,0,525000,725000,0,725000,3,Active,,4.76,5-10 LPA
+EMP0386,4,20230524,Male,B.Tech,Financial Analyst,Senior,Mumbai,Full-time,2023-05-24,6,2250000,2685000,134250,2819250,2,Active,,2.61,25+ LPA
+EMP0387,2,20221219,Male,MBA,Analytics Manager,Lead,Remote,Full-time,2022-12-19,9,2795000,3430000,0,3430000,4,Active,,3.03,25+ LPA
+EMP0388,1,20220317,Female,BBA,Support Associate,Associate,Remote,Full-time,2022-03-17,3,655000,845000,42250,887250,4,Active,,3.79,5-10 LPA
+EMP0389,6,20250309,Male,M.Tech,Content Strategist,Senior,Hyderabad,Full-time,2025-03-09,4,2595000,2740000,219200,2959200,5,Active,,0.81,25+ LPA
+EMP0390,2,20220310,Male,B.Tech,Data Scientist,Entry,Bengaluru,Contract,2022-03-10,1,785000,1015000,50750,1065750,3,Active,,3.81,10-15 LPA
+EMP0391,3,20190215,Male,B.Sc,Frontend Developer,Senior,Mumbai,Full-time,2019-02-15,3,1805000,2875000,143750,3018750,2,Active,,6.87,25+ LPA
+EMP0392,2,20231022,Male,BBA,Analytics Manager,Senior,Pune,Full-time,2023-10-22,3,2050000,2170000,173600,2343600,4,Exited,2024-08-25,0.84,15-25 LPA
+EMP0393,6,20240809,Male,B.Sc,Content Strategist,Entry,Remote,Full-time,2024-08-09,1,535000,590000,59000,649000,4,Active,,1.39,5-10 LPA
+EMP0395,6,20211028,Female,B.Tech,Marketing Executive,Entry,Pune,Full-time,2021-10-28,0,405000,535000,0,535000,3,Active,,4.18,5-10 LPA
+EMP0396,8,20221201,Female,B.Tech,Associate Product Manager,Manager,Hyderabad,Full-time,2022-12-01,10,5760000,7095000,567600,7662600,3,Active,,3.08,25+ LPA
+EMP0397,2,20240420,Female,MBA,Data Analyst,Entry,Hyderabad,Full-time,2024-04-20,0,700000,785000,39250,824250,4,Active,,1.7,5-10 LPA
+EMP0398,8,20200428,Female,MCA,Product Analyst,Entry,Remote,Contract,2020-04-28,0,770000,1130000,113000,1243000,5,Active,,5.68,10-15 LPA
+EMP0399,9,20230519,Female,MCA,Business Development Manager,Associate,Bengaluru,Full-time,2023-05-19,2,1175000,1405000,0,1405000,4,Active,,2.62,10-15 LPA
+EMP0401,3,20190821,Female,MBA,Software Engineer,Senior,Noida,Full-time,2019-08-21,5,2000000,3075000,0,3075000,3,Active,,6.36,25+ LPA
+EMP0402,3,20250326,Male,BBA,DevOps Engineer,Senior,Noida,Full-time,2025-03-26,5,2455000,2585000,0,2585000,3,Active,,0.77,25+ LPA
+EMP0403,2,20250228,Male,B.Tech,Data Scientist,Lead,Remote,Full-time,2025-02-28,8,5070000,5365000,536500,5901500,3,Active,,0.84,25+ LPA
+EMP0404,1,20210218,Male,B.Sc,Support Associate,Associate,Noida,Full-time,2021-02-18,2,690000,960000,96000,1056000,4,Active,,4.87,5-10 LPA
+EMP0405,3,20210205,Female,BBA,DevOps Engineer,Associate,Bengaluru,Full-time,2021-02-05,1,1130000,1565000,78250,1643250,4,Exited,2025-11-27,4.81,15-25 LPA
+EMP0406,2,20211213,Male,B.Sc,Analytics Manager,Lead,Bengaluru,Full-time,2021-12-13,9,2790000,3670000,367000,4037000,3,Active,,4.05,25+ LPA
+EMP0407,9,20250701,Female,MCA,Business Development Manager,Associate,Noida,Full-time,2025-07-01,2,1290000,1335000,66750,1401750,3,Active,,0.5,10-15 LPA
+EMP0408,3,20231118,Female,MCA,Backend Developer,Associate,Noida,Full-time,2023-11-18,3,1130000,1305000,0,1305000,3,Active,,2.12,10-15 LPA
+EMP0409,1,20200316,Male,B.Tech,Customer Success Executive,Entry,Pune,Full-time,2020-03-16,1,360000,475000,71250,546250,4,Exited,2024-04-10,4.07,<5 LPA
+EMP0410,7,20220427,Male,B.Tech,Process Analyst,Senior,Pune,Full-time,2022-04-27,5,1970000,2525000,126250,2651250,4,Active,,3.68,25+ LPA
+EMP0411,9,20231114,Male,B.Tech,Account Manager,Entry,Hyderabad,Full-time,2023-11-14,0,655000,755000,75500,830500,3,Active,,2.13,5-10 LPA
+EMP0412,9,20220917,Male,BBA,Business Development Manager,Entry,Hyderabad,Full-time,2022-09-17,0,485000,605000,60500,665500,4,Active,,3.29,5-10 LPA
+EMP0413,3,20230707,Male,B.Tech,Software Engineer,Associate,Bengaluru,Full-time,2023-07-07,3,1255000,1485000,74250,1559250,3,Active,,2.49,10-15 LPA
+EMP0414,8,20230304,Female,MBA,Associate Product Manager,Entry,Noida,Full-time,2023-03-04,1,715000,865000,69200,934200,3,Active,,2.83,5-10 LPA
+EMP0415,9,20211122,Female,B.Tech,Account Manager,Entry,Bengaluru,Contract,2021-11-22,0,615000,810000,81000,891000,2,Active,,4.11,5-10 LPA
+EMP0416,5,20220202,Male,M.Tech,HR Business Partner,Associate,Noida,Full-time,2022-02-02,1,830000,1080000,108000,1188000,3,Active,,3.91,10-15 LPA
+EMP0417,9,20200724,Female,B.Tech,Business Development Manager,Associate,Remote,Full-time,2020-07-24,1,1000000,1445000,72250,1517250,1,Active,,5.44,10-15 LPA
+EMP0418,3,20250703,Male,B.Tech,Software Engineer,Entry,Pune,Contract,2025-07-03,0,730000,755000,75500,830500,2,Active,,0.5,5-10 LPA
+EMP0419,7,20240704,Female,BBA,Process Analyst,Entry,Noida,Full-time,2024-07-04,0,505000,560000,44800,604800,5,Active,,1.49,5-10 LPA
+EMP0420,6,20241204,Female,B.Tech,Digital Marketing Specialist,Entry,Noida,Full-time,2024-12-04,0,515000,555000,55500,610500,4,Active,,1.07,5-10 LPA
+EMP0421,2,20211125,Male,BBA,Analytics Manager,Lead,Bengaluru,Contract,2021-11-25,6,3525000,4285000,214250,4499250,4,Exited,2024-10-16,2.89,25+ LPA
+EMP0422,6,20240119,Male,B.Tech,Marketing Executive,Senior,Remote,Full-time,2024-01-19,3,1525000,1740000,174000,1914000,4,Active,,1.95,15-25 LPA
+EMP0423,3,20220301,Male,MCA,QA Engineer,Senior,Noida,Full-time,2022-03-01,3,2400000,3110000,155500,3265500,4,Active,,3.84,25+ LPA
+EMP0424,2,20250314,Male,B.Com,Data Scientist,Senior,Mumbai,Full-time,2025-03-14,6,3435000,3570000,535500,4105500,5,Exited,2025-10-10,0.57,25+ LPA
+EMP0425,8,20241121,Male,M.Tech,Product Manager,Lead,Bengaluru,Full-time,2024-11-21,9,3560000,3835000,0,3835000,4,Active,,1.11,25+ LPA
+EMP0427,4,20240921,Female,B.Sc,Financial Analyst,Associate,Noida,Full-time,2024-09-21,2,1105000,1205000,96400,1301400,4,Active,,1.28,10-15 LPA
+EMP0428,5,20200821,Male,B.Tech,HR Business Partner,Entry,Bengaluru,Full-time,2020-08-21,0,425000,610000,48800,658800,2,Active,,5.36,5-10 LPA
+EMP0429,7,20210510,Male,M.Sc,Operations Executive,Associate,Bengaluru,Contract,2021-05-10,3,905000,1240000,62000,1302000,2,Active,,4.64,10-15 LPA
+EMP0430,4,20190312,Male,B.Com,Finance Manager,Director,Mumbai,Full-time,2019-03-12,12,6405000,10150000,0,10150000,4,Active,,6.81,25+ LPA
+EMP0431,5,20240908,Female,B.Tech,HR Executive,Senior,Bengaluru,Full-time,2024-09-08,3,2040000,2230000,0,2230000,3,Active,,1.31,15-25 LPA
+EMP0432,9,20210407,Male,B.Tech,Account Manager,Entry,Pune,Full-time,2021-04-07,0,575000,790000,79000,869000,2,Active,,4.73,5-10 LPA
+EMP0433,1,20250108,Male,B.Tech,Support Lead,Associate,Hyderabad,Full-time,2025-01-08,3,500000,535000,0,535000,2,Active,,0.98,5-10 LPA
+EMP0434,4,20230817,Female,B.Com,Financial Analyst,Associate,Remote,Full-time,2023-08-17,1,970000,1140000,91200,1231200,4,Active,,2.37,10-15 LPA
+EMP0435,4,20220108,Female,MBA,Finance Manager,Lead,Bengaluru,Full-time,2022-01-08,6,3110000,4070000,407000,4477000,2,Active,,3.98,25+ LPA
+EMP0436,1,20210307,Male,MBA,Support Associate,Entry,Bengaluru,Full-time,2021-03-07,1,355000,490000,0,490000,4,Active,,4.82,<5 LPA
+EMP0437,3,20230520,Male,B.Tech,DevOps Engineer,Entry,Noida,Full-time,2023-05-20,1,770000,920000,73600,993600,3,Active,,2.62,5-10 LPA
+EMP0438,3,20190228,Female,MBA,Software Engineer,Senior,Bengaluru,Full-time,2019-02-28,4,2075000,3295000,329500,3624500,3,Active,,6.84,25+ LPA
+EMP0439,3,20250309,Male,B.Com,DevOps Engineer,Associate,Remote,Full-time,2025-03-09,3,1100000,1160000,116000,1276000,3,Active,,0.81,10-15 LPA
+EMP0440,6,20221227,Male,M.Sc,Digital Marketing Specialist,Associate,Noida,Full-time,2022-12-27,2,955000,1170000,93600,1263600,4,Active,,3.01,10-15 LPA
+EMP0441,7,20200717,Male,MBA,Operations Executive,Senior,Bengaluru,Full-time,2020-07-17,5,1370000,1980000,198000,2178000,4,Active,,5.46,15-25 LPA
+EMP0442,5,20200128,Male,MCA,Talent Acquisition Specialist,Entry,Hyderabad,Full-time,2020-01-28,0,385000,575000,57500,632500,4,Active,,5.92,5-10 LPA
+EMP0443,7,20250226,Female,MCA,Process Analyst,Entry,Noida,Full-time,2025-02-26,0,710000,750000,75000,825000,3,Active,,0.84,5-10 LPA
+EMP0444,3,20190923,Male,B.Tech,Backend Developer,Associate,Bengaluru,Full-time,2019-09-23,3,1010000,1545000,77250,1622250,3,Active,,6.27,15-25 LPA
+EMP0445,7,20190208,Male,B.Sc,Process Analyst,Entry,Noida,Full-time,2019-02-08,1,430000,685000,34250,719250,3,Active,,6.89,5-10 LPA
+EMP0446,7,20210210,Male,B.Com,Operations Executive,Associate,Bengaluru,Full-time,2021-02-10,3,950000,980000,49000,1029000,2,Exited,2021-07-26,0.45,5-10 LPA
+EMP0447,7,20230127,Female,B.Sc,Operations Executive,Entry,Noida,Full-time,2023-01-27,0,550000,670000,0,670000,4,Active,,2.93,5-10 LPA
+EMP0448,9,20190721,Female,MBA,Account Manager,Manager,Bengaluru,Full-time,2019-07-21,8,3380000,5230000,261500,5491500,5,Active,,6.45,25+ LPA
+EMP0449,1,20230115,Female,MBA,Customer Success Executive,Entry,Bengaluru,Full-time,2023-01-15,0,435000,530000,0,530000,1,Active,,2.96,5-10 LPA
+EMP0450,3,20220111,Female,B.Tech,Backend Developer,Associate,Pune,Full-time,2022-01-11,1,1115000,1460000,116800,1576800,3,Active,,3.97,10-15 LPA
+EMP0451,2,20210205,Male,BBA,Data Analyst,Entry,Remote,Full-time,2021-02-05,0,520000,675000,67500,742500,3,Exited,2024-12-29,3.9,5-10 LPA
+EMP0452,7,20240427,Female,B.Tech,Process Analyst,Senior,Mumbai,Contract,2024-04-27,4,1960000,2105000,168400,2273400,3,Exited,2025-05-21,1.07,15-25 LPA
+EMP0453,2,20230721,Male,B.Sc,BI Developer,Associate,Remote,Full-time,2023-07-21,2,1025000,1210000,60500,1270500,5,Active,,2.45,10-15 LPA
+EMP0454,5,20220111,Female,M.Tech,Talent Acquisition Specialist,Associate,Bengaluru,Full-time,2022-01-11,3,835000,1090000,54500,1144500,4,Active,,3.97,10-15 LPA
+EMP0455,9,20210622,Female,B.Sc,Business Development Manager,Lead,Noida,Full-time,2021-06-22,6,2315000,3145000,251600,3396600,3,Active,,4.53,25+ LPA
+EMP0456,3,20220428,Male,B.Sc,DevOps Engineer,Entry,Pune,Full-time,2022-04-28,1,610000,630000,0,630000,3,Exited,2022-10-03,0.43,5-10 LPA
+EMP0457,6,20220317,Female,B.Com,Content Strategist,Entry,Bengaluru,Full-time,2022-03-17,0,575000,745000,37250,782250,3,Active,,3.79,5-10 LPA
+EMP0458,7,20210403,Male,BBA,Operations Manager,Associate,Mumbai,Full-time,2021-04-03,1,955000,1315000,0,1315000,4,Active,,4.74,10-15 LPA
+EMP0459,3,20250718,Male,B.Sc,Backend Developer,Entry,Remote,Contract,2025-07-18,0,725000,750000,75000,825000,4,Active,,0.45,5-10 LPA
+EMP0460,3,20250219,Male,B.Tech,Software Engineer,Associate,Bengaluru,Full-time,2025-02-19,1,1315000,1395000,0,1395000,3,Active,,0.86,10-15 LPA
+EMP0461,3,20190923,Female,MBA,Backend Developer,Associate,Noida,Full-time,2019-09-23,2,1045000,1595000,79750,1674750,2,Active,,6.27,15-25 LPA
+EMP0464,1,20220710,Female,B.Sc,Support Lead,Entry,Pune,Full-time,2022-07-10,0,405000,510000,0,510000,4,Active,,3.48,5-10 LPA
+EMP0465,3,20220313,Male,MBA,QA Engineer,Lead,Hyderabad,Full-time,2022-03-13,7,3000000,3880000,194000,4074000,2,Active,,3.8,25+ LPA
+EMP0466,5,20250611,Male,B.Com,HR Executive,Lead,Remote,Full-time,2025-06-11,7,2430000,2525000,252500,2777500,5,Active,,0.56,25+ LPA
+EMP0467,4,20220412,Female,BBA,Finance Manager,Associate,Bengaluru,Full-time,2022-04-12,3,1100000,1415000,141500,1556500,3,Active,,3.72,10-15 LPA
+EMP0468,8,20241115,Female,B.Tech,Product Analyst,Entry,Hyderabad,Full-time,2024-11-15,0,990000,1070000,107000,1177000,3,Active,,1.13,10-15 LPA
+EMP0470,3,20240206,Female,B.Tech,Frontend Developer,Senior,Pune,Full-time,2024-02-06,3,1985000,2255000,112750,2367750,4,Active,,1.9,15-25 LPA
+EMP0471,1,20210112,Male,B.Tech,Support Associate,Entry,Pune,Full-time,2021-01-12,1,405000,565000,56500,621500,4,Active,,4.97,5-10 LPA
+EMP0473,7,20220425,Male,MBA,Operations Manager,Associate,Bengaluru,Full-time,2022-04-25,3,1060000,1360000,0,1360000,4,Active,,3.69,10-15 LPA
+EMP0474,8,20210423,Male,B.Com,Associate Product Manager,Senior,Pune,Full-time,2021-04-23,6,2265000,3110000,248800,3358800,4,Active,,4.69,25+ LPA
+EMP0475,3,20210712,Male,BBA,DevOps Engineer,Senior,Pune,Full-time,2021-07-12,6,2770000,3750000,0,3750000,2,Active,,4.47,25+ LPA
+EMP0476,4,20220928,Male,M.Sc,Financial Analyst,Associate,Bengaluru,Full-time,2022-09-28,1,910000,1135000,90800,1225800,1,Active,,3.26,10-15 LPA
+EMP0477,1,20250210,Female,B.Sc,Support Associate,Entry,Pune,Contract,2025-02-10,1,460000,490000,24500,514500,3,Active,,0.89,<5 LPA
+EMP0478,7,20250117,Female,B.Tech,Process Analyst,Senior,Noida,Full-time,2025-01-17,5,2095000,2235000,0,2235000,3,Active,,0.95,15-25 LPA
+EMP0479,5,20211207,Male,B.Tech,Talent Acquisition Specialist,Senior,Noida,Full-time,2021-12-07,4,1560000,1635000,130800,1765800,2,Exited,2022-08-20,0.7,15-25 LPA
+EMP0480,3,20190615,Male,MBA,Backend Developer,Director,Pune,Full-time,2019-06-15,13,8215000,12795000,1919250,14714250,3,Active,,6.55,25+ LPA
+EMP0481,3,20230925,Male,B.Tech,Backend Developer,Lead,Noida,Full-time,2023-09-25,9,4640000,5410000,0,5410000,4,Active,,2.27,25+ LPA
+EMP0482,3,20220404,Male,BBA,DevOps Engineer,Lead,Bengaluru,Full-time,2022-04-04,6,2975000,3830000,383000,4213000,4,Active,,3.74,25+ LPA
+EMP0483,9,20220815,Male,MBA,Account Manager,Senior,Hyderabad,Full-time,2022-08-15,3,1715000,2155000,172400,2327400,3,Active,,3.38,15-25 LPA
+EMP0484,8,20251010,Male,MBA,Product Manager,Entry,Noida,Full-time,2025-10-10,1,850000,865000,43250,908250,3,Active,,0.22,5-10 LPA
+EMP0485,3,20200328,Male,B.Tech,Frontend Developer,Associate,Noida,Full-time,2020-03-28,2,1165000,1265000,101200,1366200,3,Exited,2021-06-07,1.19,10-15 LPA
+EMP0486,9,20200504,Male,B.Tech,Sales Executive,Entry,Remote,Full-time,2020-05-04,0,520000,725000,0,725000,5,Exited,2025-03-15,4.86,5-10 LPA
+EMP0487,6,20240801,Male,B.Tech,Marketing Executive,Associate,Noida,Full-time,2024-08-01,2,980000,1080000,86400,1166400,4,Active,,1.42,10-15 LPA
+EMP0488,2,20210421,Male,B.Tech,Data Analyst,Entry,Mumbai,Full-time,2021-04-21,1,555000,620000,93000,713000,4,Exited,2022-12-09,1.63,5-10 LPA
+EMP0489,9,20231216,Male,B.Tech,Business Development Manager,Associate,Bengaluru,Full-time,2023-12-16,3,1020000,1170000,93600,1263600,4,Active,,2.04,10-15 LPA
+EMP0490,8,20220424,Female,B.Sc,Associate Product Manager,Entry,Mumbai,Full-time,2022-04-24,1,935000,1200000,0,1200000,3,Active,,3.69,10-15 LPA
+EMP0491,6,20240309,Male,B.Com,Content Strategist,Lead,Hyderabad,Full-time,2024-03-09,7,2990000,3380000,338000,3718000,4,Active,,1.81,25+ LPA
+EMP0492,8,20200913,Male,B.Tech,Associate Product Manager,Entry,Bengaluru,Full-time,2020-09-13,1,845000,1210000,96800,1306800,2,Active,,5.3,10-15 LPA
+EMP0494,2,20220524,Male,MBA,Data Analyst,Associate,Noida,Full-time,2022-05-24,1,1140000,1455000,145500,1600500,4,Active,,3.61,10-15 LPA
+EMP0495,3,20231012,Female,B.Tech,QA Engineer,Manager,Noida,Full-time,2023-10-12,9,5850000,6800000,544000,7344000,3,Active,,2.22,25+ LPA
+EMP0496,8,20210903,Male,M.Sc,Product Analyst,Senior,Noida,Full-time,2021-09-03,5,2420000,3165000,0,3165000,4,Exited,2025-08-19,3.96,25+ LPA
+EMP0497,7,20231012,Female,BBA,Process Analyst,Senior,Bengaluru,Full-time,2023-10-12,4,1950000,2265000,339750,2604750,3,Active,,2.22,15-25 LPA
+EMP0498,2,20220908,Female,M.Tech,Data Analyst,Associate,Hyderabad,Full-time,2022-09-08,2,1260000,1575000,126000,1701000,4,Active,,3.31,15-25 LPA
+EMP0499,7,20240715,Female,B.Com,Process Analyst,Associate,Bengaluru,Full-time,2024-07-15,1,1065000,1175000,58750,1233750,4,Active,,1.46,10-15 LPA
+EMP0500,9,20240703,Female,B.Tech,Sales Executive,Associate,Remote,Full-time,2024-07-03,3,1125000,1245000,99600,1344600,3,Active,,1.49,10-15 LPA
+EMP0501,6,20250810,Male,B.Com,Digital Marketing Specialist,Entry,Noida,Full-time,2025-08-10,1,515000,530000,53000,583000,4,Active,,0.39,5-10 LPA
+EMP0502,5,20211208,Male,M.Sc,Talent Acquisition Specialist,Associate,Hyderabad,Full-time,2021-12-08,2,730000,790000,118500,908500,4,Exited,2023-02-20,1.2,5-10 LPA
+EMP0503,2,20210517,Female,M.Tech,Data Scientist,Senior,Noida,Full-time,2021-05-17,3,2555000,3495000,0,3495000,3,Active,,4.62,25+ LPA
+EMP0504,2,20211112,Female,B.Com,Data Analyst,Entry,Noida,Full-time,2021-11-12,0,710000,940000,75200,1015200,3,Active,,4.13,5-10 LPA
+EMP0505,6,20220312,Male,B.Tech,Digital Marketing Specialist,Associate,Bengaluru,Full-time,2022-03-12,2,895000,1160000,58000,1218000,4,Active,,3.81,10-15 LPA
+EMP0506,1,20210702,Female,B.Tech,Customer Success Executive,Manager,Bengaluru,Full-time,2021-07-02,10,3305000,4480000,0,4480000,5,Active,,4.5,25+ LPA
+EMP0507,3,20220721,Male,MBA,QA Engineer,Senior,Remote,Intern,2022-07-21,5,1700000,2145000,107250,2252250,4,Active,,3.45,15-25 LPA
+EMP0508,9,20241123,Male,MBA,Account Manager,Senior,Pune,Full-time,2024-11-23,6,2035000,2195000,109750,2304750,3,Active,,1.1,15-25 LPA
+EMP0509,2,20250402,Male,M.Tech,BI Developer,Entry,Bengaluru,Full-time,2025-04-02,1,1155000,1215000,121500,1336500,3,Active,,0.75,10-15 LPA
+EMP0510,3,20220719,Male,M.Tech,Frontend Developer,Entry,Pune,Full-time,2022-07-19,0,675000,855000,85500,940500,4,Active,,3.45,5-10 LPA
+EMP0511,1,20240608,Male,B.Sc,Customer Success Executive,Entry,Hyderabad,Full-time,2024-06-08,0,370000,410000,20500,430500,2,Active,,1.56,<5 LPA
+EMP0512,9,20230705,Male,BBA,Business Development Manager,Associate,Noida,Full-time,2023-07-05,3,790000,935000,93500,1028500,3,Active,,2.49,5-10 LPA
+EMP0513,4,20250311,Male,B.Tech,Accounts Executive,Senior,Remote,Full-time,2025-03-11,6,1935000,2045000,0,2045000,3,Active,,0.81,15-25 LPA
+EMP0514,7,20240901,Male,M.Sc,Process Analyst,Associate,Mumbai,Full-time,2024-09-01,2,1210000,1325000,106000,1431000,5,Active,,1.33,10-15 LPA
+EMP0515,8,20190716,Female,MCA,Product Manager,Senior,Noida,Full-time,2019-07-16,3,2260000,2725000,0,2725000,1,Exited,2022-04-17,2.75,25+ LPA
+EMP0516,9,20220617,Female,BBA,Business Development Manager,Director,Remote,Full-time,2022-06-17,12,5200000,6605000,330250,6935250,3,Active,,3.54,25+ LPA
+EMP0517,3,20200926,Female,B.Tech,QA Engineer,Entry,Hyderabad,Full-time,2020-09-26,0,600000,855000,128250,983250,5,Active,,5.26,5-10 LPA
+EMP0518,2,20211210,Female,B.Sc,Data Scientist,Associate,Hyderabad,Full-time,2021-12-10,1,1030000,1355000,108400,1463400,3,Active,,4.06,10-15 LPA
+EMP0519,3,20190524,Male,M.Tech,QA Engineer,Entry,Bengaluru,Full-time,2019-05-24,0,535000,835000,41750,876750,3,Active,,6.61,5-10 LPA
+EMP0520,9,20211212,Male,MBA,Business Development Manager,Senior,Bengaluru,Full-time,2021-12-12,3,1525000,2005000,200500,2205500,4,Active,,4.05,15-25 LPA
+EMP0521,3,20220706,Female,B.Com,QA Engineer,Entry,Bengaluru,Full-time,2022-07-06,1,715000,905000,45250,950250,1,Active,,3.49,5-10 LPA
+EMP0522,2,20190311,Female,B.Tech,Analytics Manager,Entry,Hyderabad,Full-time,2019-03-11,0,630000,1000000,80000,1080000,3,Active,,6.81,5-10 LPA
+EMP0523,4,20240327,Male,M.Sc,Accounts Executive,Lead,Bengaluru,Intern,2024-03-27,7,3440000,3745000,187250,3932250,3,Exited,2025-06-30,1.26,25+ LPA
+EMP0524,7,20230209,Female,B.Tech,Process Analyst,Associate,Bengaluru,Full-time,2023-02-09,3,1065000,1295000,0,1295000,3,Active,,2.89,10-15 LPA
+EMP0525,5,20250905,Female,B.Com,HR Executive,Senior,Noida,Intern,2025-09-05,4,1695000,1730000,138400,1868400,4,Active,,0.32,15-25 LPA
+EMP0527,9,20230906,Male,MCA,Sales Executive,Entry,Hyderabad,Full-time,2023-09-06,1,515000,555000,27750,582750,3,Exited,2024-09-21,1.04,5-10 LPA
+EMP0528,6,20220318,Male,B.Tech,Digital Marketing Specialist,Associate,Noida,Full-time,2022-03-18,1,785000,1015000,101500,1116500,5,Active,,3.79,10-15 LPA
+EMP0529,3,20240516,Male,B.Sc,Backend Developer,Lead,Pune,Full-time,2024-05-16,7,3630000,4050000,0,4050000,3,Active,,1.63,25+ LPA
+EMP0530,6,20230716,Male,B.Tech,Marketing Executive,Associate,Mumbai,Full-time,2023-07-16,3,935000,1105000,55250,1160250,3,Active,,2.46,10-15 LPA
+EMP0531,3,20190406,Female,B.Tech,DevOps Engineer,Senior,Noida,Full-time,2019-04-06,6,2330000,2590000,259000,2849000,3,Exited,2020-10-25,1.56,25+ LPA
+EMP0532,6,20230411,Male,M.Sc,Digital Marketing Specialist,Associate,Mumbai,Full-time,2023-04-11,2,1095000,1315000,131500,1446500,4,Active,,2.72,10-15 LPA
+EMP0533,9,20230718,Male,B.Tech,Business Development Manager,Associate,Mumbai,Full-time,2023-07-18,1,935000,1105000,88400,1193400,1,Active,,2.46,10-15 LPA
+EMP0534,9,20231125,Female,B.Tech,Account Manager,Entry,Bengaluru,Full-time,2023-11-25,1,705000,815000,81500,896500,3,Active,,2.1,5-10 LPA
+EMP0535,6,20240121,Male,MBA,Digital Marketing Specialist,Senior,Pune,Full-time,2024-01-21,3,1710000,1950000,97500,2047500,3,Active,,1.94,15-25 LPA
+EMP0536,3,20231204,Male,B.Sc,DevOps Engineer,Lead,Noida,Full-time,2023-12-04,8,2800000,3220000,322000,3542000,3,Active,,2.08,25+ LPA
+EMP0537,9,20240205,Male,BBA,Sales Executive,Associate,Noida,Full-time,2024-02-05,2,995000,1130000,113000,1243000,5,Active,,1.9,10-15 LPA
+EMP0538,8,20190509,Male,B.Sc,Product Analyst,Associate,Noida,Full-time,2019-05-09,3,1345000,2045000,102250,2147250,5,Exited,2025-07-21,6.2,15-25 LPA
+EMP0539,2,20250808,Male,B.Tech,Data Scientist,Senior,Bengaluru,Full-time,2025-08-08,6,2835000,2910000,0,2910000,3,Active,,0.4,25+ LPA
+EMP0540,9,20210203,Male,B.Com,Business Development Manager,Associate,Bengaluru,Full-time,2021-02-03,1,875000,1220000,0,1220000,3,Active,,4.91,10-15 LPA
+EMP0541,6,20251011,Male,M.Sc,Marketing Executive,Associate,Pune,Contract,2025-10-11,2,1150000,1165000,58250,1223250,4,Active,,0.22,10-15 LPA
+EMP0542,9,20200127,Female,B.Sc,Account Manager,Lead,Hyderabad,Full-time,2020-01-27,9,2795000,4175000,0,4175000,4,Active,,5.93,25+ LPA
+EMP0543,9,20210327,Male,M.Sc,Sales Executive,Entry,Noida,Full-time,2021-03-27,0,440000,605000,30250,635250,5,Active,,4.76,5-10 LPA
+EMP0544,4,20210607,Male,BBA,Financial Analyst,Associate,Bengaluru,Full-time,2021-06-07,2,1020000,1390000,111200,1501200,2,Active,,4.57,10-15 LPA
+EMP0545,9,20211106,Female,B.Tech,Business Development Manager,Senior,Mumbai,Full-time,2021-11-06,5,1710000,1970000,98500,2068500,5,Exited,2023-12-09,2.09,15-25 LPA
+EMP0546,3,20240814,Male,B.Tech,Frontend Developer,Associate,Remote,Full-time,2024-08-14,3,1255000,1350000,135000,1485000,5,Exited,2025-09-12,1.08,10-15 LPA
+EMP0547,4,20190811,Female,B.Sc,Accounts Executive,Senior,Noida,Contract,2019-08-11,6,1665000,2215000,177200,2392200,4,Exited,2023-10-29,4.22,15-25 LPA
+EMP0548,4,20220717,Female,B.Tech,Accounts Executive,Entry,Pune,Full-time,2022-07-17,1,540000,680000,68000,748000,4,Active,,3.46,5-10 LPA
+EMP0549,3,20220513,Male,M.Sc,Frontend Developer,Senior,Bengaluru,Contract,2022-05-13,5,2050000,2620000,209600,2829600,4,Active,,3.64,25+ LPA
+EMP0550,2,20190215,Male,Unknown,Data Analyst,Senior,Bengaluru,Full-time,2019-02-15,3,1530000,2435000,194800,2629800,3,Active,,6.87,15-25 LPA
+EMP0551,9,20220917,Male,MCA,Business Development Manager,Senior,Noida,Full-time,2022-09-17,3,1420000,1775000,142000,1917000,4,Active,,3.29,15-25 LPA
+EMP0552,9,20240624,Female,B.Tech,Business Development Manager,Entry,Pune,Full-time,2024-06-24,0,570000,630000,31500,661500,2,Active,,1.52,5-10 LPA
+EMP0553,3,20240526,Female,B.Tech,Backend Developer,Entry,Mumbai,Contract,2024-05-26,0,635000,660000,52800,712800,3,Exited,2025-01-01,0.6,5-10 LPA
+EMP0554,3,20220808,Male,B.Tech,Backend Developer,Entry,Remote,Full-time,2022-08-08,1,725000,910000,91000,1001000,4,Active,,3.4,5-10 LPA
+EMP0555,2,20250404,Male,Unknown,Data Scientist,Entry,Pune,Full-time,2025-04-04,1,740000,780000,39000,819000,3,Active,,0.74,5-10 LPA
+EMP0556,7,20251204,Female,B.Tech,Operations Manager,Entry,Hyderabad,Contract,2025-12-04,1,660000,665000,0,665000,1,Active,,0.07,5-10 LPA
+EMP0557,2,20200928,Male,BBA,Data Scientist,Entry,Mumbai,Full-time,2020-09-28,0,695000,855000,0,855000,4,Exited,2023-10-19,3.06,5-10 LPA
+EMP0558,4,20210813,Male,B.Com,Financial Analyst,Senior,Remote,Full-time,2021-08-13,5,1865000,2510000,251000,2761000,5,Active,,4.38,25+ LPA
+EMP0559,4,20250902,Male,Unknown,Financial Analyst,Entry,Bengaluru,Full-time,2025-09-02,1,785000,805000,64400,869400,4,Active,,0.33,5-10 LPA
+EMP0560,2,20200509,Female,Unknown,Data Analyst,Senior,Noida,Full-time,2020-05-09,4,1705000,2500000,200000,2700000,5,Active,,5.65,15-25 LPA
+EMP0561,9,20221216,Female,M.Tech,Business Development Manager,Entry,Noida,Full-time,2022-12-16,1,435000,510000,25500,535500,2,Exited,2025-03-30,2.29,5-10 LPA
+EMP0562,2,20240312,Male,MBA,Analytics Manager,Associate,Pune,Full-time,2024-03-12,2,1280000,1445000,115600,1560600,3,Active,,1.8,10-15 LPA
+EMP0563,1,20200622,Male,MCA,Support Lead,Senior,Remote,Full-time,2020-06-22,6,1205000,1750000,262500,2012500,3,Active,,5.52,15-25 LPA
+EMP0564,8,20251115,Male,MBA,Product Manager,Associate,Bengaluru,Full-time,2025-11-15,3,1255000,1265000,101200,1366200,4,Active,,0.13,10-15 LPA
+EMP0565,2,20220501,Female,MBA,Data Analyst,Associate,Noida,Full-time,2022-05-01,3,940000,1205000,96400,1301400,2,Active,,3.67,10-15 LPA
+EMP0566,9,20220606,Male,B.Sc,Account Manager,Associate,Pune,Full-time,2022-06-06,1,740000,940000,47000,987000,3,Active,,3.57,5-10 LPA
+EMP0567,3,20240522,Male,MBA,QA Engineer,Associate,Mumbai,Full-time,2024-05-22,2,1775000,1845000,92250,1937250,4,Exited,2024-12-19,0.58,15-25 LPA
+EMP0568,3,20220312,Male,B.Tech,QA Engineer,Senior,Bengaluru,Full-time,2022-03-12,3,2155000,2790000,223200,3013200,3,Active,,3.81,25+ LPA
+EMP0569,4,20230725,Male,B.Tech,Accounts Executive,Lead,Mumbai,Full-time,2023-07-25,8,3400000,4010000,200500,4210500,5,Active,,2.44,25+ LPA
+EMP0570,3,20230426,Male,B.Tech,QA Engineer,Entry,Bengaluru,Full-time,2023-04-26,1,780000,935000,46750,981750,5,Active,,2.68,5-10 LPA
+EMP0571,6,20201209,Female,M.Tech,Digital Marketing Specialist,Entry,Noida,Full-time,2020-12-09,1,400000,470000,23500,493500,3,Exited,2023-04-15,2.35,<5 LPA
+EMP0572,3,20241020,Male,B.Tech,QA Engineer,Associate,Remote,Full-time,2024-10-20,2,1015000,1100000,88000,1188000,3,Active,,1.2,10-15 LPA
+EMP0573,7,20211012,Male,MBA,Operations Manager,Associate,Bengaluru,Contract,2021-10-12,3,795000,890000,0,890000,2,Exited,2023-06-26,1.7,5-10 LPA
+EMP0574,9,20230410,Male,M.Tech,Account Manager,Senior,Bengaluru,Full-time,2023-04-10,3,1800000,2165000,108250,2273250,3,Active,,2.73,15-25 LPA
+EMP0575,1,20201017,Female,M.Tech,Customer Success Executive,Entry,Mumbai,Full-time,2020-10-17,0,310000,440000,22000,462000,4,Active,,5.2,<5 LPA
+EMP0576,5,20210117,Female,B.Tech,Talent Acquisition Specialist,Associate,Mumbai,Full-time,2021-01-17,2,710000,875000,70000,945000,4,Exited,2024-02-22,3.1,5-10 LPA
+EMP0577,9,20240307,Male,B.Tech,Sales Executive,Associate,Bengaluru,Full-time,2024-03-07,1,1135000,1285000,102800,1387800,4,Active,,1.82,10-15 LPA
+EMP0578,8,20230825,Female,B.Com,Product Manager,Entry,Noida,Full-time,2023-08-25,0,810000,950000,95000,1045000,5,Active,,2.35,5-10 LPA
+EMP0579,1,20210904,Female,M.Tech,Support Associate,Entry,Noida,Full-time,2021-09-04,0,400000,535000,42800,577800,5,Active,,4.32,5-10 LPA
+EMP0580,3,20230706,Male,BBA,DevOps Engineer,Entry,Bengaluru,Full-time,2023-07-06,0,710000,840000,126000,966000,3,Active,,2.49,5-10 LPA
+EMP0581,9,20221227,Male,MCA,Sales Executive,Lead,Hyderabad,Full-time,2022-12-27,6,2835000,3475000,0,3475000,5,Active,,3.01,25+ LPA
+EMP0582,8,20240703,Male,B.Tech,Product Analyst,Senior,Bengaluru,Full-time,2024-07-03,6,2465000,2725000,218000,2943000,2,Active,,1.49,25+ LPA
+EMP0583,3,20210320,Male,M.Tech,Backend Developer,Senior,Bengaluru,Full-time,2021-03-20,3,1790000,1950000,97500,2047500,5,Exited,2022-07-02,1.28,15-25 LPA
+EMP0584,8,20230715,Male,B.Sc,Product Manager,Entry,Remote,Full-time,2023-07-15,0,645000,760000,0,760000,5,Active,,2.46,5-10 LPA
+EMP0585,3,20240205,Female,B.Tech,Backend Developer,Entry,Pune,Full-time,2024-02-05,1,755000,860000,68800,928800,1,Active,,1.9,5-10 LPA
+EMP0586,4,20251118,Male,MCA,Financial Analyst,Lead,Mumbai,Full-time,2025-11-18,7,3350000,3375000,0,3375000,5,Active,,0.12,25+ LPA
+EMP0587,1,20231208,Female,B.Com,Customer Success Executive,Senior,Mumbai,Full-time,2023-12-08,3,1185000,1230000,184500,1414500,3,Exited,2024-06-20,0.53,10-15 LPA
+EMP0588,7,20240812,Male,MCA,Process Analyst,Entry,Noida,Full-time,2024-08-12,1,595000,655000,32750,687750,1,Active,,1.39,5-10 LPA
+EMP0589,3,20220821,Male,B.Tech,Software Engineer,Senior,Pune,Full-time,2022-08-21,5,2085000,2620000,131000,2751000,4,Active,,3.36,25+ LPA
+EMP0591,7,20210903,Female,MBA,Operations Manager,Associate,Remote,Contract,2021-09-03,1,710000,950000,76000,1026000,5,Active,,4.33,5-10 LPA
+EMP0592,9,20241103,Male,MCA,Account Manager,Associate,Bengaluru,Full-time,2024-11-03,2,1005000,1085000,54250,1139250,2,Active,,1.16,10-15 LPA
+EMP0593,1,20210605,Female,MCA,Customer Success Executive,Associate,Hyderabad,Full-time,2021-06-05,3,735000,995000,79600,1074600,2,Exited,2025-12-05,4.5,5-10 LPA
+EMP0594,9,20250228,Female,B.Tech,Account Manager,Entry,Mumbai,Intern,2025-02-28,1,640000,675000,0,675000,4,Active,,0.84,5-10 LPA
+EMP0595,3,20250321,Male,B.Tech,DevOps Engineer,Associate,Bengaluru,Full-time,2025-03-21,1,1240000,1305000,104400,1409400,4,Active,,0.78,10-15 LPA
+EMP0596,2,20240208,Male,M.Tech,Analytics Manager,Entry,Remote,Full-time,2024-02-08,1,680000,775000,62000,837000,4,Active,,1.89,5-10 LPA
+EMP0597,3,20220806,Male,MBA,Software Engineer,Manager,Bengaluru,Full-time,2022-08-06,11,4620000,5815000,290750,6105750,3,Active,,3.4,25+ LPA
+EMP0598,3,20210324,Male,B.Tech,Backend Developer,Senior,Bengaluru,Full-time,2021-03-24,4,2570000,3550000,355000,3905000,2,Active,,4.77,25+ LPA
+EMP0599,9,20250809,Female,B.Sc,Business Development Manager,Associate,Hyderabad,Full-time,2025-08-09,3,1535000,1575000,78750,1653750,3,Active,,0.39,15-25 LPA
+EMP0600,2,20250311,Male,B.Com,Data Scientist,Senior,Pune,Full-time,2025-03-11,3,3210000,3390000,339000,3729000,4,Active,,0.81,25+ LPA
+EMP0601,9,20210925,Male,B.Sc,Business Development Manager,Associate,Bengaluru,Full-time,2021-09-25,2,905000,1210000,121000,1331000,4,Active,,4.27,10-15 LPA
+EMP0602,7,20250612,Female,B.Tech,Process Analyst,Entry,Remote,Intern,2025-06-12,1,540000,560000,28000,588000,4,Active,,0.55,5-10 LPA
+EMP0603,2,20220809,Male,BBA,Data Analyst,Associate,Bengaluru,Full-time,2022-08-09,3,1185000,1490000,149000,1639000,3,Active,,3.39,10-15 LPA
+EMP0604,8,20240407,Male,B.Tech,Product Analyst,Senior,Bengaluru,Full-time,2024-04-07,3,2755000,3075000,153750,3228750,3,Exited,2025-11-19,1.62,25+ LPA
+EMP0605,1,20201127,Female,MCA,Customer Success Executive,Senior,Remote,Intern,2020-11-27,4,1130000,1595000,79750,1674750,5,Active,,5.09,15-25 LPA
+EMP0606,3,20220115,Male,M.Tech,DevOps Engineer,Entry,Noida,Full-time,2022-01-15,0,670000,875000,43750,918750,4,Active,,3.96,5-10 LPA
+EMP0607,9,20241106,Female,M.Tech,Account Manager,Associate,Noida,Full-time,2024-11-06,3,895000,965000,77200,1042200,2,Active,,1.15,5-10 LPA
+EMP0608,1,20220524,Female,BBA,Customer Success Executive,Senior,Bengaluru,Full-time,2022-05-24,5,1165000,1485000,0,1485000,2,Active,,3.61,10-15 LPA
+EMP0609,8,20210912,Male,B.Sc,Product Manager,Lead,Bengaluru,Full-time,2021-09-12,9,4080000,5380000,0,5380000,3,Exited,2025-10-16,4.09,25+ LPA
+EMP0610,5,20220919,Female,MCA,HR Executive,Associate,Noida,Full-time,2022-09-19,3,875000,1095000,54750,1149750,1,Active,,3.28,10-15 LPA
+EMP0611,2,20251021,Male,B.Tech,Analytics Manager,Entry,Hyderabad,Full-time,2025-10-21,0,940000,950000,47500,997500,4,Active,,0.19,5-10 LPA
+EMP0612,9,20210827,Male,MBA,Account Manager,Senior,Bengaluru,Full-time,2021-08-27,6,1560000,1630000,130400,1760400,2,Exited,2022-04-21,0.65,15-25 LPA
+EMP0613,9,20240604,Female,M.Sc,Account Manager,Senior,Bengaluru,Full-time,2024-06-04,4,1950000,2100000,105000,2205000,3,Exited,2025-07-13,1.11,15-25 LPA
+EMP0614,4,20250225,Female,B.Com,Accounts Executive,Senior,Noida,Intern,2025-02-25,6,1945000,2060000,0,2060000,4,Active,,0.85,15-25 LPA
+EMP0615,2,20230325,Male,MBA,Data Scientist,Entry,Bengaluru,Full-time,2023-03-25,0,785000,945000,75600,1020600,3,Active,,2.77,5-10 LPA
+EMP0616,3,20221212,Male,B.Sc,Frontend Developer,Associate,Noida,Full-time,2022-12-12,1,965000,1185000,94800,1279800,2,Active,,3.05,10-15 LPA
+EMP0617,9,20251013,Male,MCA,Business Development Manager,Associate,Pune,Full-time,2025-10-13,2,1155000,1170000,93600,1263600,5,Active,,0.22,10-15 LPA
+EMP0618,6,20230424,Male,B.Tech,Marketing Executive,Senior,Hyderabad,Full-time,2023-04-24,4,1450000,1740000,87000,1827000,4,Active,,2.69,15-25 LPA
+EMP0619,6,20230916,Female,B.Tech,Content Strategist,Manager,Bengaluru,Full-time,2023-09-16,9,3285000,3835000,0,3835000,4,Active,,2.29,25+ LPA
+EMP0620,8,20210925,Male,B.Tech,Product Analyst,Senior,Remote,Full-time,2021-09-25,5,1830000,2440000,195200,2635200,2,Active,,4.27,15-25 LPA
+EMP0621,4,20201215,Male,M.Tech,Finance Manager,Manager,Noida,Contract,2020-12-15,8,3105000,4370000,349600,4719600,4,Active,,5.04,25+ LPA
+EMP0622,7,20220616,Male,B.Sc,Process Analyst,Senior,Hyderabad,Full-time,2022-06-16,5,1915000,2435000,121750,2556750,3,Active,,3.54,15-25 LPA
+EMP0623,4,20240124,Male,MBA,Financial Analyst,Associate,Bengaluru,Full-time,2024-01-24,1,1220000,1390000,139000,1529000,4,Active,,1.94,10-15 LPA
+EMP0624,3,20250727,Male,B.Tech,Frontend Developer,Manager,Bengaluru,Full-time,2025-07-27,11,6165000,6345000,634500,6979500,2,Active,,0.43,25+ LPA
+EMP0625,9,20230307,Male,B.Com,Sales Executive,Senior,Bengaluru,Full-time,2023-03-07,6,1630000,1975000,158000,2133000,5,Active,,2.82,15-25 LPA
+EMP0626,3,20230427,Male,MBA,Backend Developer,Associate,Noida,Full-time,2023-04-27,3,1355000,1615000,80750,1695750,4,Exited,2025-12-02,2.6,15-25 LPA
+EMP0627,3,20240320,Female,B.Tech,Frontend Developer,Entry,Remote,Full-time,2024-03-20,1,925000,955000,0,955000,3,Exited,2024-09-15,0.49,5-10 LPA
+EMP0628,9,20240801,Male,MBA,Account Manager,Senior,Hyderabad,Full-time,2024-08-01,4,2005000,2205000,176400,2381400,3,Active,,1.42,15-25 LPA
+EMP0629,2,20211005,Male,B.Sc,Analytics Manager,Lead,Bengaluru,Full-time,2021-10-05,6,3430000,4570000,365600,4935600,5,Active,,4.24,25+ LPA
+EMP0630,4,20220120,Male,B.Sc,Accounts Executive,Associate,Remote,Full-time,2022-01-20,2,1145000,1250000,125000,1375000,3,Exited,2023-04-28,1.27,10-15 LPA
+EMP0631,3,20230715,Female,MBA,Software Engineer,Associate,Hyderabad,Full-time,2023-07-15,2,1580000,1865000,149200,2014200,3,Active,,2.46,15-25 LPA
+EMP0632,8,20211213,Female,B.Tech,Product Manager,Associate,Noida,Full-time,2021-12-13,2,1095000,1130000,90400,1220400,4,Exited,2022-05-28,0.45,10-15 LPA
+EMP0633,3,20230824,Male,B.Tech,DevOps Engineer,Entry,Hyderabad,Full-time,2023-08-24,0,645000,755000,0,755000,3,Active,,2.35,5-10 LPA
+EMP0634,7,20220620,Male,B.Tech,Operations Manager,Associate,Mumbai,Full-time,2022-06-20,2,940000,960000,0,960000,3,Exited,2022-10-24,0.34,5-10 LPA
+EMP0635,1,20210511,Male,B.Tech,Support Lead,Entry,Bengaluru,Contract,2021-05-11,1,475000,650000,97500,747500,3,Active,,4.64,5-10 LPA
+EMP0636,2,20220724,Male,MCA,Analytics Manager,Entry,Noida,Full-time,2022-07-24,0,660000,835000,41750,876750,4,Active,,3.44,5-10 LPA
+EMP0637,9,20221203,Male,M.Tech,Sales Executive,Lead,Noida,Full-time,2022-12-03,7,2550000,3140000,251200,3391200,2,Active,,3.08,25+ LPA
+EMP0638,9,20210212,Male,B.Tech,Business Development Manager,Senior,Mumbai,Full-time,2021-02-12,6,1840000,1935000,0,1935000,4,Exited,2021-11-07,0.73,15-25 LPA
+EMP0639,9,20200212,Male,B.Sc,Account Manager,Entry,Bengaluru,Full-time,2020-02-12,0,505000,670000,0,670000,1,Exited,2024-04-27,4.21,5-10 LPA
+EMP0640,2,20240911,Female,B.Com,Analytics Manager,Senior,Noida,Full-time,2024-09-11,3,2240000,2445000,195600,2640600,4,Active,,1.3,15-25 LPA
+EMP0641,4,20250402,Male,B.Sc,Accounts Executive,Associate,Remote,Full-time,2025-04-02,1,1020000,1075000,107500,1182500,3,Active,,0.75,10-15 LPA
+EMP0642,9,20230121,Male,B.Sc,Business Development Manager,Associate,Mumbai,Full-time,2023-01-21,2,1135000,1385000,0,1385000,3,Active,,2.94,10-15 LPA
+EMP0643,5,20240220,Female,B.Tech,HR Executive,Associate,Mumbai,Full-time,2024-02-20,3,1020000,1155000,0,1155000,3,Active,,1.86,10-15 LPA
+EMP0644,6,20241203,Male,MBA,Digital Marketing Specialist,Associate,Bengaluru,Full-time,2024-12-03,2,1095000,1135000,0,1135000,3,Exited,2025-06-14,0.53,10-15 LPA
+EMP0645,4,20230216,Female,BBA,Accounts Executive,Lead,Bengaluru,Full-time,2023-02-16,9,3220000,3910000,391000,4301000,5,Active,,2.87,25+ LPA
+EMP0646,7,20230719,Male,B.Tech,Operations Manager,Associate,Pune,Full-time,2023-07-19,2,790000,865000,43250,908250,4,Exited,2024-11-20,1.34,5-10 LPA
+EMP0647,9,20251108,Male,MCA,Business Development Manager,Entry,Mumbai,Full-time,2025-11-08,1,605000,610000,61000,671000,4,Active,,0.15,5-10 LPA
+EMP0648,4,20220822,Male,MCA,Financial Analyst,Lead,Bengaluru,Contract,2022-08-22,8,3015000,3785000,0,3785000,3,Active,,3.36,25+ LPA
+EMP0649,3,20200806,Female,B.Tech,DevOps Engineer,Associate,Bengaluru,Full-time,2020-08-06,1,1000000,1440000,115200,1555200,4,Active,,5.4,10-15 LPA
+EMP0650,9,20241208,Male,B.Com,Account Manager,Senior,Hyderabad,Full-time,2024-12-08,4,1840000,1975000,296250,2271250,3,Active,,1.06,15-25 LPA
+EMP0651,3,20250706,Male,B.Sc,Software Engineer,Entry,Bengaluru,Full-time,2025-07-06,0,940000,970000,77600,1047600,4,Active,,0.49,5-10 LPA
+EMP0652,3,20211102,Male,BBA,Software Engineer,Senior,Noida,Full-time,2021-11-02,5,2010000,2665000,0,2665000,2,Active,,4.16,25+ LPA
+EMP0653,9,20240801,Female,B.Tech,Business Development Manager,Senior,Noida,Full-time,2024-08-01,5,2570000,2830000,141500,2971500,3,Active,,1.42,25+ LPA
+EMP0654,3,20221221,Male,B.Tech,QA Engineer,Lead,Mumbai,Full-time,2022-12-21,6,3340000,4100000,328000,4428000,3,Active,,3.03,25+ LPA
+EMP0655,8,20211011,Female,B.Sc,Product Manager,Entry,Hyderabad,Full-time,2021-10-11,1,670000,890000,44500,934500,4,Active,,4.22,5-10 LPA
+EMP0657,3,20240801,Female,B.Tech,Software Engineer,Entry,Pune,Full-time,2024-08-01,1,940000,1035000,51750,1086750,5,Active,,1.42,10-15 LPA
+EMP0658,8,20230118,Male,B.Com,Associate Product Manager,Associate,Pune,Full-time,2023-01-18,2,1030000,1260000,100800,1360800,3,Active,,2.95,10-15 LPA
+EMP0659,7,20221011,Female,M.Sc,Operations Manager,Associate,Mumbai,Full-time,2022-10-11,3,1145000,1185000,94800,1279800,3,Exited,2023-04-08,0.49,10-15 LPA
+EMP0660,6,20240321,Male,B.Tech,Digital Marketing Specialist,Lead,Hyderabad,Full-time,2024-03-21,9,3050000,3440000,172000,3612000,3,Active,,1.78,25+ LPA
+EMP0661,1,20250821,Female,B.Tech,Support Lead,Lead,Bengaluru,Full-time,2025-08-21,9,2945000,3020000,241600,3261600,4,Active,,0.36,25+ LPA
+EMP0662,3,20250420,Male,M.Tech,QA Engineer,Associate,Pune,Full-time,2025-04-20,1,1700000,1780000,89000,1869000,5,Active,,0.7,15-25 LPA
+EMP0663,7,20220901,Male,B.Sc,Process Analyst,Associate,Pune,Full-time,2022-09-01,3,835000,920000,46000,966000,3,Exited,2024-01-28,1.41,5-10 LPA
+EMP0664,7,20190207,Female,B.Tech,Process Analyst,Associate,Bengaluru,Full-time,2019-02-07,1,645000,1030000,154500,1184500,3,Active,,6.9,10-15 LPA
+EMP0666,4,20220720,Female,M.Tech,Accounts Executive,Entry,Hyderabad,Full-time,2022-07-20,1,505000,640000,0,640000,4,Active,,3.45,5-10 LPA
+EMP0667,6,20220419,Female,B.Tech,Content Strategist,Entry,Bengaluru,Full-time,2022-04-19,1,610000,640000,32000,672000,4,Exited,2023-01-08,0.72,5-10 LPA
+EMP0668,9,20210723,Male,B.Tech,Account Manager,Entry,Bengaluru,Full-time,2021-07-23,1,550000,745000,59600,804600,4,Active,,4.44,5-10 LPA
+EMP0669,5,20221026,Female,B.Com,HR Executive,Senior,Noida,Full-time,2022-10-26,4,1240000,1540000,0,1540000,3,Active,,3.18,15-25 LPA
+EMP0670,9,20251113,Female,BBA,Account Manager,Lead,Hyderabad,Full-time,2025-11-13,9,3490000,3520000,281600,3801600,2,Active,,0.13,25+ LPA
+EMP0671,5,20190804,Female,MCA,HR Executive,Associate,Hyderabad,Full-time,2019-08-04,2,695000,1045000,83600,1128600,2,Exited,2025-08-22,6.05,10-15 LPA
+EMP0672,5,20220204,Male,B.Com,HR Executive,Entry,Bengaluru,Full-time,2022-02-04,0,345000,450000,0,450000,3,Active,,3.9,<5 LPA
+EMP0673,8,20240726,Female,B.Tech,Associate Product Manager,Associate,Mumbai,Full-time,2024-07-26,2,1655000,1825000,0,1825000,4,Active,,1.43,15-25 LPA
+EMP0674,3,20250602,Female,B.Sc,Frontend Developer,Entry,Remote,Intern,2025-06-02,0,725000,745000,74500,819500,5,Exited,2025-11-10,0.44,5-10 LPA
+EMP0675,5,20230604,Female,B.Tech,Talent Acquisition Specialist,Senior,Pune,Full-time,2023-06-04,4,1610000,1915000,95750,2010750,3,Active,,2.58,15-25 LPA
+EMP0676,3,20220116,Female,MBA,QA Engineer,Manager,Bengaluru,Contract,2022-01-16,11,5125000,6700000,335000,7035000,2,Active,,3.96,25+ LPA
+EMP0677,3,20251201,Male,B.Tech,Software Engineer,Entry,Pune,Full-time,2025-12-01,1,740000,745000,74500,819500,5,Active,,0.08,5-10 LPA
+EMP0678,4,20191020,Female,B.Sc,Accounts Executive,Senior,Bengaluru,Full-time,2019-10-20,6,1725000,2235000,335250,2570250,3,Exited,2023-08-19,3.83,15-25 LPA
+EMP0679,9,20220720,Male,B.Tech,Account Manager,Entry,Bengaluru,Full-time,2022-07-20,0,645000,815000,65200,880200,4,Active,,3.45,5-10 LPA
+EMP0681,7,20241105,Male,B.Tech,Process Analyst,Lead,Noida,Contract,2024-11-05,6,2995000,3170000,475500,3645500,5,Exited,2025-09-07,0.84,25+ LPA
+EMP0682,8,20201109,Male,M.Sc,Product Manager,Entry,Hyderabad,Full-time,2020-11-09,0,635000,780000,0,780000,3,Exited,2023-11-18,3.02,5-10 LPA
+EMP0683,3,20200920,Female,B.Com,Backend Developer,Manager,Pune,Full-time,2020-09-20,12,3480000,4975000,746250,5721250,3,Active,,5.28,25+ LPA
+EMP0684,6,20210722,Female,MBA,Marketing Executive,Entry,Hyderabad,Full-time,2021-07-22,0,450000,610000,30500,640500,2,Active,,4.44,5-10 LPA
+EMP0685,6,20220103,Female,B.Sc,Marketing Executive,Associate,Hyderabad,Full-time,2022-01-03,2,760000,995000,79600,1074600,4,Active,,3.99,5-10 LPA
+EMP0686,8,20210124,Male,B.Sc,Associate Product Manager,Associate,Hyderabad,Full-time,2021-01-24,1,1310000,1675000,134000,1809000,1,Exited,2024-09-06,3.62,15-25 LPA
+EMP0687,4,20240805,Male,B.Tech,Finance Manager,Associate,Bengaluru,Full-time,2024-08-05,1,900000,990000,79200,1069200,3,Active,,1.4,5-10 LPA
+EMP0688,4,20240908,Male,MCA,Financial Analyst,Entry,Pune,Full-time,2024-09-08,0,640000,690000,103500,793500,3,Exited,2025-10-08,1.08,5-10 LPA
+EMP0689,2,20220617,Male,MBA,Analytics Manager,Entry,Bengaluru,Full-time,2022-06-17,0,650000,825000,0,825000,4,Active,,3.54,5-10 LPA
+EMP0690,7,20240810,Male,M.Tech,Process Analyst,Associate,Noida,Full-time,2024-08-10,2,1145000,1260000,63000,1323000,4,Active,,1.39,10-15 LPA
+EMP0692,9,20190712,Female,B.Sc,Sales Executive,Manager,Noida,Full-time,2019-07-12,9,1945000,3015000,241200,3256200,3,Active,,6.47,25+ LPA
+EMP0694,9,20221220,Male,B.Tech,Sales Executive,Associate,Bengaluru,Full-time,2022-12-20,1,1110000,1365000,0,1365000,3,Active,,3.03,10-15 LPA
+EMP0696,3,20230918,Male,MCA,Software Engineer,Associate,Remote,Full-time,2023-09-18,1,955000,1115000,55750,1170750,4,Active,,2.29,10-15 LPA
+EMP0697,9,20221218,Female,B.Tech,Account Manager,Manager,Remote,Contract,2022-12-18,8,3030000,3645000,182250,3827250,4,Exited,2025-09-07,2.72,25+ LPA
+EMP0698,6,20230804,Female,BBA,Content Strategist,Senior,Noida,Full-time,2023-08-04,4,1700000,2000000,100000,2100000,4,Active,,2.41,15-25 LPA
+EMP0699,3,20220426,Female,B.Com,QA Engineer,Manager,Remote,Full-time,2022-04-26,8,3975000,5100000,408000,5508000,2,Active,,3.68,25+ LPA
+EMP0700,4,20231203,Male,B.Tech,Financial Analyst,Entry,Hyderabad,Full-time,2023-12-03,0,670000,770000,0,770000,3,Active,,2.08,5-10 LPA
+EMP0701,1,20230309,Female,M.Sc,Support Associate,Associate,Hyderabad,Full-time,2023-03-09,3,645000,780000,0,780000,2,Active,,2.81,5-10 LPA
+EMP0702,3,20220804,Male,M.Tech,QA Engineer,Associate,Hyderabad,Full-time,2022-08-04,2,1175000,1385000,138500,1523500,2,Exited,2024-12-29,2.4,10-15 LPA
+EMP0703,6,20220916,Male,B.Tech,Content Strategist,Entry,Pune,Full-time,2022-09-16,1,485000,500000,0,500000,3,Exited,2023-03-11,0.48,<5 LPA
+EMP0704,7,20210703,Female,M.Sc,Operations Manager,Senior,Mumbai,Full-time,2021-07-03,6,1675000,2270000,181600,2451600,3,Active,,4.5,15-25 LPA
+EMP0705,3,20230722,Female,MCA,Frontend Developer,Associate,Pune,Full-time,2023-07-22,1,1335000,1575000,236250,1811250,3,Active,,2.44,15-25 LPA
+EMP0706,1,20210115,Male,B.Tech,Customer Success Executive,Senior,Hyderabad,Full-time,2021-01-15,3,1125000,1575000,236250,1811250,4,Active,,4.96,15-25 LPA
+EMP0707,4,20221213,Female,B.Tech,Accounts Executive,Senior,Bengaluru,Full-time,2022-12-13,5,1785000,2195000,175600,2370600,4,Active,,3.05,15-25 LPA
+EMP0708,9,20201119,Male,B.Com,Sales Executive,Entry,Pune,Full-time,2020-11-19,1,420000,595000,29750,624750,4,Active,,5.11,5-10 LPA
+EMP0709,4,20251003,Female,B.Sc,Financial Analyst,Entry,Pune,Full-time,2025-10-03,0,595000,605000,60500,665500,2,Active,,0.24,5-10 LPA
+EMP0710,5,20251022,Female,B.Sc,HR Executive,Manager,Remote,Full-time,2025-10-22,10,3195000,3235000,258800,3493800,4,Active,,0.19,25+ LPA
+EMP0711,8,20191226,Male,B.Tech,Product Manager,Associate,Hyderabad,Full-time,2019-12-26,1,1125000,1380000,69000,1449000,3,Exited,2022-12-26,3.0,10-15 LPA
+EMP0712,5,20220607,Female,MCA,HR Executive,Entry,Hyderabad,Full-time,2022-06-07,0,455000,500000,25000,525000,3,Exited,2023-11-21,1.46,<5 LPA
+EMP0713,4,20231015,Female,B.Com,Accounts Executive,Manager,Mumbai,Full-time,2023-10-15,10,3860000,4485000,448500,4933500,1,Active,,2.21,25+ LPA
+EMP0714,5,20220708,Female,MCA,HR Business Partner,Director,Hyderabad,Full-time,2022-07-08,18,6995000,8855000,442750,9297750,5,Active,,3.48,25+ LPA
+EMP0715,3,20190210,Male,BBA,QA Engineer,Entry,Hyderabad,Full-time,2019-02-10,1,660000,1050000,105000,1155000,4,Active,,6.89,10-15 LPA
+EMP0716,7,20251119,Male,MBA,Operations Executive,Lead,Noida,Full-time,2025-11-19,7,2775000,2795000,0,2795000,3,Active,,0.11,25+ LPA
+EMP0717,7,20210602,Male,B.Tech,Operations Manager,Entry,Pune,Full-time,2021-06-02,1,470000,640000,51200,691200,3,Active,,4.58,5-10 LPA
+EMP0718,4,20230811,Male,B.Tech,Finance Manager,Entry,Noida,Full-time,2023-08-11,0,530000,625000,50000,675000,3,Active,,2.39,5-10 LPA
+EMP0719,2,20210209,Female,B.Tech,BI Developer,Entry,Remote,Full-time,2021-02-09,0,615000,670000,33500,703500,2,Exited,2022-05-28,1.3,5-10 LPA
+EMP0720,9,20211015,Male,B.Tech,Account Manager,Senior,Pune,Full-time,2021-10-15,5,1315000,1750000,0,1750000,5,Active,,4.21,15-25 LPA
+EMP0721,3,20221111,Male,B.Sc,QA Engineer,Entry,Noida,Full-time,2022-11-11,1,635000,785000,78500,863500,3,Active,,3.14,5-10 LPA
+EMP0722,8,20210927,Male,MBA,Product Analyst,Associate,Mumbai,Contract,2021-09-27,3,1665000,1985000,158800,2143800,3,Exited,2024-05-04,2.6,15-25 LPA
+EMP0723,3,20231014,Male,B.Sc,Backend Developer,Senior,Noida,Full-time,2023-10-14,4,2190000,2465000,0,2465000,2,Exited,2025-07-11,1.74,15-25 LPA
+EMP0724,6,20220217,Female,B.Sc,Content Strategist,Senior,Hyderabad,Full-time,2022-02-17,5,1500000,1950000,0,1950000,5,Active,,3.87,15-25 LPA
+EMP0725,3,20210301,Female,B.Sc,Backend Developer,Lead,Pune,Full-time,2021-03-01,7,3515000,4875000,0,4875000,4,Active,,4.84,25+ LPA
+EMP0726,2,20240922,Male,B.Tech,BI Developer,Entry,Mumbai,Full-time,2024-09-22,0,815000,890000,89000,979000,4,Active,,1.27,5-10 LPA
+EMP0727,4,20210326,Male,B.Com,Finance Manager,Senior,Remote,Full-time,2021-03-26,5,1635000,2255000,112750,2367750,4,Active,,4.77,15-25 LPA
+EMP0729,3,20191006,Male,B.Tech,Frontend Developer,Manager,Pune,Full-time,2019-10-06,10,5060000,7715000,385750,8100750,3,Active,,6.24,25+ LPA
+EMP0730,3,20250317,Female,MBA,DevOps Engineer,Senior,Pune,Full-time,2025-03-17,6,2155000,2275000,182000,2457000,1,Active,,0.79,15-25 LPA
+EMP0731,1,20240607,Female,B.Sc,Support Lead,Senior,Hyderabad,Full-time,2024-06-07,3,1295000,1440000,0,1440000,5,Active,,1.57,10-15 LPA
+EMP0732,3,20230206,Male,M.Tech,QA Engineer,Entry,Bengaluru,Full-time,2023-02-06,1,895000,1065000,85200,1150200,4,Exited,2025-09-06,2.58,10-15 LPA
+EMP0733,3,20191211,Male,MBA,DevOps Engineer,Entry,Bengaluru,Full-time,2019-12-11,1,690000,1040000,52000,1092000,3,Active,,6.06,10-15 LPA
+EMP0734,2,20220410,Male,M.Tech,Data Analyst,Entry,Bengaluru,Full-time,2022-04-10,1,540000,695000,0,695000,3,Active,,3.73,5-10 LPA
+EMP0735,3,20210413,Male,B.Tech,Software Engineer,Associate,Remote,Full-time,2021-04-13,3,1065000,1120000,112000,1232000,3,Exited,2022-01-06,0.73,10-15 LPA
+EMP0736,5,20211217,Female,M.Sc,HR Executive,Entry,Bengaluru,Full-time,2021-12-17,0,465000,610000,61000,671000,4,Active,,4.04,5-10 LPA
+EMP0737,3,20250819,Male,BBA,Frontend Developer,Director,Remote,Full-time,2025-08-19,16,9605000,9845000,492250,10337250,3,Active,,0.37,25+ LPA
+EMP0738,6,20240118,Male,B.Tech,Content Strategist,Associate,Remote,Full-time,2024-01-18,1,800000,915000,73200,988200,5,Active,,1.95,5-10 LPA
+EMP0739,7,20190701,Female,B.Tech,Operations Manager,Associate,Mumbai,Full-time,2019-07-01,2,765000,1190000,119000,1309000,3,Active,,6.5,10-15 LPA
+EMP0740,4,20230201,Female,B.Tech,Accounts Executive,Entry,Pune,Full-time,2023-02-01,1,730000,890000,89000,979000,4,Active,,2.91,5-10 LPA
+EMP0741,7,20230127,Male,B.Tech,Operations Executive,Entry,Hyderabad,Contract,2023-01-27,0,540000,660000,0,660000,3,Active,,2.93,5-10 LPA
+EMP0742,1,20240803,Male,B.Sc,Customer Success Executive,Senior,Remote,Full-time,2024-08-03,4,1175000,1295000,64750,1359750,4,Active,,1.41,10-15 LPA
+EMP0743,3,20230611,Female,B.Tech,Backend Developer,Associate,Remote,Full-time,2023-06-11,2,1445000,1720000,86000,1806000,3,Active,,2.56,15-25 LPA
+EMP0745,7,20221120,Male,B.Com,Operations Executive,Associate,Noida,Full-time,2022-11-20,3,895000,1105000,0,1105000,3,Active,,3.11,10-15 LPA
+EMP0746,2,20240426,Female,B.Com,Data Analyst,Associate,Hyderabad,Contract,2024-04-26,3,1350000,1515000,151500,1666500,4,Active,,1.68,15-25 LPA
+EMP0747,7,20211104,Female,M.Tech,Operations Executive,Entry,Hyderabad,Full-time,2021-11-04,1,525000,695000,55600,750600,4,Active,,4.16,5-10 LPA
+EMP0748,9,20190120,Male,B.Tech,Sales Executive,Entry,Noida,Full-time,2019-01-20,1,530000,690000,34500,724500,1,Exited,2022-12-07,3.88,5-10 LPA
+EMP0749,1,20231022,Male,M.Tech,Support Associate,Entry,Pune,Full-time,2023-10-22,1,390000,450000,22500,472500,3,Active,,2.19,<5 LPA
+EMP0750,2,20190716,Female,B.Tech,BI Developer,Entry,Bengaluru,Full-time,2019-07-16,0,765000,1185000,118500,1303500,4,Active,,6.46,10-15 LPA
+EMP0751,6,20240918,Male,MBA,Content Strategist,Senior,Pune,Full-time,2024-09-18,3,1600000,1745000,174500,1919500,3,Active,,1.28,15-25 LPA
+EMP0752,7,20220410,Female,MBA,Operations Executive,Entry,Bengaluru,Full-time,2022-04-10,0,640000,825000,41250,866250,1,Active,,3.73,5-10 LPA
+EMP0753,1,20250412,Female,B.Sc,Support Lead,Senior,Remote,Full-time,2025-04-12,5,1315000,1380000,207000,1587000,2,Active,,0.72,10-15 LPA
+EMP0754,3,20220426,Male,BBA,DevOps Engineer,Associate,Bengaluru,Full-time,2022-04-26,2,1685000,2160000,108000,2268000,2,Active,,3.68,15-25 LPA
+EMP0756,2,20220125,Male,B.Tech,BI Developer,Senior,Mumbai,Full-time,2022-01-25,4,2520000,3290000,263200,3553200,3,Active,,3.93,25+ LPA
+EMP0757,7,20200806,Male,MCA,Operations Executive,Senior,Hyderabad,Full-time,2020-08-06,3,1445000,2085000,104250,2189250,3,Active,,5.4,15-25 LPA
+EMP0758,1,20220320,Female,B.Tech,Customer Success Executive,Associate,Mumbai,Full-time,2022-03-20,3,890000,1040000,52000,1092000,4,Exited,2024-07-18,2.33,10-15 LPA
+EMP0759,9,20250711,Male,MCA,Business Development Manager,Entry,Noida,Full-time,2025-07-11,1,560000,580000,87000,667000,3,Active,,0.47,5-10 LPA
+EMP0760,7,20221013,Male,B.Com,Process Analyst,Associate,Hyderabad,Full-time,2022-10-13,1,765000,950000,76000,1026000,4,Active,,3.22,5-10 LPA
+EMP0761,5,20210820,Female,B.Com,HR Executive,Lead,Hyderabad,Intern,2021-08-20,8,1815000,2440000,122000,2562000,1,Active,,4.36,15-25 LPA
+EMP0762,3,20240711,Male,B.Tech,DevOps Engineer,Entry,Pune,Full-time,2024-07-11,0,765000,810000,81000,891000,3,Exited,2025-05-17,0.85,5-10 LPA
+EMP0764,1,20230302,Male,B.Tech,Support Associate,Entry,Hyderabad,Full-time,2023-03-02,0,380000,460000,0,460000,2,Active,,2.83,<5 LPA
+EMP0765,9,20220127,Male,Unknown,Sales Executive,Associate,Remote,Full-time,2022-01-27,1,825000,990000,79200,1069200,2,Exited,2024-10-10,2.7,5-10 LPA
+EMP0767,2,20230120,Male,Unknown,Data Scientist,Director,Hyderabad,Full-time,2023-01-20,17,11025000,13260000,663000,13923000,3,Exited,2025-10-12,2.73,25+ LPA
+EMP0768,4,20220827,Female,M.Sc,Finance Manager,Associate,Noida,Full-time,2022-08-27,3,1045000,1195000,59750,1254750,3,Exited,2024-08-17,1.97,10-15 LPA
+EMP0769,3,20241008,Male,B.Tech,QA Engineer,Entry,Hyderabad,Contract,2024-10-08,0,865000,940000,0,940000,4,Active,,1.23,5-10 LPA
+EMP0770,6,20200126,Female,MCA,Content Strategist,Entry,Hyderabad,Contract,2020-01-26,0,475000,705000,70500,775500,3,Exited,2025-12-15,5.89,5-10 LPA
+EMP0771,6,20220113,Male,BBA,Marketing Executive,Senior,Pune,Full-time,2022-01-13,6,1360000,1780000,0,1780000,4,Active,,3.96,15-25 LPA
+EMP0772,9,20221114,Male,MCA,Sales Executive,Senior,Noida,Full-time,2022-11-14,3,1895000,2340000,0,2340000,3,Active,,3.13,15-25 LPA
+EMP0773,7,20230226,Female,M.Tech,Operations Executive,Associate,Remote,Full-time,2023-02-26,3,1040000,1160000,92800,1252800,4,Exited,2024-10-05,1.61,10-15 LPA
+EMP0774,9,20220205,Male,B.Sc,Business Development Manager,Manager,Remote,Full-time,2022-02-05,12,4070000,5300000,424000,5724000,5,Active,,3.9,25+ LPA
+EMP0775,3,20241106,Male,B.Tech,QA Engineer,Manager,Noida,Full-time,2024-11-06,9,5870000,6345000,317250,6662250,4,Active,,1.15,25+ LPA
+EMP0776,8,20211115,Male,MBA,Associate Product Manager,Entry,Mumbai,Full-time,2021-11-15,0,720000,950000,95000,1045000,3,Active,,4.13,5-10 LPA
+EMP0777,3,20220622,Male,MCA,DevOps Engineer,Entry,Pune,Full-time,2022-06-22,0,760000,965000,0,965000,4,Active,,3.53,5-10 LPA
+EMP0778,9,20220304,Male,MBA,Account Manager,Associate,Mumbai,Full-time,2022-03-04,1,920000,1190000,119000,1309000,3,Active,,3.83,10-15 LPA
+EMP0779,3,20250917,Female,BBA,Software Engineer,Associate,Remote,Full-time,2025-09-17,1,1635000,1665000,133200,1798200,5,Active,,0.29,15-25 LPA
+EMP0780,4,20250711,Female,MBA,Financial Analyst,Associate,Bengaluru,Full-time,2025-07-11,3,1045000,1080000,0,1080000,3,Active,,0.47,10-15 LPA
+EMP0781,1,20191203,Male,MBA,Support Lead,Senior,Hyderabad,Contract,2019-12-03,6,1155000,1560000,124800,1684800,3,Exited,2024-05-20,4.46,15-25 LPA
+EMP0782,9,20210910,Female,M.Tech,Account Manager,Senior,Bengaluru,Full-time,2021-09-10,4,2065000,2485000,124250,2609250,3,Exited,2024-06-10,2.75,15-25 LPA
+EMP0783,3,20240327,Female,B.Tech,Software Engineer,Senior,Remote,Full-time,2024-03-27,5,2490000,2575000,128750,2703750,4,Exited,2024-09-23,0.49,25+ LPA
+EMP0784,1,20240114,Male,MBA,Support Lead,Associate,Hyderabad,Full-time,2024-01-14,2,580000,660000,66000,726000,4,Active,,1.96,5-10 LPA
+EMP0785,9,20220120,Male,BBA,Account Manager,Director,Mumbai,Full-time,2022-01-20,16,6410000,6925000,692500,7617500,3,Exited,2023-03-12,1.14,25+ LPA
+EMP0786,3,20231225,Male,B.Sc,Frontend Developer,Senior,Noida,Full-time,2023-12-25,6,2405000,2755000,0,2755000,3,Active,,2.02,25+ LPA
+EMP0787,2,20190701,Male,MCA,Data Analyst,Associate,Pune,Full-time,2019-07-01,1,1060000,1570000,125600,1695600,4,Exited,2025-04-21,5.81,15-25 LPA
+EMP0788,7,20241215,Female,M.Tech,Process Analyst,Associate,Noida,Contract,2024-12-15,1,1055000,1130000,113000,1243000,1,Active,,1.04,10-15 LPA
+EMP0789,4,20221011,Female,M.Tech,Financial Analyst,Senior,Hyderabad,Full-time,2022-10-11,6,1820000,2265000,181200,2446200,3,Active,,3.22,15-25 LPA
+EMP0790,7,20250228,Male,B.Tech,Process Analyst,Associate,Remote,Full-time,2025-02-28,3,775000,820000,82000,902000,4,Active,,0.84,5-10 LPA
+EMP0792,3,20240202,Male,B.Com,QA Engineer,Director,Mumbai,Full-time,2024-02-02,12,7835000,8915000,713200,9628200,3,Active,,1.91,25+ LPA
+EMP0793,2,20200328,Male,B.Tech,BI Developer,Manager,Mumbai,Full-time,2020-03-28,8,5000000,7385000,369250,7754250,5,Active,,5.76,25+ LPA
+EMP0794,2,20240118,Female,B.Sc,Analytics Manager,Associate,Bengaluru,Full-time,2024-01-18,1,1030000,1175000,58750,1233750,3,Active,,1.95,10-15 LPA
+EMP0795,2,20220727,Female,M.Tech,BI Developer,Senior,Pune,Full-time,2022-07-27,6,2220000,2485000,124250,2609250,4,Exited,2024-03-28,1.67,15-25 LPA
+EMP0796,3,20230310,Male,B.Tech,QA Engineer,Senior,Pune,Full-time,2023-03-10,6,2755000,3330000,266400,3596400,3,Active,,2.81,25+ LPA
+EMP0797,8,20250307,Male,B.Sc,Associate Product Manager,Senior,Pune,Full-time,2025-03-07,5,3065000,3240000,162000,3402000,3,Active,,0.82,25+ LPA
+EMP0798,3,20241222,Female,MCA,Frontend Developer,Entry,Noida,Full-time,2024-12-22,1,780000,835000,41750,876750,3,Active,,1.02,5-10 LPA
+EMP0799,2,20250921,Male,MBA,Data Analyst,Senior,Noida,Full-time,2025-09-21,6,2790000,2845000,142250,2987250,3,Active,,0.28,25+ LPA
+EMP0800,7,20250411,Female,B.Tech,Operations Manager,Associate,Pune,Full-time,2025-04-11,1,1010000,1060000,53000,1113000,3,Active,,0.72,10-15 LPA
+EMP0801,3,20241108,Male,MCA,Software Engineer,Senior,Noida,Full-time,2024-11-08,5,3060000,3305000,264400,3569400,4,Active,,1.14,25+ LPA
+EMP0802,3,20240528,Male,M.Sc,Backend Developer,Associate,Pune,Full-time,2024-05-28,3,1240000,1380000,69000,1449000,4,Active,,1.59,10-15 LPA
+EMP0803,5,20200918,Male,MCA,HR Business Partner,Associate,Bengaluru,Full-time,2020-09-18,2,770000,1100000,0,1100000,5,Active,,5.28,10-15 LPA
+EMP0804,1,20210514,Male,MCA,Support Lead,Senior,Bengaluru,Contract,2021-05-14,6,1345000,1840000,147200,1987200,3,Active,,4.63,15-25 LPA
+EMP0805,1,20250823,Male,BBA,Customer Success Executive,Entry,Noida,Full-time,2025-08-23,1,440000,450000,45000,495000,5,Active,,0.36,<5 LPA
+EMP0806,8,20220312,Female,B.Tech,Associate Product Manager,Senior,Bengaluru,Full-time,2022-03-12,4,2140000,2770000,221600,2991600,3,Active,,3.81,25+ LPA
+EMP0807,3,20250722,Male,MBA,Frontend Developer,Director,Bengaluru,Full-time,2025-07-22,17,8420000,8675000,694000,9369000,5,Active,,0.44,25+ LPA
+EMP0808,4,20250910,Female,M.Sc,Accounts Executive,Entry,Mumbai,Full-time,2025-09-10,0,800000,815000,81500,896500,4,Active,,0.31,5-10 LPA
+EMP0809,2,20220507,Male,MCA,Analytics Manager,Manager,Hyderabad,Full-time,2022-05-07,8,5085000,6510000,520800,7030800,1,Active,,3.65,25+ LPA
+EMP0810,7,20220322,Male,B.Com,Operations Manager,Associate,Remote,Full-time,2022-03-22,2,755000,975000,78000,1053000,4,Active,,3.78,5-10 LPA
+EMP0811,1,20210716,Female,B.Tech,Support Lead,Associate,Pune,Full-time,2021-07-16,3,640000,865000,86500,951500,3,Active,,4.46,5-10 LPA
+EMP0812,2,20211104,Female,B.Tech,Data Analyst,Senior,Noida,Full-time,2021-11-04,4,1875000,2485000,124250,2609250,5,Active,,4.16,15-25 LPA
+EMP0814,6,20211215,Male,B.Com,Digital Marketing Specialist,Entry,Pune,Full-time,2021-12-15,0,455000,600000,48000,648000,3,Active,,4.04,5-10 LPA
+EMP0815,3,20240226,Male,M.Sc,DevOps Engineer,Senior,Noida,Full-time,2024-02-26,4,2825000,3165000,316500,3481500,3,Exited,2025-10-28,1.67,25+ LPA
+EMP0816,8,20220222,Female,B.Sc,Product Analyst,Associate,Bengaluru,Full-time,2022-02-22,2,1385000,1800000,180000,1980000,3,Active,,3.85,15-25 LPA
+EMP0817,6,20210413,Female,B.Tech,Marketing Executive,Entry,Remote,Full-time,2021-04-13,0,360000,495000,74250,569250,4,Active,,4.72,<5 LPA
+EMP0818,1,20220222,Female,B.Tech,Customer Success Executive,Lead,Remote,Full-time,2022-02-22,7,1930000,2505000,0,2505000,2,Active,,3.85,25+ LPA
+EMP0819,6,20210920,Male,B.Tech,Marketing Executive,Entry,Noida,Full-time,2021-09-20,1,445000,595000,29750,624750,4,Active,,4.28,5-10 LPA
+EMP0820,3,20230101,Female,M.Tech,QA Engineer,Manager,Mumbai,Contract,2023-01-01,12,4220000,5170000,413600,5583600,3,Active,,3.0,25+ LPA
+EMP0821,8,20230323,Female,B.Sc,Product Analyst,Senior,Remote,Contract,2023-03-23,6,2080000,2510000,200800,2710800,3,Active,,2.78,25+ LPA
+EMP0822,2,20230709,Female,B.Tech,Data Analyst,Associate,Noida,Full-time,2023-07-09,2,985000,1045000,0,1045000,4,Exited,2024-05-23,0.87,10-15 LPA
+EMP0823,3,20220822,Male,B.Tech,Backend Developer,Entry,Noida,Full-time,2022-08-22,1,680000,855000,0,855000,5,Active,,3.36,5-10 LPA
+EMP0824,2,20220803,Female,B.Tech,Analytics Manager,Associate,Pune,Full-time,2022-08-03,3,1555000,1615000,129200,1744200,2,Exited,2023-02-25,0.56,15-25 LPA
+EMP0825,1,20240721,Female,MBA,Customer Success Executive,Entry,Mumbai,Full-time,2024-07-21,1,475000,525000,42000,567000,4,Active,,1.45,5-10 LPA
+EMP0826,7,20220326,Female,B.Tech,Operations Manager,Associate,Bengaluru,Full-time,2022-03-26,2,790000,1020000,51000,1071000,3,Active,,3.77,10-15 LPA
+EMP0827,9,20250714,Male,M.Tech,Sales Executive,Entry,Hyderabad,Full-time,2025-07-14,0,715000,1111111,37000,1148111,3,Active,,0.47,10-15 LPA
+EMP0828,2,20190422,Female,B.Tech,Data Scientist,Manager,Noida,Full-time,2019-04-22,8,3935000,6190000,0,6190000,4,Active,,6.69,25+ LPA
+EMP0829,2,20220317,Male,Unknown,BI Developer,Manager,Remote,Full-time,2022-03-17,9,4035000,5015000,501500,5516500,4,Exited,2025-06-04,3.22,25+ LPA
+EMP0830,6,20251024,Male,B.Tech,Digital Marketing Specialist,Associate,Remote,Full-time,2025-10-24,1,910000,920000,46000,966000,3,Active,,0.19,5-10 LPA
+EMP0831,9,20210401,Female,B.Com,Account Manager,Entry,Noida,Full-time,2021-04-01,0,555000,690000,0,690000,3,Exited,2024-06-03,3.17,5-10 LPA
+EMP0832,6,20250726,Female,B.Tech,Marketing Executive,Entry,Mumbai,Full-time,2025-07-26,1,635000,655000,52400,707400,3,Active,,0.43,5-10 LPA
+EMP0833,9,20210807,Male,MCA,Sales Executive,Entry,Bengaluru,Full-time,2021-08-07,1,685000,805000,0,805000,2,Exited,2024-01-11,2.43,5-10 LPA
+EMP0834,8,20250302,Male,B.Tech,Product Analyst,Entry,Hyderabad,Full-time,2025-03-02,1,1110000,1175000,0,1175000,3,Active,,0.83,10-15 LPA
+EMP0835,4,20210523,Male,B.Tech,Accounts Executive,Senior,Mumbai,Full-time,2021-05-23,3,1605000,2080000,104000,2184000,4,Exited,2025-03-18,3.82,15-25 LPA
+EMP0836,3,20220310,Male,B.Sc,Backend Developer,Associate,Hyderabad,Full-time,2022-03-10,1,1045000,1190000,59500,1249500,4,Exited,2024-02-01,1.9,10-15 LPA
+EMP0837,6,20201227,Male,B.Sc,Marketing Executive,Lead,Pune,Full-time,2020-12-27,9,2175000,2445000,122250,2567250,3,Exited,2022-09-18,1.72,15-25 LPA
+EMP0838,3,20240703,Male,MCA,QA Engineer,Entry,Noida,Full-time,2024-07-03,1,600000,665000,53200,718200,2,Active,,1.49,5-10 LPA
+EMP0839,3,20200121,Male,MBA,Backend Developer,Senior,Mumbai,Full-time,2020-01-21,5,2130000,3050000,152500,3202500,3,Exited,2025-05-10,5.3,25+ LPA
+EMP0840,4,20210315,Male,B.Tech,Financial Analyst,Lead,Bengaluru,Full-time,2021-03-15,8,2965000,3080000,308000,3388000,5,Exited,2021-10-03,0.55,25+ LPA
+EMP0841,2,20190320,Male,B.Sc,Analytics Manager,Entry,Pune,Full-time,2019-03-20,1,565000,590000,59000,649000,4,Exited,2019-11-20,0.67,5-10 LPA
+EMP0842,8,20240519,Female,B.Tech,Product Manager,Associate,Mumbai,Full-time,2024-05-19,3,1745000,1840000,184000,2024000,4,Exited,2025-02-23,0.77,15-25 LPA
+EMP0843,6,20240305,Female,M.Tech,Content Strategist,Senior,Noida,Full-time,2024-03-05,6,2145000,2425000,0,2425000,1,Active,,1.82,15-25 LPA
+EMP0844,3,20191208,Male,B.Com,DevOps Engineer,Senior,Bengaluru,Full-time,2019-12-08,5,1870000,2820000,141000,2961000,3,Active,,6.06,25+ LPA
+EMP0845,3,20211218,Male,MCA,Frontend Developer,Lead,Bengaluru,Full-time,2021-12-18,9,2885000,3790000,189500,3979500,3,Active,,4.04,25+ LPA
+EMP0846,8,20191101,Male,BBA,Associate Product Manager,Entry,Mumbai,Full-time,2019-11-01,1,645000,980000,0,980000,4,Active,,6.17,5-10 LPA
+EMP0847,3,20200917,Male,MBA,DevOps Engineer,Entry,Hyderabad,Full-time,2020-09-17,1,580000,775000,62000,837000,3,Exited,2025-01-14,4.33,5-10 LPA
+EMP0848,3,20250711,Female,MCA,Software Engineer,Senior,Noida,Full-time,2025-07-11,6,2895000,2990000,239200,3229200,4,Active,,0.47,25+ LPA
+EMP0849,9,20200521,Male,MBA,Sales Executive,Associate,Noida,Full-time,2020-05-21,2,965000,1410000,141000,1551000,4,Active,,5.61,10-15 LPA
+EMP0850,3,20230728,Male,M.Sc,Frontend Developer,Associate,Noida,Contract,2023-07-28,1,1215000,1430000,143000,1573000,3,Active,,2.43,10-15 LPA
+EMP0851,3,20211122,Male,B.Com,DevOps Engineer,Entry,Bengaluru,Full-time,2021-11-22,1,670000,885000,88500,973500,3,Active,,4.11,5-10 LPA
+EMP0852,3,20200820,Female,B.Com,Backend Developer,Director,Noida,Full-time,2020-08-20,12,5495000,6425000,642500,7067500,2,Exited,2022-12-10,2.31,25+ LPA
+EMP0853,2,20210907,Male,B.Tech,Data Scientist,Entry,Bengaluru,Full-time,2021-09-07,1,620000,830000,124500,954500,3,Active,,4.31,5-10 LPA
+EMP0854,6,20210201,Male,M.Sc,Marketing Executive,Senior,Hyderabad,Full-time,2021-02-01,4,1540000,2145000,0,2145000,3,Active,,4.91,15-25 LPA
+EMP0855,9,20230428,Male,BBA,Account Manager,Associate,Noida,Full-time,2023-04-28,2,1035000,1240000,62000,1302000,4,Active,,2.68,10-15 LPA
+EMP0856,2,20250901,Male,M.Tech,Analytics Manager,Senior,Noida,Full-time,2025-09-01,4,2595000,2655000,132750,2787750,4,Active,,0.33,25+ LPA
+EMP0857,8,20240120,Male,Unknown,Product Analyst,Senior,Bengaluru,Full-time,2024-01-20,5,2390000,2725000,136250,2861250,4,Active,,1.95,25+ LPA
+EMP0859,9,20220922,Male,B.Tech,Account Manager,Senior,Mumbai,Full-time,2022-09-22,3,1800000,2125000,170000,2295000,4,Exited,2025-03-12,2.47,15-25 LPA
+EMP0860,3,20251023,Male,B.Tech,Software Engineer,Entry,Bengaluru,Full-time,2025-10-23,0,645000,655000,32750,687750,2,Active,,0.19,5-10 LPA
+EMP0861,3,20240216,Female,MBA,QA Engineer,Associate,Pune,Contract,2024-02-16,2,1305000,1480000,148000,1628000,4,Active,,1.87,10-15 LPA
+EMP0862,2,20221212,Female,B.Tech,BI Developer,Senior,Hyderabad,Full-time,2022-12-12,4,2200000,2705000,270500,2975500,2,Active,,3.05,25+ LPA
+EMP0863,6,20241209,Female,B.Com,Content Strategist,Associate,Pune,Full-time,2024-12-09,1,1015000,1090000,0,1090000,5,Active,,1.06,10-15 LPA
+EMP0865,1,20230812,Female,MBA,Support Associate,Entry,Hyderabad,Full-time,2023-08-12,1,410000,480000,38400,518400,4,Active,,2.39,<5 LPA
+EMP0866,3,20220406,Male,M.Tech,Software Engineer,Senior,Pune,Full-time,2022-04-06,5,2000000,2575000,206000,2781000,4,Active,,3.74,25+ LPA
+EMP0868,4,20230819,Female,B.Tech,Accounts Executive,Associate,Mumbai,Full-time,2023-08-19,3,965000,1135000,56750,1191750,3,Active,,2.37,10-15 LPA
+EMP0869,8,20221103,Male,BBA,Associate Product Manager,Entry,Mumbai,Full-time,2022-11-03,1,825000,1020000,81600,1101600,4,Active,,3.16,10-15 LPA
+EMP0870,9,20200315,Female,B.Tech,Account Manager,Entry,Noida,Full-time,2020-03-15,0,505000,590000,47200,637200,5,Exited,2022-07-16,2.34,5-10 LPA
+EMP0871,1,20220716,Female,B.Tech,Support Associate,Lead,Mumbai,Full-time,2022-07-16,9,1835000,2020000,0,2020000,3,Exited,2023-12-19,1.43,15-25 LPA
+EMP0872,2,20190718,Male,B.Tech,BI Developer,Senior,Noida,Full-time,2019-07-18,4,1570000,2430000,364500,2794500,2,Active,,6.46,15-25 LPA
+EMP0873,4,20200716,Female,B.Sc,Financial Analyst,Entry,Hyderabad,Contract,2020-07-16,1,505000,585000,0,585000,3,Exited,2022-09-18,2.17,5-10 LPA
+EMP0874,8,20240726,Male,MBA,Associate Product Manager,Entry,Bengaluru,Full-time,2024-07-26,1,845000,930000,139500,1069500,4,Active,,1.43,5-10 LPA
+EMP0875,4,20220926,Female,B.Sc,Finance Manager,Senior,Remote,Full-time,2022-09-26,6,1885000,2350000,188000,2538000,4,Active,,3.26,15-25 LPA
+EMP0876,7,20200824,Male,B.Sc,Operations Manager,Senior,Hyderabad,Full-time,2020-08-24,6,1490000,2140000,107000,2247000,3,Active,,5.35,15-25 LPA
+EMP0877,3,20200521,Male,B.Tech,Frontend Developer,Entry,Hyderabad,Intern,2020-05-21,1,615000,900000,90000,990000,4,Active,,5.61,5-10 LPA
+EMP0878,4,20210612,Female,M.Tech,Accounts Executive,Entry,Pune,Full-time,2021-06-12,0,535000,630000,50400,680400,3,Exited,2023-11-09,2.41,5-10 LPA
+EMP0879,4,20210128,Female,M.Sc,Finance Manager,Entry,Remote,Full-time,2021-01-28,0,460000,640000,32000,672000,3,Active,,4.92,5-10 LPA
+EMP0880,3,20211115,Male,B.Sc,DevOps Engineer,Associate,Noida,Full-time,2021-11-15,3,1050000,1390000,139000,1529000,2,Active,,4.13,10-15 LPA
+EMP0881,8,20220425,Female,M.Sc,Product Analyst,Senior,Hyderabad,Full-time,2022-04-25,3,2100000,2360000,118000,2478000,5,Exited,2024-01-11,1.71,15-25 LPA
+EMP0882,3,20220109,Female,B.Tech,Backend Developer,Lead,Noida,Full-time,2022-01-09,9,3655000,4785000,0,4785000,4,Active,,3.98,25+ LPA
+EMP0883,9,20220613,Female,B.Tech,Sales Executive,Lead,Bengaluru,Full-time,2022-06-13,8,2845000,3620000,289600,3909600,3,Active,,3.55,25+ LPA
+EMP0884,5,20241109,Female,B.Sc,Talent Acquisition Specialist,Associate,Noida,Full-time,2024-11-09,1,740000,800000,64000,864000,2,Active,,1.14,5-10 LPA
+EMP0885,3,20230416,Female,M.Tech,QA Engineer,Associate,Remote,Full-time,2023-04-16,3,1185000,1425000,142500,1567500,3,Active,,2.71,10-15 LPA
+EMP0886,8,20200826,Female,B.Com,Product Manager,Entry,Remote,Full-time,2020-08-26,1,590000,845000,126750,971750,2,Active,,5.35,5-10 LPA
+EMP0887,2,20210828,Female,B.Tech,Analytics Manager,Lead,Mumbai,Full-time,2021-08-28,9,3760000,5045000,403600,5448600,3,Active,,4.34,25+ LPA
+EMP0888,2,20220519,Female,B.Sc,Analytics Manager,Associate,Hyderabad,Full-time,2022-05-19,1,1520000,1940000,155200,2095200,4,Active,,3.62,15-25 LPA
+EMP0889,6,20190612,Male,B.Tech,Marketing Executive,Entry,Bengaluru,Full-time,2019-06-12,0,345000,425000,0,425000,3,Exited,2022-06-11,3.0,<5 LPA
+EMP0890,2,20251211,Female,Unknown,Analytics Manager,Senior,Noida,Full-time,2025-12-11,3,2820000,2830000,0,2830000,3,Active,,0.05,25+ LPA
+EMP0891,4,20220901,Male,MBA,Accounts Executive,Lead,Hyderabad,Full-time,2022-09-01,9,2950000,3695000,0,3695000,3,Active,,3.33,25+ LPA
+EMP0892,4,20191105,Female,MBA,Finance Manager,Entry,Hyderabad,Full-time,2019-11-05,0,470000,715000,0,715000,5,Active,,6.15,5-10 LPA
+EMP0893,3,20240114,Female,BBA,Software Engineer,Senior,Noida,Full-time,2024-01-14,3,2695000,3080000,154000,3234000,3,Active,,1.96,25+ LPA
+EMP0894,1,20250415,Male,BBA,Customer Success Executive,Associate,Bengaluru,Full-time,2025-04-15,2,965000,1015000,50750,1065750,1,Active,,0.71,10-15 LPA
+EMP0895,3,20230217,Female,B.Tech,DevOps Engineer,Entry,Noida,Full-time,2023-02-17,0,690000,840000,84000,924000,4,Active,,2.87,5-10 LPA
+EMP0896,4,20220808,Female,MBA,Financial Analyst,Senior,Remote,Full-time,2022-08-08,3,2335000,2940000,235200,3175200,4,Active,,3.4,25+ LPA
+EMP0897,9,20221223,Male,M.Tech,Account Manager,Entry,Bengaluru,Full-time,2022-12-23,1,670000,820000,0,820000,3,Active,,3.02,5-10 LPA
+EMP0899,3,20250710,Male,B.Tech,QA Engineer,Associate,Mumbai,Full-time,2025-07-10,2,1350000,1395000,0,1395000,2,Active,,0.48,10-15 LPA
+EMP0900,7,20210904,Female,M.Tech,Process Analyst,Senior,Noida,Full-time,2021-09-04,5,1115000,1495000,119600,1614600,2,Active,,4.32,10-15 LPA
+EMP0901,3,20210305,Male,M.Tech,Frontend Developer,Entry,Mumbai,Full-time,2021-03-05,0,600000,830000,0,830000,5,Active,,4.82,5-10 LPA
+EMP0902,1,20210715,Male,M.Tech,Support Lead,Entry,Hyderabad,Full-time,2021-07-15,0,330000,445000,35600,480600,4,Active,,4.46,<5 LPA
+EMP0903,4,20210215,Male,M.Tech,Accounts Executive,Director,Noida,Full-time,2021-02-15,13,4355000,6055000,605500,6660500,4,Active,,4.87,25+ LPA
+EMP0904,2,20210611,Male,B.Com,BI Developer,Lead,Hyderabad,Full-time,2021-06-11,8,3800000,5170000,258500,5428500,3,Active,,4.56,25+ LPA
+EMP0905,3,20210723,Female,BBA,Backend Developer,Associate,Bengaluru,Full-time,2021-07-23,1,1230000,1660000,0,1660000,3,Active,,4.44,15-25 LPA
+EMP0906,3,20230620,Male,B.Sc,QA Engineer,Associate,Pune,Full-time,2023-06-20,3,830000,985000,0,985000,5,Active,,2.53,5-10 LPA
+EMP0907,3,20220711,Female,MCA,Backend Developer,Lead,Hyderabad,Full-time,2022-07-11,6,3035000,3840000,307200,4147200,3,Active,,3.47,25+ LPA
+EMP0908,6,20250328,Female,B.Tech,Content Strategist,Director,Remote,Full-time,2025-03-28,13,5605000,5900000,295000,6195000,3,Active,,0.76,25+ LPA
+EMP0909,3,20210901,Male,B.Sc,Backend Developer,Lead,Pune,Full-time,2021-09-01,7,3245000,4350000,435000,4785000,4,Active,,4.33,25+ LPA
+EMP0910,2,20190106,Female,BBA,Data Scientist,Associate,Pune,Full-time,2019-01-06,1,1230000,1975000,197500,2172500,4,Active,,6.98,15-25 LPA
+EMP0911,2,20220327,Male,M.Sc,Analytics Manager,Manager,Pune,Full-time,2022-03-27,11,5225000,6740000,1011000,7751000,5,Active,,3.76,25+ LPA
+EMP0912,3,20210427,Female,M.Tech,Backend Developer,Senior,Noida,Intern,2021-04-27,6,1985000,2340000,117000,2457000,3,Exited,2023-09-30,2.43,15-25 LPA
+EMP0913,7,20240625,Male,MBA,Operations Executive,Entry,Remote,Full-time,2024-06-25,1,540000,600000,30000,630000,3,Active,,1.52,5-10 LPA
+EMP0914,9,20231025,Male,M.Tech,Business Development Manager,Entry,Pune,Full-time,2023-10-25,0,580000,670000,33500,703500,3,Active,,2.18,5-10 LPA
+EMP0915,4,20220215,Female,B.Tech,Accounts Executive,Entry,Mumbai,Full-time,2022-02-15,1,545000,710000,35500,745500,4,Active,,3.87,5-10 LPA
+EMP0916,3,20230811,Male,M.Sc,QA Engineer,Entry,Noida,Full-time,2023-08-11,1,615000,725000,72500,797500,3,Active,,2.39,5-10 LPA
+EMP0917,6,20250319,Male,M.Tech,Marketing Executive,Entry,Bengaluru,Contract,2025-03-19,0,650000,685000,34250,719250,3,Active,,0.79,5-10 LPA
+EMP0918,3,20200312,Male,MBA,DevOps Engineer,Entry,Pune,Full-time,2020-03-12,1,555000,715000,0,715000,3,Exited,2023-11-29,3.72,5-10 LPA
+EMP0920,5,20200227,Female,MCA,Talent Acquisition Specialist,Entry,Pune,Full-time,2020-02-27,1,420000,625000,50000,675000,4,Active,,5.84,5-10 LPA
+EMP0921,6,20200710,Female,B.Tech,Digital Marketing Specialist,Associate,Hyderabad,Full-time,2020-07-10,2,815000,1180000,59000,1239000,4,Active,,5.48,10-15 LPA
+EMP0922,9,20200411,Female,MBA,Sales Executive,Manager,Bengaluru,Full-time,2020-04-11,11,3730000,4755000,237750,4992750,3,Exited,2023-11-14,3.59,25+ LPA
+EMP0923,2,20241127,Male,B.Sc,BI Developer,Director,Bengaluru,Contract,2024-11-27,18,12305000,13250000,662500,13912500,3,Active,,1.09,25+ LPA
+EMP0924,3,20240803,Male,MBA,Software Engineer,Entry,Hyderabad,Full-time,2024-08-03,0,700000,770000,77000,847000,3,Active,,1.41,5-10 LPA
+EMP0925,6,20220818,Male,B.Tech,Content Strategist,Senior,Remote,Full-time,2022-08-18,6,1890000,2375000,237500,2612500,4,Active,,3.37,15-25 LPA
+EMP0926,7,20240328,Male,B.Com,Operations Manager,Associate,Mumbai,Full-time,2024-03-28,1,1105000,1245000,186750,1431750,4,Active,,1.76,10-15 LPA
+EMP0927,4,20250714,Male,B.Tech,Financial Analyst,Senior,Hyderabad,Full-time,2025-07-14,4,2080000,2145000,0,2145000,3,Active,,0.47,15-25 LPA
+EMP0928,3,20240701,Male,Unknown,Frontend Developer,Senior,Noida,Full-time,2024-07-01,4,1945000,2155000,0,2155000,3,Active,,1.5,15-25 LPA
+EMP0929,3,20240112,Female,M.Tech,DevOps Engineer,Associate,Noida,Contract,2024-01-12,2,1300000,1485000,74250,1559250,5,Active,,1.97,10-15 LPA
+EMP0930,2,20210507,Male,B.Tech,BI Developer,Associate,Pune,Full-time,2021-05-07,1,1250000,1710000,136800,1846800,3,Active,,4.65,15-25 LPA
+EMP0931,3,20210726,Female,B.Tech,Software Engineer,Entry,Pune,Full-time,2021-07-26,1,720000,965000,48250,1013250,2,Exited,2025-11-28,4.34,5-10 LPA
+EMP0932,6,20250413,Male,B.Com,Content Strategist,Associate,Hyderabad,Full-time,2025-04-13,3,1080000,1135000,90800,1225800,4,Active,,0.72,10-15 LPA
+EMP0933,6,20210226,Female,M.Tech,Content Strategist,Associate,Mumbai,Full-time,2021-02-26,2,920000,1275000,63750,1338750,3,Active,,4.84,10-15 LPA
+EMP0935,3,20241219,Male,M.Sc,Backend Developer,Entry,Mumbai,Full-time,2024-12-19,1,695000,745000,37250,782250,3,Active,,1.03,5-10 LPA
+EMP0936,7,20220505,Female,MCA,Process Analyst,Entry,Mumbai,Full-time,2022-05-05,0,580000,675000,33750,708750,3,Exited,2024-08-06,2.26,5-10 LPA
+EMP0937,2,20230524,Female,BBA,Data Analyst,Associate,Mumbai,Full-time,2023-05-24,3,1700000,1770000,141600,1911600,3,Exited,2023-12-22,0.58,15-25 LPA
+EMP0938,6,20190410,Female,M.Tech,Content Strategist,Entry,Bengaluru,Full-time,2019-04-10,0,395000,625000,50000,675000,3,Active,,6.73,5-10 LPA
+EMP0939,5,20210817,Female,BBA,HR Business Partner,Senior,Pune,Full-time,2021-08-17,6,1115000,1185000,94800,1279800,4,Exited,2022-07-21,0.93,10-15 LPA
+EMP0940,1,20200825,Male,B.Tech,Support Associate,Senior,Noida,Full-time,2020-08-25,3,1095000,1575000,126000,1701000,1,Active,,5.35,15-25 LPA
+EMP0941,3,20251022,Female,B.Tech,DevOps Engineer,Entry,Bengaluru,Full-time,2025-10-22,0,820000,830000,83000,913000,4,Active,,0.19,5-10 LPA
+EMP0942,3,20220618,Female,MCA,Software Engineer,Senior,Noida,Full-time,2022-06-18,3,2075000,2635000,210800,2845800,5,Active,,3.54,25+ LPA
+EMP0943,9,20210214,Female,BBA,Business Development Manager,Associate,Remote,Contract,2021-02-14,2,765000,1065000,0,1065000,3,Active,,4.88,10-15 LPA
+EMP0944,1,20190920,Female,B.Tech,Customer Success Executive,Senior,Noida,Full-time,2019-09-20,3,1125000,1720000,172000,1892000,3,Active,,6.28,15-25 LPA
+EMP0945,6,20250221,Female,MBA,Marketing Executive,Entry,Noida,Full-time,2025-02-21,0,625000,660000,33000,693000,2,Active,,0.86,5-10 LPA
+EMP0946,6,20251006,Female,M.Tech,Marketing Executive,Associate,Mumbai,Full-time,2025-10-06,1,1355000,1375000,68750,1443750,2,Active,,0.24,10-15 LPA
+EMP0947,6,20230912,Male,Unknown,Digital Marketing Specialist,Associate,Bengaluru,Full-time,2023-09-12,2,1285000,1500000,150000,1650000,4,Active,,2.3,10-15 LPA
+EMP0948,2,20210405,Male,MBA,Analytics Manager,Entry,Hyderabad,Full-time,2021-04-05,1,665000,915000,73200,988200,3,Active,,4.74,5-10 LPA
+EMP0949,1,20250125,Male,BBA,Customer Success Executive,Entry,Noida,Full-time,2025-01-25,1,480000,505000,40400,545400,5,Exited,2025-10-05,0.69,5-10 LPA
+EMP0950,3,20240408,Male,B.Com,Frontend Developer,Associate,Bengaluru,Full-time,2024-04-08,3,1375000,1545000,123600,1668600,3,Active,,1.73,15-25 LPA
+EMP0951,7,20210714,Male,MCA,Operations Manager,Associate,Noida,Full-time,2021-07-14,1,830000,1125000,0,1125000,4,Active,,4.47,10-15 LPA
+EMP0952,4,20240709,Female,B.Sc,Accounts Executive,Senior,Hyderabad,Full-time,2024-07-09,3,1850000,2045000,0,2045000,2,Active,,1.48,15-25 LPA
+EMP0953,6,20240324,Male,M.Sc,Marketing Executive,Associate,Noida,Full-time,2024-03-24,1,810000,915000,73200,988200,3,Active,,1.77,5-10 LPA
+EMP0954,8,20211012,Male,B.Com,Product Analyst,Associate,Bengaluru,Full-time,2021-10-12,2,1270000,1690000,169000,1859000,3,Active,,4.22,15-25 LPA
+EMP0955,8,20220911,Male,B.Tech,Associate Product Manager,Associate,Hyderabad,Full-time,2022-09-11,2,1155000,1445000,0,1445000,4,Active,,3.3,10-15 LPA
+EMP0956,8,20250524,Female,B.Sc,Product Analyst,Associate,Noida,Full-time,2025-05-24,2,1705000,1775000,88750,1863750,1,Active,,0.61,15-25 LPA
+EMP0957,2,20190814,Male,MCA,BI Developer,Entry,Noida,Full-time,2019-08-14,1,485000,725000,58000,783000,5,Exited,2025-07-30,5.96,5-10 LPA
+EMP0958,4,20250114,Female,Unknown,Accounts Executive,Senior,Hyderabad,Full-time,2025-01-14,3,1845000,1970000,0,1970000,3,Active,,0.96,15-25 LPA
+EMP0959,8,20250716,Male,B.Tech,Product Manager,Associate,Bengaluru,Full-time,2025-07-16,3,1800000,1840000,147200,1987200,2,Exited,2025-11-13,0.33,15-25 LPA
+EMP0960,9,20250621,Male,B.Sc,Business Development Manager,Entry,Noida,Full-time,2025-06-21,1,840000,870000,69600,939600,4,Active,,0.53,5-10 LPA
+EMP0962,2,20220905,Female,MBA,BI Developer,Entry,Noida,Full-time,2022-09-05,0,1050000,1315000,0,1315000,2,Active,,3.32,10-15 LPA
+EMP0963,3,20231204,Male,B.Sc,Frontend Developer,Entry,Mumbai,Contract,2023-12-04,0,790000,910000,136500,1046500,3,Active,,2.08,5-10 LPA
+EMP0964,6,20200813,Female,MCA,Marketing Executive,Senior,Hyderabad,Full-time,2020-08-13,6,1185000,1705000,85250,1790250,4,Active,,5.38,15-25 LPA
+EMP0965,5,20240504,Female,B.Tech,HR Executive,Entry,Noida,Full-time,2024-05-04,1,435000,485000,48500,533500,3,Active,,1.66,<5 LPA
+EMP0966,6,20220514,Male,B.Tech,Marketing Executive,Lead,Mumbai,Full-time,2022-05-14,9,3005000,3585000,286800,3871800,3,Exited,2024-12-22,2.61,25+ LPA
+EMP0967,2,20250209,Female,B.Com,Analytics Manager,Associate,Bengaluru,Full-time,2025-02-09,3,1660000,1765000,264750,2029750,3,Active,,0.89,15-25 LPA
+EMP0968,1,20230310,Male,B.Tech,Support Associate,Entry,Noida,Full-time,2023-03-10,1,495000,520000,26000,546000,3,Exited,2023-12-22,0.79,5-10 LPA
+EMP0969,9,20190528,Female,B.Sc,Business Development Manager,Lead,Mumbai,Full-time,2019-05-28,9,2510000,3920000,196000,4116000,5,Active,,6.6,25+ LPA
+EMP0970,9,20220619,Male,BBA,Business Development Manager,Lead,Pune,Full-time,2022-06-19,7,2825000,3500000,280000,3780000,4,Exited,2025-08-18,3.16,25+ LPA
+EMP0971,6,20220825,Female,B.Com,Digital Marketing Specialist,Entry,Hyderabad,Full-time,2022-08-25,1,490000,615000,49200,664200,3,Active,,3.35,5-10 LPA
+EMP0972,3,20200219,Female,MCA,Software Engineer,Senior,Bengaluru,Full-time,2020-02-19,4,1540000,1770000,177000,1947000,2,Exited,2022-03-11,2.06,15-25 LPA
+EMP0973,4,20210827,Female,M.Sc,Accounts Executive,Entry,Bengaluru,Full-time,2021-08-27,0,470000,630000,0,630000,3,Active,,4.34,5-10 LPA
+EMP0974,2,20230504,Male,M.Sc,BI Developer,Entry,Hyderabad,Full-time,2023-05-04,0,715000,855000,128250,983250,3,Active,,2.66,5-10 LPA
+EMP0975,1,20210107,Male,M.Sc,Support Lead,Associate,Hyderabad,Contract,2021-01-07,2,515000,720000,57600,777600,5,Active,,4.98,5-10 LPA
+EMP0976,4,20210127,Male,M.Tech,Financial Analyst,Associate,Pune,Full-time,2021-01-27,1,750000,990000,0,990000,5,Exited,2025-03-03,4.1,5-10 LPA
+EMP0977,6,20210216,Female,MBA,Content Strategist,Entry,Remote,Full-time,2021-02-16,0,505000,700000,35000,735000,3,Active,,4.87,5-10 LPA
+EMP0978,4,20190905,Male,B.Tech,Finance Manager,Entry,Noida,Full-time,2019-09-05,1,515000,790000,63200,853200,3,Active,,6.32,5-10 LPA
+EMP0979,8,20220528,Female,B.Tech,Product Analyst,Associate,Bengaluru,Full-time,2022-05-28,1,1810000,2310000,0,2310000,2,Active,,3.59,15-25 LPA
+EMP0980,7,20230903,Male,MBA,Operations Manager,Lead,Mumbai,Full-time,2023-09-03,7,2610000,3055000,152750,3207750,2,Active,,2.33,25+ LPA
+EMP0981,8,20190412,Female,M.Tech,Associate Product Manager,Entry,Noida,Full-time,2019-04-12,1,625000,940000,0,940000,3,Exited,2025-05-02,6.06,5-10 LPA
+EMP0982,3,20250328,Female,B.Sc,DevOps Engineer,Senior,Remote,Full-time,2025-03-28,5,2335000,2460000,196800,2656800,3,Active,,0.76,15-25 LPA
+EMP0983,3,20251007,Female,M.Sc,QA Engineer,Lead,Hyderabad,Full-time,2025-10-07,6,3945000,4010000,200500,4210500,4,Active,,0.23,25+ LPA
+EMP0985,3,20250526,Male,MCA,Software Engineer,Entry,Bengaluru,Full-time,2025-05-26,0,825000,860000,43000,903000,5,Active,,0.6,5-10 LPA
+EMP0986,9,20250515,Male,B.Tech,Account Manager,Entry,Remote,Full-time,2025-05-15,1,715000,745000,37250,782250,2,Active,,0.63,5-10 LPA
+EMP0987,4,20240506,Female,B.Sc,Finance Manager,Entry,Bengaluru,Full-time,2024-05-06,0,585000,610000,30500,640500,3,Exited,2024-12-07,0.59,5-10 LPA
+EMP0988,3,20240702,Male,B.Tech,Backend Developer,Associate,Noida,Full-time,2024-07-02,2,1410000,1560000,78000,1638000,4,Active,,1.5,15-25 LPA
+EMP0989,3,20240119,Male,M.Tech,Software Engineer,Entry,Pune,Full-time,2024-01-19,1,855000,975000,146250,1121250,3,Active,,1.95,5-10 LPA
+EMP0990,3,20221104,Male,B.Tech,Software Engineer,Entry,Noida,Full-time,2022-11-04,0,675000,835000,41750,876750,4,Active,,3.16,5-10 LPA
+EMP0991,8,20200822,Female,B.Tech,Product Manager,Entry,Bengaluru,Full-time,2020-08-22,1,665000,955000,0,955000,4,Active,,5.36,5-10 LPA
+EMP0992,3,20220910,Male,B.Tech,Software Engineer,Senior,Bengaluru,Full-time,2022-09-10,5,2095000,2620000,209600,2829600,4,Active,,3.31,25+ LPA
+EMP0993,9,20200912,Male,B.Tech,Sales Executive,Entry,Bengaluru,Full-time,2020-09-12,1,425000,610000,61000,671000,3,Active,,5.3,5-10 LPA
+EMP0994,8,20211103,Female,MBA,Product Analyst,Senior,Remote,Intern,2021-11-03,3,2495000,2655000,132750,2787750,3,Exited,2022-10-02,0.91,25+ LPA
+EMP0995,3,20191224,Male,MBA,Backend Developer,Entry,Mumbai,Full-time,2019-12-24,1,575000,865000,0,865000,4,Active,,6.02,5-10 LPA
+EMP0996,2,20220221,Female,MCA,Data Scientist,Senior,Pune,Full-time,2022-02-21,4,2595000,3370000,269600,3639600,4,Active,,3.86,25+ LPA
+EMP0997,8,20210510,Male,MCA,Associate Product Manager,Director,Mumbai,Full-time,2021-05-10,13,7465000,10220000,817600,11037600,3,Active,,4.64,25+ LPA
+EMP0998,3,20201014,Male,BBA,Frontend Developer,Senior,Pune,Full-time,2020-10-14,6,2310000,3285000,0,3285000,3,Active,,5.21,25+ LPA
+EMP0999,3,20191226,Male,BBA,Backend Developer,Entry,Pune,Full-time,2019-12-26,0,655000,985000,0,985000,2,Active,,6.02,5-10 LPA
+EMP1000,1,20230720,Male,M.Tech,Customer Success Executive,Entry,Pune,Full-time,2023-07-20,1,615000,705000,35250,740250,2,Exited,2025-07-17,1.99,5-10 LPA
+EMP1001,7,20240309,Female,B.Tech,Operations Executive,Manager,Noida,Full-time,2024-03-09,8,3635000,4110000,205500,4315500,2,Active,,1.81,25+ LPA
+EMP1002,3,20240128,Female,B.Sc,DevOps Engineer,Senior,Hyderabad,Full-time,2024-01-28,4,2195000,2500000,375000,2875000,3,Active,,1.92,15-25 LPA
+EMP1003,9,20231110,Male,MCA,Account Manager,Entry,Hyderabad,Full-time,2023-11-10,0,570000,660000,52800,712800,4,Active,,2.14,5-10 LPA
+EMP1004,1,20231219,Female,B.Tech,Support Associate,Entry,Noida,Full-time,2023-12-19,0,320000,365000,29200,394200,3,Active,,2.03,<5 LPA
+EMP1005,3,20220405,Female,B.Tech,Software Engineer,Associate,Bengaluru,Full-time,2022-04-05,3,1560000,1595000,79750,1674750,3,Exited,2022-08-07,0.34,15-25 LPA
+EMP1006,3,20200710,Male,MCA,Frontend Developer,Lead,Bengaluru,Full-time,2020-07-10,9,3430000,3660000,292800,3952800,5,Exited,2021-06-26,0.96,25+ LPA
+EMP1007,2,20230305,Female,M.Tech,BI Developer,Senior,Noida,Full-time,2023-03-05,3,1625000,1965000,196500,2161500,5,Active,,2.83,15-25 LPA
+EMP1008,8,20250709,Male,MBA,Product Manager,Senior,Noida,Full-time,2025-07-09,4,2755000,2845000,426750,3271750,4,Active,,0.48,25+ LPA
+EMP1009,9,20240715,Female,BBA,Business Development Manager,Associate,Hyderabad,Full-time,2024-07-15,3,910000,1005000,80400,1085400,5,Active,,1.46,10-15 LPA
+EMP1010,3,20250522,Male,B.Tech,Frontend Developer,Entry,Mumbai,Full-time,2025-05-22,0,920000,960000,76800,1036800,4,Active,,0.61,5-10 LPA
+EMP1011,2,20250509,Female,B.Sc,BI Developer,Associate,Bengaluru,Full-time,2025-05-09,1,1565000,1635000,0,1635000,4,Active,,0.65,15-25 LPA
+EMP1013,3,20220209,Female,B.Com,DevOps Engineer,Senior,Noida,Full-time,2022-02-09,5,1865000,2425000,0,2425000,3,Active,,3.89,15-25 LPA
+EMP1014,9,20240817,Male,MBA,Business Development Manager,Manager,Noida,Full-time,2024-08-17,9,3925000,4305000,430500,4735500,5,Active,,1.37,25+ LPA
+EMP1015,7,20200804,Female,B.Tech,Operations Manager,Associate,Mumbai,Full-time,2020-08-04,2,855000,1235000,123500,1358500,4,Active,,5.41,10-15 LPA
+EMP1016,4,20220602,Male,MBA,Accounts Executive,Senior,Bengaluru,Full-time,2022-06-02,6,1440000,1835000,183500,2018500,3,Active,,3.58,15-25 LPA
+EMP1017,7,20220321,Male,B.Tech,Operations Executive,Entry,Hyderabad,Full-time,2022-03-21,0,540000,695000,34750,729750,4,Active,,3.78,5-10 LPA
+EMP1018,8,20200715,Female,B.Sc,Product Manager,Associate,Noida,Full-time,2020-07-15,2,1135000,1640000,164000,1804000,3,Active,,5.46,15-25 LPA
+EMP1019,3,20240406,Male,B.Com,Software Engineer,Entry,Bengaluru,Intern,2024-04-06,1,720000,810000,0,810000,4,Active,,1.74,5-10 LPA
+EMP1020,3,20250616,Male,B.Sc,Software Engineer,Lead,Remote,Full-time,2025-06-16,6,3615000,3750000,187500,3937500,4,Active,,0.54,25+ LPA
+EMP1021,6,20250516,Male,B.Tech,Marketing Executive,Associate,Noida,Full-time,2025-05-16,2,1115000,1165000,174750,1339750,4,Active,,0.63,10-15 LPA
+EMP1022,3,20250925,Male,B.Com,Frontend Developer,Associate,Bengaluru,Full-time,2025-09-25,2,1325000,1350000,67500,1417500,4,Active,,0.27,10-15 LPA
+EMP1024,3,20240126,Male,M.Sc,QA Engineer,Entry,Mumbai,Full-time,2024-01-26,1,995000,1135000,170250,1305250,4,Active,,1.93,10-15 LPA
+EMP1025,3,20201117,Male,MCA,DevOps Engineer,Associate,Pune,Full-time,2020-11-17,1,1030000,1455000,72750,1527750,4,Active,,5.12,10-15 LPA
+EMP1026,4,20220212,Male,M.Sc,Finance Manager,Entry,Noida,Full-time,2022-02-12,1,550000,715000,35750,750750,4,Active,,3.88,5-10 LPA
+EMP1027,5,20191223,Female,B.Com,HR Business Partner,Manager,Bengaluru,Full-time,2019-12-23,12,2860000,4300000,215000,4515000,3,Active,,6.02,25+ LPA
+EMP1028,8,20230911,Male,M.Sc,Associate Product Manager,Entry,Bengaluru,Contract,2023-09-11,0,720000,805000,64400,869400,5,Exited,2025-05-11,1.66,5-10 LPA
+EMP1029,8,20240528,Male,M.Tech,Associate Product Manager,Senior,Remote,Full-time,2024-05-28,6,2605000,2900000,232000,3132000,3,Active,,1.59,25+ LPA
+EMP1030,9,20240901,Female,B.Com,Business Development Manager,Associate,Hyderabad,Full-time,2024-09-01,3,1080000,1180000,118000,1298000,3,Active,,1.33,10-15 LPA
+EMP1032,7,20220128,Female,B.Tech,Operations Executive,Manager,Mumbai,Full-time,2022-01-28,10,3680000,4700000,235000,4935000,3,Exited,2025-09-07,3.61,25+ LPA
+EMP1033,9,20230913,Male,B.Com,Sales Executive,Manager,Pune,Full-time,2023-09-13,11,4650000,5435000,271750,5706750,3,Active,,2.3,25+ LPA
+EMP1035,6,20240306,Female,M.Sc,Content Strategist,Entry,Bengaluru,Full-time,2024-03-06,1,605000,680000,34000,714000,4,Exited,2025-11-19,1.71,5-10 LPA
+EMP1037,8,20230814,Male,B.Tech,Associate Product Manager,Entry,Bengaluru,Contract,2023-08-14,1,735000,865000,86500,951500,3,Active,,2.38,5-10 LPA
+EMP1038,5,20250325,Male,MBA,HR Business Partner,Associate,Hyderabad,Full-time,2025-03-25,3,970000,1020000,102000,1122000,3,Active,,0.77,10-15 LPA
+EMP1039,7,20210609,Male,MBA,Operations Manager,Senior,Mumbai,Full-time,2021-06-09,6,1395000,1900000,285000,2185000,3,Active,,4.56,15-25 LPA
+EMP1040,6,20200524,Male,MBA,Content Strategist,Lead,Pune,Full-time,2020-05-24,9,2270000,3315000,265200,3580200,3,Active,,5.6,25+ LPA
+EMP1041,3,20240613,Male,B.Tech,Software Engineer,Associate,Hyderabad,Full-time,2024-06-13,1,980000,1090000,54500,1144500,3,Active,,1.55,10-15 LPA
+EMP1042,5,20240926,Female,B.Tech,HR Business Partner,Lead,Noida,Contract,2024-09-26,7,2545000,2770000,221600,2991600,3,Active,,1.26,25+ LPA
+EMP1043,7,20250224,Male,B.Com,Operations Executive,Lead,Pune,Full-time,2025-02-24,9,2415000,2555000,127750,2682750,3,Exited,2025-12-21,0.82,25+ LPA
+EMP1044,2,20240111,Male,B.Sc,BI Developer,Lead,Pune,Full-time,2024-01-11,7,4575000,5230000,261500,5491500,4,Active,,1.97,25+ LPA
+EMP1045,2,20240328,Male,BBA,Data Analyst,Manager,Noida,Full-time,2024-03-28,9,4735000,5335000,0,5335000,2,Active,,1.76,25+ LPA
+EMP1046,4,20230703,Male,B.Tech,Finance Manager,Entry,Bengaluru,Full-time,2023-07-03,0,640000,760000,76000,836000,5,Active,,2.5,5-10 LPA
+EMP1047,3,20250720,Male,BBA,QA Engineer,Associate,Bengaluru,Full-time,2025-07-20,1,1625000,1670000,133600,1803600,3,Exited,2025-12-13,0.4,15-25 LPA
+EMP1048,7,20250524,Male,B.Sc,Operations Manager,Senior,Remote,Full-time,2025-05-24,6,2035000,2120000,106000,2226000,4,Active,,0.61,15-25 LPA
+EMP1049,6,20230113,Female,BBA,Marketing Executive,Associate,Noida,Full-time,2023-01-13,2,765000,935000,93500,1028500,2,Active,,2.97,5-10 LPA
+EMP1051,3,20221213,Male,B.Com,Software Engineer,Entry,Mumbai,Full-time,2022-12-13,0,515000,635000,63500,698500,3,Active,,3.05,5-10 LPA
+EMP1052,8,20211217,Female,B.Tech,Product Analyst,Senior,Bengaluru,Full-time,2021-12-17,6,1975000,2595000,0,2595000,3,Active,,4.04,25+ LPA
+EMP1053,7,20230417,Female,B.Tech,Operations Executive,Associate,Bengaluru,Contract,2023-04-17,2,990000,1190000,119000,1309000,1,Active,,2.71,10-15 LPA
+EMP1054,4,20250925,Male,B.Tech,Accounts Executive,Associate,Noida,Full-time,2025-09-25,2,1280000,1305000,195750,1500750,3,Active,,0.27,10-15 LPA
+EMP1055,3,20251119,Male,B.Tech,Backend Developer,Senior,Mumbai,Full-time,2025-11-19,6,2775000,2795000,139750,2934750,4,Active,,0.11,25+ LPA
+EMP1056,7,20220805,Male,B.Sc,Operations Executive,Associate,Hyderabad,Full-time,2022-08-05,2,935000,1175000,0,1175000,4,Active,,3.41,10-15 LPA
+EMP1057,8,20240317,Male,B.Tech,Product Manager,Associate,Remote,Full-time,2024-03-17,2,1365000,1540000,123200,1663200,5,Active,,1.79,15-25 LPA
+EMP1058,7,20220808,Male,B.Tech,Operations Manager,Associate,Hyderabad,Full-time,2022-08-08,1,850000,935000,74800,1009800,3,Exited,2023-12-31,1.4,5-10 LPA
+EMP1060,7,20200820,Male,B.Tech,Operations Manager,Entry,Pune,Full-time,2020-08-20,1,545000,630000,31500,661500,4,Exited,2022-10-31,2.2,5-10 LPA
+EMP1061,6,20241105,Female,B.Tech,Marketing Executive,Senior,Pune,Full-time,2024-11-05,4,1550000,1675000,134000,1809000,3,Active,,1.15,15-25 LPA
+EMP1062,6,20210927,Male,B.Tech,Marketing Executive,Senior,Pune,Full-time,2021-09-27,5,1520000,1835000,0,1835000,1,Exited,2024-07-05,2.77,15-25 LPA
+EMP1064,2,20241115,Male,B.Tech,Analytics Manager,Entry,Pune,Full-time,2024-11-15,0,745000,1111111,80500,1191611,2,Active,,1.13,10-15 LPA
+EMP1065,1,20230819,Male,MCA,Support Associate,Associate,Remote,Full-time,2023-08-19,3,760000,890000,71200,961200,3,Active,,2.37,5-10 LPA
+EMP1066,9,20200728,Male,MCA,Account Manager,Senior,Noida,Contract,2020-07-28,6,1640000,1870000,187000,2057000,3,Exited,2022-07-02,1.93,15-25 LPA
+EMP1067,3,20230318,Male,MCA,QA Engineer,Entry,Noida,Full-time,2023-03-18,1,890000,1075000,107500,1182500,5,Active,,2.79,10-15 LPA
+EMP1068,9,20230615,Female,B.Sc,Sales Executive,Lead,Noida,Full-time,2023-06-15,6,2865000,3305000,264400,3569400,4,Exited,2025-07-23,2.11,25+ LPA
+EMP1069,3,20210620,Male,B.Com,Software Engineer,Lead,Noida,Full-time,2021-06-20,9,2580000,3505000,175250,3680250,5,Active,,4.53,25+ LPA
+EMP1070,1,20210619,Female,B.Tech,Support Lead,Associate,Bengaluru,Full-time,2021-06-19,1,620000,675000,33750,708750,4,Exited,2022-09-25,1.27,5-10 LPA
+EMP1071,4,20210822,Male,M.Sc,Financial Analyst,Associate,Pune,Full-time,2021-08-22,1,850000,1140000,91200,1231200,3,Active,,4.36,10-15 LPA
+EMP1072,3,20241011,Male,B.Tech,Backend Developer,Associate,Pune,Full-time,2024-10-11,2,1110000,1205000,180750,1385750,1,Active,,1.22,10-15 LPA
+EMP1073,2,20240115,Female,BBA,Data Scientist,Associate,Bengaluru,Full-time,2024-01-15,1,1165000,1330000,199500,1529500,4,Active,,1.96,10-15 LPA
+EMP1074,1,20230919,Male,B.Tech,Support Lead,Entry,Pune,Full-time,2023-09-19,0,510000,585000,46800,631800,3,Exited,2025-09-06,1.97,5-10 LPA
+EMP1075,2,20240813,Female,MBA,Data Scientist,Lead,Pune,Full-time,2024-08-13,8,3895000,4275000,342000,4617000,2,Active,,1.38,25+ LPA
+EMP1076,8,20201226,Male,Unknown,Associate Product Manager,Senior,Noida,Full-time,2020-12-26,6,2605000,2960000,0,2960000,3,Exited,2022-11-13,1.88,25+ LPA
+EMP1077,3,20210623,Male,B.Tech,Software Engineer,Lead,Noida,Full-time,2021-06-23,8,3460000,4700000,376000,5076000,2,Active,,4.52,25+ LPA
+EMP1078,6,20250914,Male,MBA,Marketing Executive,Lead,Mumbai,Contract,2025-09-14,7,3460000,3530000,0,3530000,4,Active,,0.3,25+ LPA
+EMP1079,3,20211025,Male,BBA,Frontend Developer,Senior,Pune,Full-time,2021-10-25,6,2160000,2865000,143250,3008250,1,Active,,4.18,25+ LPA
+EMP1080,2,20240225,Male,B.Tech,BI Developer,Associate,Hyderabad,Full-time,2024-02-25,2,1625000,1840000,0,1840000,3,Active,,1.85,15-25 LPA
+EMP1081,7,20230215,Male,B.Com,Process Analyst,Entry,Pune,Full-time,2023-02-15,1,555000,645000,0,645000,4,Exited,2025-05-04,2.21,5-10 LPA
+EMP1082,6,20220421,Male,B.Com,Digital Marketing Specialist,Entry,Pune,Contract,2022-04-21,1,430000,550000,55000,605000,3,Active,,3.7,5-10 LPA
+EMP1083,8,20210319,Male,B.Tech,Product Manager,Manager,Remote,Full-time,2021-03-19,9,4480000,6195000,309750,6504750,3,Active,,4.79,25+ LPA
+EMP1084,9,20211025,Female,B.Tech,Business Development Manager,Associate,Bengaluru,Full-time,2021-10-25,3,1040000,1085000,54250,1139250,4,Exited,2022-06-09,0.62,10-15 LPA
+EMP1085,3,20250120,Male,B.Tech,Frontend Developer,Senior,Bengaluru,Full-time,2025-01-20,6,2050000,2185000,218500,2403500,5,Active,,0.94,15-25 LPA
+EMP1086,9,20241128,Male,B.Tech,Sales Executive,Associate,Pune,Full-time,2024-11-28,3,1075000,1155000,0,1155000,4,Active,,1.09,10-15 LPA
+EMP1088,4,20220125,Male,MBA,Financial Analyst,Manager,Hyderabad,Full-time,2022-01-25,10,4065000,5305000,0,5305000,3,Active,,3.93,25+ LPA
+EMP1089,7,20250312,Female,B.Com,Operations Executive,Associate,Hyderabad,Full-time,2025-03-12,3,1015000,1070000,53500,1123500,3,Active,,0.8,10-15 LPA
+EMP1090,9,20210502,Male,M.Tech,Sales Executive,Entry,Noida,Full-time,2021-05-02,1,535000,735000,73500,808500,4,Active,,4.67,5-10 LPA
+EMP1091,9,20220309,Female,Unknown,Sales Executive,Entry,Bengaluru,Full-time,2022-03-09,1,680000,795000,63600,858600,3,Exited,2024-07-10,2.34,5-10 LPA
+EMP1092,9,20230502,Female,MBA,Sales Executive,Manager,Mumbai,Full-time,2023-05-02,11,4305000,5155000,0,5155000,2,Active,,2.67,25+ LPA
+EMP1093,4,20241001,Female,MBA,Financial Analyst,Senior,Hyderabad,Full-time,2024-10-01,5,2855000,3105000,310500,3415500,2,Active,,1.25,25+ LPA
+EMP1094,3,20240507,Male,M.Tech,Backend Developer,Entry,Hyderabad,Full-time,2024-05-07,0,635000,710000,56800,766800,3,Active,,1.65,5-10 LPA
+EMP1095,8,20190303,Male,B.Com,Product Manager,Senior,Bengaluru,Full-time,2019-03-03,5,1695000,2690000,134500,2824500,3,Active,,6.83,25+ LPA
+EMP1096,3,20240619,Male,B.Tech,DevOps Engineer,Senior,Bengaluru,Full-time,2024-06-19,4,2675000,2965000,237200,3202200,2,Active,,1.53,25+ LPA
+EMP1097,4,20250826,Female,B.Com,Accounts Executive,Entry,Hyderabad,Full-time,2025-08-26,1,650000,665000,33250,698250,4,Active,,0.35,5-10 LPA
+EMP1098,5,20240525,Female,B.Tech,Talent Acquisition Specialist,Associate,Bengaluru,Full-time,2024-05-25,1,825000,920000,138000,1058000,3,Active,,1.6,5-10 LPA
+EMP1099,5,20241204,Male,B.Tech,HR Business Partner,Senior,Bengaluru,Full-time,2024-12-04,3,1475000,1585000,79250,1664250,3,Active,,1.07,15-25 LPA
+EMP1100,7,20241122,Male,B.Sc,Operations Manager,Senior,Noida,Full-time,2024-11-22,5,1930000,2080000,208000,2288000,2,Active,,1.11,15-25 LPA
+EMP1101,3,20250714,Male,B.Tech,Software Engineer,Associate,Pune,Full-time,2025-07-14,3,1565000,1615000,161500,1776500,3,Active,,0.47,15-25 LPA
+EMP1102,3,20220523,Male,B.Sc,QA Engineer,Associate,Remote,Full-time,2022-05-23,1,1180000,1505000,150500,1655500,1,Active,,3.61,15-25 LPA
+EMP1103,2,20240826,Male,M.Tech,Analytics Manager,Lead,Remote,Full-time,2024-08-26,9,4895000,5360000,536000,5896000,3,Active,,1.35,25+ LPA
+EMP1104,3,20191021,Male,MBA,Software Engineer,Entry,Mumbai,Full-time,2019-10-21,0,645000,980000,78400,1058400,5,Active,,6.2,5-10 LPA
+EMP1105,3,20251003,Male,M.Sc,QA Engineer,Associate,Pune,Full-time,2025-10-03,1,1305000,1325000,132500,1457500,4,Active,,0.24,10-15 LPA
+EMP1107,6,20230913,Male,B.Tech,Content Strategist,Associate,Hyderabad,Full-time,2023-09-13,3,840000,980000,49000,1029000,4,Active,,2.3,5-10 LPA
+EMP1108,3,20220404,Male,MCA,QA Engineer,Senior,Noida,Full-time,2022-04-04,5,2580000,3325000,332500,3657500,3,Active,,3.74,25+ LPA
+EMP1109,6,20190520,Female,MBA,Digital Marketing Specialist,Associate,Pune,Full-time,2019-05-20,1,630000,850000,127500,977500,5,Exited,2023-10-21,4.42,5-10 LPA
+EMP1110,3,20250506,Female,MBA,Frontend Developer,Associate,Noida,Full-time,2025-05-06,1,1340000,1400000,112000,1512000,4,Active,,0.65,10-15 LPA
+EMP1111,3,20240114,Male,B.Tech,DevOps Engineer,Entry,Bengaluru,Full-time,2024-01-14,1,825000,940000,47000,987000,3,Active,,1.96,5-10 LPA
+EMP1112,1,20220207,Male,B.Tech,Support Lead,Entry,Bengaluru,Intern,2022-02-07,0,370000,480000,48000,528000,3,Active,,3.9,<5 LPA
+EMP1113,9,20220806,Male,B.Tech,Sales Executive,Senior,Bengaluru,Full-time,2022-08-06,3,1630000,2050000,0,2050000,4,Active,,3.4,15-25 LPA
+EMP1114,8,20250106,Male,B.Tech,Product Analyst,Senior,Bengaluru,Full-time,2025-01-06,6,3095000,3290000,329000,3619000,4,Exited,2025-12-04,0.91,25+ LPA
+EMP1115,1,20240313,Female,B.Tech,Support Associate,Associate,Noida,Full-time,2024-03-13,3,895000,1010000,101000,1111000,5,Active,,1.8,10-15 LPA
+EMP1116,3,20200524,Male,MBA,DevOps Engineer,Entry,Hyderabad,Full-time,2020-05-24,1,585000,855000,85500,940500,4,Exited,2025-12-22,5.58,5-10 LPA
+EMP1117,3,20210625,Female,M.Tech,Frontend Developer,Senior,Pune,Full-time,2021-06-25,4,1895000,2315000,185200,2500200,3,Exited,2024-06-14,2.97,15-25 LPA
+EMP1118,2,20200913,Female,M.Sc,BI Developer,Associate,Pune,Full-time,2020-09-13,2,1075000,1285000,102800,1387800,4,Exited,2023-05-14,2.66,10-15 LPA
+EMP1119,2,20201214,Female,BBA,BI Developer,Senior,Mumbai,Full-time,2020-12-14,6,2050000,2885000,0,2885000,4,Active,,5.05,25+ LPA
+EMP1120,3,20240204,Male,B.Com,Software Engineer,Entry,Noida,Full-time,2024-02-04,0,760000,865000,0,865000,1,Active,,1.91,5-10 LPA
+EMP1121,2,20200413,Male,M.Sc,Data Scientist,Entry,Noida,Full-time,2020-04-13,1,715000,1055000,105500,1160500,5,Active,,5.72,10-15 LPA
+EMP1122,4,20240306,Male,B.Sc,Accounts Executive,Entry,Remote,Full-time,2024-03-06,1,645000,730000,0,730000,4,Active,,1.82,5-10 LPA
+EMP1123,9,20200318,Male,B.Tech,Sales Executive,Lead,Noida,Full-time,2020-03-18,6,2150000,2845000,227600,3072600,3,Exited,2024-05-10,4.15,25+ LPA
+EMP1124,7,20231015,Male,M.Tech,Operations Executive,Senior,Bengaluru,Full-time,2023-10-15,4,1375000,1595000,0,1595000,4,Active,,2.21,15-25 LPA
+EMP1125,9,20250402,Female,MBA,Sales Executive,Associate,Noida,Full-time,2025-04-02,3,1015000,1070000,0,1070000,3,Active,,0.75,10-15 LPA
+EMP1126,3,20211116,Male,B.Tech,QA Engineer,Entry,Hyderabad,Contract,2021-11-16,1,545000,720000,36000,756000,3,Active,,4.12,5-10 LPA
+EMP1127,8,20231115,Female,B.Tech,Product Manager,Entry,Noida,Full-time,2023-11-15,0,850000,980000,49000,1029000,4,Active,,2.13,5-10 LPA
+EMP1128,8,20241121,Female,M.Sc,Associate Product Manager,Senior,Remote,Contract,2024-11-21,6,2810000,3030000,151500,3181500,4,Active,,1.11,25+ LPA
+EMP1129,2,20221002,Male,B.Tech,Data Scientist,Manager,Noida,Full-time,2022-10-02,12,5115000,6370000,318500,6688500,3,Active,,3.25,25+ LPA
+EMP1130,9,20211024,Male,B.Tech,Business Development Manager,Entry,Bengaluru,Full-time,2021-10-24,1,690000,915000,45750,960750,3,Active,,4.19,5-10 LPA
+EMP1131,3,20250327,Male,M.Tech,Software Engineer,Senior,Hyderabad,Full-time,2025-03-27,5,1955000,2060000,164800,2224800,3,Active,,0.76,15-25 LPA
+EMP1132,3,20220128,Female,B.Com,DevOps Engineer,Associate,Mumbai,Full-time,2022-01-28,2,1495000,1950000,156000,2106000,1,Active,,3.92,15-25 LPA
+EMP1133,4,20251012,Male,MCA,Accounts Executive,Senior,Pune,Full-time,2025-10-12,5,2140000,2170000,108500,2278500,5,Active,,0.22,15-25 LPA
+EMP1134,5,20220621,Female,M.Tech,HR Executive,Entry,Remote,Full-time,2022-06-21,0,505000,640000,32000,672000,5,Active,,3.53,5-10 LPA
+EMP1135,4,20220825,Male,B.Tech,Financial Analyst,Associate,Bengaluru,Full-time,2022-08-25,1,1095000,1255000,0,1255000,3,Exited,2024-09-01,2.02,10-15 LPA
+EMP1136,3,20250725,Female,B.Tech,Frontend Developer,Associate,Pune,Full-time,2025-07-25,2,1430000,1475000,73750,1548750,3,Active,,0.44,10-15 LPA
+EMP1137,3,20200710,Female,M.Sc,QA Engineer,Entry,Mumbai,Full-time,2020-07-10,0,695000,1005000,80400,1085400,4,Active,,5.48,10-15 LPA
+EMP1138,2,20231212,Male,MCA,Data Scientist,Associate,Noida,Full-time,2023-12-12,2,1110000,1275000,0,1275000,3,Active,,2.05,10-15 LPA
+EMP1139,3,20220214,Female,MBA,DevOps Engineer,Senior,Remote,Full-time,2022-02-14,4,1820000,2365000,118250,2483250,2,Active,,3.88,15-25 LPA
+EMP1140,6,20240603,Female,MCA,Marketing Executive,Senior,Bengaluru,Full-time,2024-06-03,4,2090000,2325000,0,2325000,3,Active,,1.58,15-25 LPA
+EMP1141,3,20220618,Female,B.Com,QA Engineer,Associate,Remote,Full-time,2022-06-18,1,1020000,1295000,103600,1398600,4,Active,,3.54,10-15 LPA
+EMP1142,2,20240710,Male,B.Tech,Data Scientist,Associate,Pune,Full-time,2024-07-10,2,1150000,1255000,125500,1380500,3,Exited,2025-11-04,1.32,10-15 LPA
+EMP1143,7,20220126,Male,B.Com,Operations Executive,Senior,Hyderabad,Full-time,2022-01-26,5,1975000,2575000,386250,2961250,2,Active,,3.93,25+ LPA
+EMP1144,9,20210806,Female,B.Tech,Account Manager,Associate,Noida,Full-time,2021-08-06,1,975000,1315000,105200,1420200,1,Active,,4.4,10-15 LPA
+EMP1145,9,20190104,Female,B.Tech,Account Manager,Associate,Pune,Full-time,2019-01-04,2,630000,1010000,0,1010000,3,Active,,6.99,10-15 LPA
+EMP1146,8,20210716,Female,BBA,Product Analyst,Entry,Hyderabad,Contract,2021-07-16,0,675000,915000,45750,960750,3,Active,,4.46,5-10 LPA
+EMP1147,2,20210922,Male,M.Tech,Data Analyst,Lead,Bengaluru,Full-time,2021-09-22,7,3905000,5215000,417200,5632200,3,Active,,4.27,25+ LPA
+EMP1148,3,20250902,Female,B.Sc,Frontend Developer,Lead,Pune,Full-time,2025-09-02,6,3365000,3440000,344000,3784000,2,Active,,0.33,25+ LPA
+EMP1149,9,20200710,Female,BBA,Business Development Manager,Senior,Hyderabad,Full-time,2020-07-10,3,1985000,2875000,287500,3162500,3,Active,,5.48,25+ LPA
+EMP1150,4,20250805,Male,B.Tech,Finance Manager,Manager,Hyderabad,Full-time,2025-08-05,8,4370000,4490000,0,4490000,4,Active,,0.41,25+ LPA
+EMP1151,9,20240110,Male,B.Tech,Business Development Manager,Entry,Noida,Full-time,2024-01-10,0,695000,795000,0,795000,3,Active,,1.97,5-10 LPA
+EMP1152,1,20250125,Male,MBA,Support Lead,Associate,Bengaluru,Full-time,2025-01-25,1,735000,785000,62800,847800,2,Active,,0.93,5-10 LPA
+EMP1153,7,20240828,Female,B.Tech,Operations Executive,Manager,Bengaluru,Contract,2024-08-28,12,4900000,5365000,268250,5633250,3,Active,,1.34,25+ LPA
+EMP1154,5,20201002,Female,MBA,HR Business Partner,Senior,Bengaluru,Contract,2020-10-02,4,1190000,1695000,84750,1779750,3,Active,,5.25,15-25 LPA
+EMP1155,6,20220722,Male,B.Sc,Marketing Executive,Manager,Remote,Contract,2022-07-22,8,3050000,3850000,0,3850000,3,Active,,3.44,25+ LPA
+EMP1156,9,20230118,Male,B.Sc,Account Manager,Associate,Pune,Full-time,2023-01-18,1,880000,1075000,86000,1161000,3,Active,,2.95,10-15 LPA
+EMP1157,8,20190802,Female,B.Com,Product Analyst,Entry,Bengaluru,Full-time,2019-08-02,1,620000,955000,47750,1002750,1,Active,,6.41,5-10 LPA
+EMP1158,7,20250126,Male,B.Tech,Operations Executive,Associate,Pune,Full-time,2025-01-26,3,1160000,1235000,0,1235000,1,Active,,0.93,10-15 LPA
+EMP1159,9,20220128,Male,M.Tech,Business Development Manager,Associate,Noida,Full-time,2022-01-28,2,1065000,1390000,208500,1598500,3,Active,,3.92,10-15 LPA
+EMP1160,2,20240107,Male,MCA,Analytics Manager,Senior,Noida,Full-time,2024-01-07,6,3035000,3470000,347000,3817000,1,Active,,1.98,25+ LPA
+EMP1161,3,20230421,Male,B.Sc,QA Engineer,Entry,Pune,Full-time,2023-04-21,1,670000,805000,64400,869400,4,Active,,2.7,5-10 LPA
+EMP1162,2,20220715,Female,MBA,Data Analyst,Associate,Hyderabad,Contract,2022-07-15,2,1240000,1565000,125200,1690200,1,Active,,3.46,15-25 LPA
+EMP1163,5,20250810,Female,MCA,Talent Acquisition Specialist,Entry,Mumbai,Full-time,2025-08-10,1,555000,570000,28500,598500,3,Active,,0.39,5-10 LPA
+EMP1164,1,20211016,Male,B.Tech,Support Associate,Manager,Bengaluru,Intern,2021-10-16,10,3425000,4555000,227750,4782750,5,Active,,4.21,25+ LPA
+EMP1165,8,20200620,Female,MCA,Product Analyst,Manager,Pune,Full-time,2020-06-20,10,4425000,6435000,514800,6949800,5,Active,,5.53,25+ LPA
+EMP1166,6,20230907,Male,M.Tech,Marketing Executive,Lead,Remote,Contract,2023-09-07,6,2590000,3030000,0,3030000,5,Active,,2.32,25+ LPA
+EMP1167,3,20220818,Female,B.Tech,Backend Developer,Associate,Hyderabad,Full-time,2022-08-18,1,1265000,1515000,75750,1590750,4,Exited,2025-04-24,2.68,15-25 LPA
+EMP1168,1,20230214,Male,B.Tech,Customer Success Executive,Lead,Noida,Full-time,2023-02-14,6,2125000,2580000,387000,2967000,2,Active,,2.88,25+ LPA
+EMP1169,4,20250113,Male,M.Sc,Accounts Executive,Entry,Noida,Full-time,2025-01-13,1,555000,590000,29500,619500,2,Active,,0.96,5-10 LPA
+EMP1170,6,20250424,Male,B.Tech,Marketing Executive,Associate,Noida,Full-time,2025-04-24,2,955000,1000000,80000,1080000,3,Active,,0.69,5-10 LPA
+EMP1171,5,20190314,Female,BBA,Talent Acquisition Specialist,Entry,Noida,Full-time,2019-03-14,0,385000,610000,61000,671000,4,Active,,6.8,5-10 LPA
+EMP1172,6,20240707,Male,B.Com,Content Strategist,Entry,Noida,Full-time,2024-07-07,1,680000,750000,0,750000,4,Active,,1.48,5-10 LPA
+EMP1173,2,20220703,Female,MCA,BI Developer,Senior,Pune,Full-time,2022-07-03,5,1820000,2305000,184400,2489400,2,Active,,3.5,15-25 LPA
+EMP1174,3,20230101,Female,BBA,Frontend Developer,Entry,Pune,Full-time,2023-01-01,1,645000,790000,63200,853200,5,Active,,3.0,5-10 LPA
+EMP1175,2,20230422,Male,B.Tech,Analytics Manager,Senior,Bengaluru,Full-time,2023-04-22,3,2390000,2870000,143500,3013500,3,Active,,2.69,25+ LPA
+EMP1176,5,20210115,Female,M.Tech,HR Business Partner,Entry,Hyderabad,Contract,2021-01-15,1,515000,720000,57600,777600,5,Active,,4.96,5-10 LPA
+EMP1177,1,20230605,Female,MBA,Support Associate,Senior,Remote,Full-time,2023-06-05,6,1125000,1290000,64500,1354500,3,Exited,2025-06-15,2.03,10-15 LPA
+EMP1178,3,20210306,Male,M.Sc,DevOps Engineer,Manager,Hyderabad,Full-time,2021-03-06,11,4725000,6545000,327250,6872250,5,Active,,4.82,25+ LPA
+EMP1179,5,20250922,Female,BBA,HR Business Partner,Associate,Remote,Full-time,2025-09-22,2,990000,1010000,50500,1060500,5,Active,,0.27,10-15 LPA
+EMP1180,3,20190124,Male,B.Tech,DevOps Engineer,Lead,Bengaluru,Full-time,2019-01-24,7,2505000,2715000,0,2715000,2,Exited,2020-04-03,1.19,25+ LPA
+EMP1181,3,20250927,Male,B.Tech,DevOps Engineer,Senior,Pune,Contract,2025-09-27,5,2410000,2455000,0,2455000,1,Active,,0.26,15-25 LPA
+EMP1182,1,20200508,Female,B.Sc,Support Lead,Associate,Bengaluru,Full-time,2020-05-08,1,485000,710000,35500,745500,2,Active,,5.65,5-10 LPA
+EMP1184,1,20231025,Female,B.Tech,Customer Success Executive,Entry,Noida,Full-time,2023-10-25,1,375000,435000,21750,456750,3,Active,,2.18,<5 LPA
+EMP1185,5,20211225,Male,M.Tech,HR Business Partner,Lead,Noida,Full-time,2021-12-25,9,2380000,2790000,139500,2929500,3,Exited,2024-05-03,2.35,25+ LPA
+EMP1186,3,20220607,Male,M.Sc,Frontend Developer,Entry,Noida,Contract,2022-06-07,1,595000,755000,37750,792750,3,Active,,3.57,5-10 LPA
+EMP1187,6,20190721,Male,B.Tech,Content Strategist,Entry,Noida,Full-time,2019-07-21,1,425000,655000,65500,720500,4,Active,,6.45,5-10 LPA
+EMP1188,6,20251112,Female,B.Tech,Digital Marketing Specialist,Senior,Bengaluru,Full-time,2025-11-12,3,1705000,1720000,172000,1892000,5,Active,,0.13,15-25 LPA
+EMP1189,3,20250917,Female,B.Tech,Frontend Developer,Entry,Noida,Full-time,2025-09-17,0,670000,685000,54800,739800,3,Active,,0.29,5-10 LPA
+EMP1190,5,20250409,Female,B.Tech,Talent Acquisition Specialist,Associate,Hyderabad,Full-time,2025-04-09,3,980000,1030000,82400,1112400,4,Active,,0.73,10-15 LPA
+EMP1191,6,20230309,Female,B.Sc,Marketing Executive,Associate,Hyderabad,Full-time,2023-03-09,2,995000,1205000,60250,1265250,5,Active,,2.81,10-15 LPA
+EMP1192,3,20221228,Female,MCA,Software Engineer,Lead,Noida,Full-time,2022-12-28,8,2700000,3310000,331000,3641000,4,Active,,3.01,25+ LPA
+EMP1193,3,20230116,Male,B.Tech,DevOps Engineer,Entry,Bengaluru,Full-time,2023-01-16,0,905000,1060000,0,1060000,4,Exited,2025-05-13,2.32,10-15 LPA
+EMP1194,3,20201125,Female,M.Tech,QA Engineer,Lead,Mumbai,Full-time,2020-11-25,9,3090000,4365000,436500,4801500,5,Active,,5.1,25+ LPA
+EMP1195,1,20210205,Female,MCA,Support Associate,Entry,Pune,Full-time,2021-02-05,0,310000,430000,21500,451500,3,Active,,4.9,<5 LPA
+EMP1196,5,20220111,Male,B.Sc,HR Business Partner,Senior,Bengaluru,Full-time,2022-01-11,5,1605000,2100000,315000,2415000,3,Active,,3.97,15-25 LPA
+EMP1197,8,20220512,Male,MCA,Product Manager,Entry,Pune,Contract,2022-05-12,1,735000,940000,75200,1015200,4,Active,,3.64,5-10 LPA
+EMP1198,7,20250818,Male,M.Tech,Operations Executive,Manager,Noida,Full-time,2025-08-18,10,3475000,3565000,0,3565000,3,Active,,0.37,25+ LPA
+EMP1199,9,20200306,Male,B.Tech,Account Manager,Senior,Noida,Full-time,2020-03-06,6,1445000,2140000,214000,2354000,3,Active,,5.82,15-25 LPA
+EMP1200,3,20210111,Male,MCA,Software Engineer,Associate,Pune,Full-time,2021-01-11,2,1050000,1470000,117600,1587600,3,Active,,4.97,10-15 LPA

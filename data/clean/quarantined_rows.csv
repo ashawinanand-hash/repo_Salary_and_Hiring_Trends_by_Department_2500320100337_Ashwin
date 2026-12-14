@@ -1,0 +1,58 @@
+employee_id,employee_name,gender,education,department,job_role,job_level,location,employment_type,hire_date,years_experience_at_hire,starting_salary_inr,current_salary_inr,bonus_inr,performance_rating,employment_status,exit_date,quarantine_reason
+EMP0007,Employee_0007,Female,Unknown,Product,Associate Product Manager,Senior,Noida,Full-time,2019-01-22,5,2065000,3160000.0,158000.0,3,Exited,2018-01-15,Exit date before hire date
+EMP0008,Employee_0008,Male,M.Tech,Marketing,Digital Marketing Specialist,Associate,Noida,Full-time,2020-12-11,3,700000,915000.0,45750.0,2,Exited,2018-01-15,Exit date before hire date
+EMP0010,Employee_0010,Male,Unknown,Product,Associate Product Manager,Entry,Hyderabad,Full-time,2021-02-18,1,615000,650000.0,0.0,5,Exited,2018-01-15,Exit date before hire date
+EMP0013,Employee_0013,Male,B.Tech,,Data Scientist,Lead,Mumbai,Full-time,2021-12-26,8,3495000,4585000.0,229250.0,5,Active,,Missing department
+EMP0016,Employee_0016,Male,M.Tech,Engineering,QA Engineer,Entry,Pune,Full-time,2020-06-26,1,520000,720000.0,0.0,5,Exited,2018-01-15,Exit date before hire date
+EMP0017,Employee_0017,Male,B.Tech,Data & Analytics,BI Developer,Associate,Hyderabad,Full-time,2023-12-15,1,1175000,,64250.0,5,Exited,2018-01-15,Missing current salary
+EMP0029,Employee_0029,Male,M.Tech,Data & Analytics,Analytics Manager,Director,Pune,Full-time,2025-02-16,13,8505000,,451000.0,4,Active,,Missing current salary
+EMP0135,Employee_0135,Male,B.Tech,,Support Associate,Associate,Noida,Full-time,2021-01-14,2,630000,880000.0,0.0,5,Active,,Missing department
+EMP0170,Employee_0170,Female,B.Tech,Sales,Sales Executive,Associate,Hyderabad,Full-time,2025-12-24,1,1130000,99999999.0,90400.0,5,Active,,Implausible salary > Rs 1.5 crore
+EMP0215,Employee_0215,Female,BBA,Marketing,Content Strategist,Entry,Hyderabad,Full-time,2024-07-20,0,505000,,44400.0,3,Active,,Missing current salary
+EMP0223,Employee_0223,Male,MBA,Engineering,Software Engineer,Director,Pune,Full-time,2023-01-11,14,7625000,,745600.0,5,Active,,Missing current salary
+EMP0267,Employee_0267,Female,B.Tech,Sales,Sales Executive,Associate,Hyderabad,Full-time,2019-10-18,1,915000,,0.0,2,Active,,Missing current salary
+EMP0310,Employee_0310,Female,M.Sc,Marketing,Digital Marketing Specialist,Entry,Remote,Full-time,2024-02-09,0,630000,,57200.0,3,Active,,Missing current salary
+EMP0333,Employee_0333,Male,B.Tech,Engineering,DevOps Engineer,Associate,Pune,Full-time,2021-08-25,2,1100000,,0.0,1,Exited,2022-01-21,Missing current salary
+EMP0376,Employee_0376,Male,B.Tech,,Sales Executive,Senior,Noida,Full-time,2022-08-22,5,1610000,2020000.0,101000.0,5,Active,,Missing department
+EMP0394,Employee_0394,Male,B.Tech,Engineering,Frontend Developer,Entry,Remote,Full-time,2025-12-07,0,850000,,68400.0,4,Active,,Missing current salary
+EMP0400,Employee_0400,Female,BBA,Finance,Financial Analyst,Senior,Remote,Full-time,2026-12-15,4,1465000,1950000.0,292500.0,3,Active,,Future hire date (after 2025-12-31)
+EMP0426,Employee_0426,Male,B.Com,Marketing,Content Strategist,Associate,Remote,Full-time,2023-05-25,2,1035000,0.0,123500.0,2,Active,,Zero or negative salary
+EMP0462,Employee_0462,Male,MCA,Operations,Process Analyst,Associate,Hyderabad,Full-time,2027-12-15,3,1270000,1335000.0,133500.0,4,Active,,Future hire date (after 2025-12-31)
+EMP0463,Employee_0463,Male,MBA,Engineering,Software Engineer,Manager,Noida,Full-time,2022-07-04,11,4160000,0.0,0.0,4,Exited,2023-05-06,Zero or negative salary
+EMP0469,Employee_0469,Female,MCA,Product,Associate Product Manager,Senior,Mumbai,Full-time,2026-03-15,3,2590000,3025000.0,242000.0,3,Active,,Future hire date (after 2025-12-31)
+EMP0472,Employee_0472,Male,B.Tech,Data & Analytics,Data Analyst,Associate,Pune,Full-time,2027-01-15,3,1175000,1340000.0,67000.0,2,Active,,Future hire date (after 2025-12-31)
+EMP0493,Employee_0493,Male,M.Tech,,Account Manager,Senior,Noida,Full-time,2020-10-25,4,1475000,2095000.0,104750.0,3,Active,,Missing department
+EMP0526,Employee_0526,Male,MCA,Human Resources,Talent Acquisition Specialist,Lead,Remote,Full-time,2021-02-21,9,1785000,,198400.0,3,Active,,Missing current salary
+EMP0590,Employee_0590,Female,B.Com,Customer Support,Support Lead,Associate,Hyderabad,Full-time,2026-09-15,1,660000,835000.0,0.0,3,Active,,Future hire date (after 2025-12-31)
+EMP0656,Employee_0656,Male,B.Tech,Customer Support,Support Lead,Associate,Bengaluru,Full-time,2027-02-15,1,835000,1010000.0,151500.0,2,Active,,Future hire date (after 2025-12-31)
+EMP0665,Employee_0665,Female,MBA,,QA Engineer,Associate,Remote,Full-time,2024-10-08,2,1220000,1325000.0,132500.0,3,Active,,Missing department
+EMP0680,Employee_0680,Male,MBA,Operations,Process Analyst,Entry,Hyderabad,Full-time,2025-05-17,0,950000,,49500.0,4,Active,,Missing current salary
+EMP0691,Employee_0691,Male,M.Sc,Sales,Account Manager,Associate,Noida,Full-time,2024-08-19,2,1285000,,70500.0,4,Active,,Missing current salary
+EMP0693,Employee_0693,Male,MCA,Sales,Account Manager,Associate,Pune,Full-time,2023-03-20,2,1015000,-500000.0,94000.0,3,Exited,2025-05-23,Zero or negative salary
+EMP0695,Employee_0695,Male,B.Tech,Customer Support,Customer Success Executive,Lead,Noida,Full-time,2021-02-11,9,2745000,,0.0,1,Exited,2025-03-21,Missing current salary
+EMP0728,Employee_0728,Female,M.Sc,Engineering,Frontend Developer,Senior,Remote,Full-time,2021-04-13,4,1505000,0.0,165600.0,2,Active,,Zero or negative salary
+EMP0744,Employee_0744,Female,M.Tech,Customer Support,Customer Success Executive,Entry,Bengaluru,Full-time,2025-02-14,0,395000,-500000.0,0.0,1,Active,,Zero or negative salary
+EMP0755,Employee_0755,Female,B.Tech,Human Resources,HR Executive,Associate,Noida,Full-time,2025-08-07,3,1080000,,88800.0,2,Active,,Missing current salary
+EMP0763,Employee_0763,Male,B.Sc,,Marketing Executive,Senior,Noida,Full-time,2021-08-24,6,1710000,2295000.0,229500.0,4,Active,,Missing department
+EMP0766,Employee_0766,Female,M.Sc,Finance,Finance Manager,Associate,Hyderabad,Contract,2019-08-18,1,1230000,-500000.0,78000.0,3,Exited,2023-02-20,Zero or negative salary
+EMP0791,Employee_0791,Male,B.Com,Engineering,Backend Developer,Associate,Bengaluru,Full-time,2023-02-07,1,1320000,,128400.0,3,Active,,Missing current salary
+EMP0813,Employee_0813,Female,B.Tech,Product,Product Manager,Associate,Bengaluru,Full-time,2027-08-15,3,1430000,1520000.0,152000.0,4,Active,,Future hire date (after 2025-12-31)
+EMP0858,Employee_0858,Female,B.Tech,,Support Lead,Lead,Mumbai,Full-time,2021-03-09,8,2080000,2155000.0,215500.0,4,Exited,2021-09-16,Missing department
+EMP0864,Employee_0864,Female,B.Tech,,DevOps Engineer,Associate,Pune,Full-time,2019-03-21,2,1005000,1505000.0,75250.0,3,Exited,2025-03-17,Missing department
+EMP0867,Employee_0867,Male,M.Tech,Sales,Sales Executive,Associate,Noida,Full-time,2025-12-25,2,1240000,,0.0,3,Active,,Missing current salary
+EMP0898,Employee_0898,Male,B.Tech,Operations,Operations Executive,Senior,Hyderabad,Contract,2027-03-15,5,2010000,2135000.0,213500.0,4,Active,,Future hire date (after 2025-12-31)
+EMP0919,Employee_0919,Male,B.Com,,Frontend Developer,Senior,Hyderabad,Full-time,2024-06-05,4,2115000,2350000.0,188000.0,2,Active,,Missing department
+EMP0934,Employee_0934,Female,M.Sc,Human Resources,HR Executive,Associate,Bengaluru,Full-time,2026-07-15,3,930000,960000.0,76800.0,5,Exited,2021-06-26,Future hire date (after 2025-12-31)
+EMP0961,Employee_0961,Male,B.Com,Data & Analytics,BI Developer,Entry,Mumbai,Full-time,2024-04-08,0,1055000,99999999.0,0.0,4,Active,,Implausible salary > Rs 1.5 crore
+EMP0984,Employee_0984,Female,B.Tech,Engineering,DevOps Engineer,Entry,Bengaluru,Full-time,2022-08-14,0,580000,,31750.0,4,Exited,2023-12-07,Missing current salary
+EMP1012,Employee_1012,Male,B.Sc,Data & Analytics,Data Analyst,Director,Pune,Full-time,2019-10-15,16,7750000,,437500.0,4,Exited,2021-07-31,Missing current salary
+EMP1023,Employee_1023,Female,M.Tech,Sales,Business Development Manager,Lead,Hyderabad,Full-time,2023-06-16,9,2840000,,168750.0,4,Active,,Missing current salary
+EMP1031,Employee_1031,Male,MCA,Operations,Operations Manager,Associate,Hyderabad,Full-time,2024-09-17,2,870000,-500000.0,0.0,3,Active,,Zero or negative salary
+EMP1034,Employee_1034,Female,B.Com,Sales,Sales Executive,Associate,Noida,Full-time,2026-04-15,3,970000,1160000.0,92800.0,5,Exited,2025-01-09,Future hire date (after 2025-12-31)
+EMP1036,Employee_1036,Female,MBA,Engineering,Frontend Developer,Associate,Pune,Full-time,2026-02-15,2,1020000,1060000.0,84800.0,3,Active,,Future hire date (after 2025-12-31)
+EMP1050,Employee_1050,Male,B.Tech,,BI Developer,Entry,Hyderabad,Intern,2025-08-25,0,820000,840000.0,42000.0,3,Active,,Missing department
+EMP1059,Employee_1059,Female,B.Sc,Engineering,Backend Developer,Manager,Hyderabad,Full-time,2022-12-17,12,3700000,,314800.0,4,Exited,2023-11-14,Missing current salary
+EMP1063,Employee_1063,Male,B.Tech,Product,Product Analyst,Senior,Bengaluru,Full-time,2027-09-15,4,2655000,3030000.0,0.0,4,Active,,Future hire date (after 2025-12-31)
+EMP1087,Employee_1087,Male,B.Tech,Data & Analytics,BI Developer,Entry,Hyderabad,Full-time,2024-06-24,0,735000,0.0,0.0,3,Exited,2024-10-24,Zero or negative salary
+EMP1106,Employee_1106,Male,B.Tech,Engineering,QA Engineer,Entry,Remote,Full-time,2023-02-19,1,675000,,82000.0,3,Active,,Missing current salary
+EMP1183,Employee_1183,Female,MCA,Marketing,Content Strategist,Lead,Remote,Contract,2025-07-27,9,2530000,99999999.0,260000.0,3,Exited,2025-12-22,Implausible salary > Rs 1.5 crore

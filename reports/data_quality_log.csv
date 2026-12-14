@@ -1,0 +1,16 @@
+issue,rule_applied,rows_affected
+Inconsistent department text,"Trim, lower-case, map synonyms to canonical name",60
+Inconsistent gender text,"Map M/male->Male, F/female->Female",50
+Mixed date formats,Parse DD/MM/YYYY and DD-Mon-YYYY to ISO date,80
+Currency-formatted salary text,"Strip rupee symbol and commas, cast to number",50
+Missing bonus,Fill 0 (no bonus recorded = no bonus paid),25
+Missing education,Fill 'Unknown',20
+Missing performance rating,Fill with department median rating,30
+Duplicate employee_id,Keep most complete row per employee_id,15
+Missing current salary,"Quarantine row with reason (not imputed, not silently dropped)",20
+Missing department,"Quarantine row with reason (not imputed, not silently dropped)",10
+Missing/invalid hire date,"Quarantine row with reason (not imputed, not silently dropped)",0
+Zero or negative salary,"Quarantine row with reason (not imputed, not silently dropped)",8
+Implausible salary > Rs 1.5 crore,"Quarantine row with reason (not imputed, not silently dropped)",3
+Future hire date (after 2025-12-31),"Quarantine row with reason (not imputed, not silently dropped)",12
+Exit date before hire date,"Quarantine row with reason (not imputed, not silently dropped)",4

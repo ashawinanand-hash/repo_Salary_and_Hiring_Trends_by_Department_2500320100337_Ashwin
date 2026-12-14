@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/hr_salary_hiring.db
+.venv/
+venv/
+.DS_Store

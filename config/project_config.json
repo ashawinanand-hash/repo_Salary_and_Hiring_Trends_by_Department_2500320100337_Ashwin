@@ -1,0 +1,34 @@
+{
+  "project_number": 11,
+  "project_title": "Salary and Hiring Trends by Department",
+  "student": "Ashwin",
+  "roll_number": "2500320100337",
+  "course": "B.Tech 2nd Year, Data Analytics (ABES)",
+  "domain": "HR and Education",
+  "data_type": "Synthetic (real salary data is confidential)",
+  "seed": 42,
+  "cutoff_date": "2025-12-31",
+  "currency": "INR",
+  "salary_unit": "annual INR; LPA = INR 100,000",
+  "departments": [
+    "Data & Analytics",
+    "Engineering",
+    "Product",
+    "Finance",
+    "Sales",
+    "Human Resources",
+    "Operations",
+    "Marketing",
+    "Customer Support"
+  ],
+  "tools": [
+    "Python (pandas)",
+    "SQLite",
+    "Oracle SQL",
+    "Power BI",
+    "Excel",
+    "Streamlit",
+    "Jupyter"
+  ],
+  "repository": "https://github.com/ashawinanand-hash/repo_Salary_and_Hiring_Trends_by_Department_2500320100337_Ashwin"
+}

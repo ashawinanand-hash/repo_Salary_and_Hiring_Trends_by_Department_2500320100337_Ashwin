@@ -138,6 +138,10 @@ def inject_quality_issues(df, rng):
     for j in take(110, 190):
         d = pd.Timestamp(df.at[j, "hire_date"])
         df.at[j, "hire_date"] = d.strftime("%d/%m/%Y") if j % 2 else d.strftime("%d-%b-%Y")
+    # Columns that will hold injected text/blank values must be object dtype,
+    # otherwise pandas raises a FutureWarning (an error in future versions).
+    for col in ["current_salary_inr", "performance_rating", "bonus_inr"]:
+        df[col] = df[col].astype(object)
     # 4) Currency-formatted salaries, e.g. Rs 12,50,000 style text
     for j in take(190, 240):
         df.at[j, "current_salary_inr"] = f"₹{int(df.at[j, 'current_salary_inr']):,}"

@@ -1,0 +1,55 @@
+// DAX measures for Salary and Hiring Trends by Department (P12)
+// Create each one in Power BI Desktop: Modeling > New Measure.
+// Table names assume the star schema: fact_employee, dim_department, dim_date.
+
+Total Employees = COUNTROWS(fact_employee)
+// Counts every employee row in the current filter context.
+
+Active Employees =
+CALCULATE([Total Employees], fact_employee[employment_status] = "Active")
+// Employees who have not exited.
+
+Exited Employees =
+CALCULATE([Total Employees], fact_employee[employment_status] = "Exited")
+// Employees who have left.
+
+Attrition Rate % = DIVIDE([Exited Employees], [Total Employees])
+// Share of employees who exited; format as percentage.
+
+Avg Salary = AVERAGE(fact_employee[current_salary_inr])
+// Mean current annual salary in INR.
+
+Median Salary = MEDIAN(fact_employee[current_salary_inr])
+// Typical employee salary; less affected by senior outliers than the mean.
+
+Avg Salary LPA = DIVIDE([Avg Salary], 100000)
+// Average salary in lakh per annum for readable cards.
+
+Total Payroll = SUM(fact_employee[current_salary_inr])
+// Total annual salary cost in the current filter context.
+
+Payroll Share % =
+DIVIDE([Total Payroll], CALCULATE([Total Payroll], ALL(dim_department)))
+// Department payroll as a share of company payroll; format as percentage.
+
+Hires = COUNTROWS(fact_employee)
+// Hires in the selected period; slice by dim_date[year] or [year_month].
+
+Avg Starting Salary = AVERAGE(fact_employee[starting_salary_inr])
+// Mean salary at hire for the selected cohort.
+
+Avg Tenure Years = AVERAGE(fact_employee[tenure_years])
+// Mean years from hire to exit or the 2025-12-31 cut-off.
+
+Female Share % =
+DIVIDE(
+    CALCULATE([Total Employees], fact_employee[gender] = "Female"),
+    [Total Employees]
+)
+// Share of female employees; format as percentage.
+
+Avg Bonus = AVERAGE(fact_employee[bonus_inr])
+// Mean annual bonus in INR.
+
+Avg Total Compensation = AVERAGE(fact_employee[total_compensation_inr])
+// Mean salary plus bonus in INR.
